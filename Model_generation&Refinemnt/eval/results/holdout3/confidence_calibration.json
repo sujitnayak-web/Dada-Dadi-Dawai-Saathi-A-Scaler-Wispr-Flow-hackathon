@@ -1,0 +1,6 @@
+{
+  "avg_confidence_correct": 0.6947,
+  "avg_confidence_wrong": null,
+  "wrong_with_confidence_gt_0_8": 0,
+  "wrong_high_conf_items": []
+}

@@ -1,0 +1,13 @@
+{
+ "hi": {"haanji":"haan ji","han ji":"haan ji","hanji":"haan ji","han":"haan","haa":"haan","ho gya":"ho gaya","hogaya":"ho gaya","hogya":"ho gaya","khali":"kha li","leli":"le li","le lee":"le li","khaliya":"kha liya","nai":"nahi","nahin":"nahi","nhi":"nahi","nahee":"nahi","abhi nai":"abhi nahi","abhi nhi":"abhi nahi","bad mein":"baad mein","baad me":"baad mein","thik hai":"theek hai","tik hai":"theek hai"},
+ "od": {"khaeli":"khaili","khayili":"khaili","nahi":"nahin","nain":"nahin","hau":"hou","hoigla":"hoigala","ebe nahi":"ebe nahin","neichi":"neichhi","khaichi":"khaichhi","ajnya":"ajna","thik achi":"thik achhi","hun":"han"},
+ "gu": {"haaji":"ha ji","lidi":"lidhi","lidhee":"lidhi","khadi":"khadhi","lai lidi":"lai lidhi","thai gyu":"thai gayu","nati":"nathi","nathe":"nathi","pachhi":"pachi","thik che":"thik chhe","barobar":"barabar"},
+ "mr": {"hoi":"hoy","hoyy":"hoy","ghetlee":"ghetli","gheitli":"ghetli","nahee":"nahi","nai":"nahi","zala":"zhala","jhala":"zhala","jhale":"zhale","ata nahi":"atta nahi","nanter":"nantar","thik ahe":"thik aahe","ajun nai":"ajun nahi"},
+ "ta": {"ama":"aama","amam":"aamam","ila":"illa","illaa":"illa","ilai":"illai","sapten":"sappitten","saapten":"sappitten","sapitten":"sappitten","poten":"potten","aachi":"aachu","achu":"aachu","innum ila":"innum illa","apram":"appuram","aprom":"appuram"},
+ "te": {"avnu":"avunu","awunu":"avunu","ledhu":"ledu","leedu":"ledu","kadhu":"kaadu","vesukunnaanu":"vesukunnanu","tisukunnanu":"teesukunnanu","ayindi":"ayyindi","inka ledhu":"inka ledu","tharvatha":"tarvata","vaddhu":"vaddu"},
+ "bn": {"hyaan":"hyan","kheyesi":"kheyechi","kheyeci":"kheyechi","khaeci":"kheyechi","khai ni":"khaini","thik achhe":"thik ache","hoye gese":"hoye gechhe","hoye geche":"hoye gechhe","niyesi":"niyechi"},
+ "kn": {"hodu":"houdu","haudu":"houdu","illa ri":"illari","tagondidini":"tagondiddini","aytu":"aaytu","ayitu":"aaytu","inu illa":"innu illa","amele":"aamele","bedha":"beda"},
+ "ml": {"athey":"athe","ate":"athe","ila":"illa","kazhichhu":"kazhichu","kazhicchu":"kazhichu","kazhicu":"kazhichu","kazhichila":"kazhichilla","vendaa":"venda"},
+ "pa": {"haanji":"haan ji","han ji":"haan ji","nahi":"nahin","nahee":"nahin","lai lai":"lai layi","kha lai":"kha layi","ho gya":"ho gaya","hune nahi":"hune nahin","baad ch":"baad vich","theek aa":"theek hai"},
+ "en": {"yeah":"yes","yup":"yes","yep":"yes","ya":"yes","yaa":"yes","okey":"okay","tooken":"i took","i tooked it":"i took it","notyet":"not yet","latter":"later"}
+}

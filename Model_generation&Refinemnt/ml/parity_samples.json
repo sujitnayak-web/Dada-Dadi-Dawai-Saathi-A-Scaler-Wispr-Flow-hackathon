@@ -1,0 +1,137 @@
+[
+ {
+  "text": "ભૂલી ગયો",
+  "probs": {
+   "yes": 0.080103,
+   "not_yet": 0.818877,
+   "unclear": 0.048528,
+   "medical_question": 0.052492
+  }
+ },
+ {
+  "text": "khn nna",
+  "probs": {
+   "yes": 0.006119,
+   "not_yet": 0.930373,
+   "unclear": 0.017282,
+   "medical_question": 0.046227
+  }
+ },
+ {
+  "text": "aaam buut noot thee losar h one",
+  "probs": {
+   "yes": 0.023579,
+   "not_yet": 0.00904,
+   "unclear": 0.96179,
+   "medical_question": 0.005592
+  }
+ },
+ {
+  "text": "no madam pressure matre",
+  "probs": {
+   "yes": 0.005044,
+   "not_yet": 0.885031,
+   "unclear": 0.070191,
+   "medical_question": 0.039734
+  }
+ },
+ {
+  "text": "do i need",
+  "probs": {
+   "yes": 0.003178,
+   "not_yet": 0.006821,
+   "unclear": 0.009933,
+   "medical_question": 0.980068
+  }
+ },
+ {
+  "text": "adha goli",
+  "probs": {
+   "yes": 0.109351,
+   "not_yet": 0.038896,
+   "unclear": 0.017316,
+   "medical_question": 0.834437
+  }
+ },
+ {
+  "text": "hoji bara घेतली",
+  "probs": {
+   "yes": 0.968033,
+   "not_yet": 0.013942,
+   "unclear": 0.011129,
+   "medical_question": 0.006896
+  }
+ },
+ {
+  "text": "houddiamicron ਖਾ ਲਿਆ",
+  "probs": {
+   "yes": 0.966321,
+   "not_yet": 0.005418,
+   "unclear": 0.012684,
+   "medical_question": 0.015576
+  }
+ },
+ {
+  "text": "i forgot i took",
+  "probs": {
+   "yes": 0.016936,
+   "not_yet": 0.962168,
+   "unclear": 0.014276,
+   "medical_question": 0.006621
+  }
+ },
+ {
+  "text": "aaugmentin kha layi",
+  "probs": {
+   "yes": 0.749831,
+   "not_yet": 0.159954,
+   "unclear": 0.071536,
+   "medical_question": 0.018678
+  }
+ },
+ {
+  "text": "yes ખાધી ના",
+  "probs": {
+   "yes": 0.176657,
+   "not_yet": 0.137986,
+   "unclear": 0.67696,
+   "medical_question": 0.008396
+  }
+ },
+ {
+  "text": "அதாவது hsqd hmm",
+  "probs": {
+   "yes": 0.006288,
+   "not_yet": 0.026628,
+   "unclear": 0.953508,
+   "medical_question": 0.013575
+  }
+ },
+ {
+  "text": "सकती हूँ blood thinner aapeyocha",
+  "probs": {
+   "yes": 0.019252,
+   "not_yet": 0.008043,
+   "unclear": 0.008276,
+   "medical_question": 0.964429
+  }
+ },
+ {
+  "text": "kya blood pressure tablet be vaar lai shakun",
+  "probs": {
+   "yes": 0.005672,
+   "not_yet": 0.006883,
+   "unclear": 0.00189,
+   "medical_question": 0.985555
+  }
+ },
+ {
+  "text": "don goli ghyavi ka",
+  "probs": {
+   "yes": 0.018585,
+   "not_yet": 0.03194,
+   "unclear": 0.003816,
+   "medical_question": 0.945659
+  }
+ }
+]

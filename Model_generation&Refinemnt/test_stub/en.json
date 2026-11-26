@@ -1,0 +1,21 @@
+{"language":"en","entries":[
+{"text":"yes","script":"roman","label":"yes","strength":0.95},
+{"text":"yeah","script":"roman","label":"yes","strength":0.9},
+{"text":"yep","script":"roman","label":"yes","strength":0.9},
+{"text":"yup","script":"roman","label":"yes","strength":0.85},
+{"text":"took","script":"roman","label":"taken","strength":0.9},
+{"text":"taken","script":"roman","label":"taken","strength":0.85},
+{"text":"i did","script":"roman","label":"taken","strength":0.85},
+{"text":"already did","script":"roman","label":"taken","strength":0.85},
+{"text":"no","script":"roman","label":"no","strength":0.9},
+{"text":"not","script":"roman","label":"negator","strength":0.85},
+{"text":"never","script":"roman","label":"negator","strength":0.85},
+{"text":"didnt","script":"roman","label":"negator","strength":0.9},
+{"text":"dont","script":"roman","label":"negator","strength":0.85},
+{"text":"not yet","script":"roman","label":"not_yet","strength":0.95},
+{"text":"not now","script":"roman","label":"not_yet","strength":0.9},
+{"text":"later","script":"roman","label":"not_yet","strength":0.85},
+{"text":"should","script":"roman","label":"question_cue","strength":0.6},
+{"text":"can","script":"roman","label":"question_cue","strength":0.5},
+{"text":"could","script":"roman","label":"question_cue","strength":0.5}
+]}

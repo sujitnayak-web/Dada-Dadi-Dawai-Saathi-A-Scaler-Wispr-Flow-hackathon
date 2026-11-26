@@ -1,0 +1,45 @@
+{
+  "count": 2,
+  "items": [
+    {
+      "id": "en-h005",
+      "language": "en",
+      "category": "clear",
+      "transcript": "I swallowed my pill after breakfast",
+      "expected_intent": "yes",
+      "predicted_intent": "not_yet",
+      "confidence": 0.95,
+      "reason": "matched \"swallowed my pill\"=taken, \"after breakfast\"=not_yet; taken verb negated; expected medicine \"amlodipine\" not mentioned; ML p(not_yet)=0.73 (+0.06)",
+      "followup_needed": false,
+      "error": null,
+      "output": {
+        "intent": "not_yet",
+        "confidence": 0.95,
+        "followup_needed": false,
+        "medicine_mentioned": null,
+        "language_detected": "en",
+        "reason": "matched \"swallowed my pill\"=taken, \"after breakfast\"=not_yet; taken verb negated; expected medicine \"amlodipine\" not mentioned; ML p(not_yet)=0.73 (+0.06)"
+      }
+    },
+    {
+      "id": "ml-h003",
+      "language": "ml",
+      "category": "clear",
+      "transcript": "kazhinju, gulika kazhichu",
+      "expected_intent": "yes",
+      "predicted_intent": "unclear",
+      "confidence": 0.59,
+      "reason": "matched \"kazhinju\"=taken, \"gulika kazhichu\"=taken; expected medicine \"amlodipine\" not mentioned; confidence below yes threshold; ML p(yes)=0.11 (-0.11)",
+      "followup_needed": true,
+      "error": null,
+      "output": {
+        "intent": "unclear",
+        "confidence": 0.59,
+        "followup_needed": true,
+        "medicine_mentioned": null,
+        "language_detected": "ml",
+        "reason": "matched \"kazhinju\"=taken, \"gulika kazhichu\"=taken; expected medicine \"amlodipine\" not mentioned; confidence below yes threshold; ML p(yes)=0.11 (-0.11)"
+      }
+    }
+  ]
+}

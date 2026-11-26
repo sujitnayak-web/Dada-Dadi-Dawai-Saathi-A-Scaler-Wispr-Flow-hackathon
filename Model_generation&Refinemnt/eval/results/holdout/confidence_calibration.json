@@ -1,0 +1,87 @@
+{
+  "avg_confidence_correct": 0.7073,
+  "avg_confidence_wrong": 0.6053,
+  "wrong_with_confidence_gt_0_8": 4,
+  "wrong_high_conf_items": [
+    {
+      "id": "en-h005",
+      "language": "en",
+      "category": "clear",
+      "transcript": "I swallowed my pill after breakfast",
+      "expected_intent": "yes",
+      "predicted_intent": "not_yet",
+      "confidence": 0.95,
+      "reason": "matched \"swallowed my pill\"=taken, \"after breakfast\"=not_yet; taken verb negated; expected medicine \"amlodipine\" not mentioned; ML p(not_yet)=0.73 (+0.06)",
+      "followup_needed": false,
+      "error": null,
+      "output": {
+        "intent": "not_yet",
+        "confidence": 0.95,
+        "followup_needed": false,
+        "medicine_mentioned": null,
+        "language_detected": "en",
+        "reason": "matched \"swallowed my pill\"=taken, \"after breakfast\"=not_yet; taken verb negated; expected medicine \"amlodipine\" not mentioned; ML p(not_yet)=0.73 (+0.06)"
+      }
+    },
+    {
+      "id": "hi-h015",
+      "language": "hi",
+      "category": "negation",
+      "transcript": "haan li phir nahi li",
+      "expected_intent": "unclear",
+      "predicted_intent": "not_yet",
+      "confidence": 0.92,
+      "reason": "matched \"haan li\"=taken, \"nahi li\"=negator; taken verb negated; expected medicine \"amlodipine\" not mentioned; ML p(not_yet)=0.98 (+0.08)",
+      "followup_needed": false,
+      "error": null,
+      "output": {
+        "intent": "not_yet",
+        "confidence": 0.92,
+        "followup_needed": false,
+        "medicine_mentioned": null,
+        "language_detected": "hi",
+        "reason": "matched \"haan li\"=taken, \"nahi li\"=negator; taken verb negated; expected medicine \"amlodipine\" not mentioned; ML p(not_yet)=0.98 (+0.08)"
+      }
+    },
+    {
+      "id": "od-h024",
+      "language": "od",
+      "category": "noisy",
+      "transcript": "ajn.. na..",
+      "expected_intent": "unclear",
+      "predicted_intent": "not_yet",
+      "confidence": 0.84,
+      "reason": "matched \"na\"=negator; negation/not-yet signal; expected medicine \"amlodipine\" not mentioned; fallback lexicons hi+en used; ML p(not_yet)=0.24 (-0.01)",
+      "followup_needed": false,
+      "error": null,
+      "output": {
+        "intent": "not_yet",
+        "confidence": 0.84,
+        "followup_needed": false,
+        "medicine_mentioned": null,
+        "language_detected": "en",
+        "reason": "matched \"na\"=negator; negation/not-yet signal; expected medicine \"amlodipine\" not mentioned; fallback lexicons hi+en used; ML p(not_yet)=0.24 (-0.01)"
+      }
+    },
+    {
+      "id": "ml-h024",
+      "language": "ml",
+      "category": "noisy",
+      "transcript": "il.. na..",
+      "expected_intent": "unclear",
+      "predicted_intent": "not_yet",
+      "confidence": 0.92,
+      "reason": "matched \"na\"=negator; negation/not-yet signal; expected medicine \"amlodipine\" not mentioned; fallback lexicons hi+en used; ML p(not_yet)=0.89 (+0.07)",
+      "followup_needed": false,
+      "error": null,
+      "output": {
+        "intent": "not_yet",
+        "confidence": 0.92,
+        "followup_needed": false,
+        "medicine_mentioned": null,
+        "language_detected": "en",
+        "reason": "matched \"na\"=negator; negation/not-yet signal; expected medicine \"amlodipine\" not mentioned; fallback lexicons hi+en used; ML p(not_yet)=0.89 (+0.07)"
+      }
+    }
+  ]
+}

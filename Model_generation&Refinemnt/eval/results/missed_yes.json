@@ -1,0 +1,25 @@
+{
+  "count": 1,
+  "items": [
+    {
+      "id": "kn-005",
+      "language": "kn",
+      "category": "clear",
+      "transcript": "haudu ega thane togondini",
+      "expected_intent": "yes",
+      "predicted_intent": "unclear",
+      "confidence": 0.22,
+      "reason": "matched \"houdu\"=yes, \"thane\"=negator(safety); yes and negation in one utterance; ML p(unclear)=0.05 (-0.16)",
+      "followup_needed": true,
+      "error": null,
+      "output": {
+        "intent": "unclear",
+        "confidence": 0.22,
+        "followup_needed": true,
+        "medicine_mentioned": null,
+        "language_detected": "kn",
+        "reason": "matched \"houdu\"=yes, \"thane\"=negator(safety); yes and negation in one utterance; ML p(unclear)=0.05 (-0.16)"
+      }
+    }
+  ]
+}

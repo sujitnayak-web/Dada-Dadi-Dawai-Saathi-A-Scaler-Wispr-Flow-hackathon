@@ -1,0 +1,16 @@
+{
+  "count": 0,
+  "in_negation": {
+    "count": 0,
+    "items": []
+  },
+  "in_wrong_medicine": {
+    "count": 0,
+    "items": []
+  },
+  "in_ambiguous": {
+    "count": 0,
+    "items": []
+  },
+  "all_items": []
+}

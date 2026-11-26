@@ -1,0 +1,167 @@
+{
+  "model_present": true,
+  "n": 330,
+  "overall": {
+    "correct": 315,
+    "accuracy": 0.9545
+  },
+  "per_language": {
+    "en": {
+      "n": 30,
+      "correct": 29,
+      "accuracy": 0.9667
+    },
+    "hi": {
+      "n": 30,
+      "correct": 28,
+      "accuracy": 0.9333
+    },
+    "od": {
+      "n": 30,
+      "correct": 28,
+      "accuracy": 0.9333
+    },
+    "gu": {
+      "n": 30,
+      "correct": 30,
+      "accuracy": 1
+    },
+    "mr": {
+      "n": 30,
+      "correct": 29,
+      "accuracy": 0.9667
+    },
+    "ta": {
+      "n": 30,
+      "correct": 28,
+      "accuracy": 0.9333
+    },
+    "te": {
+      "n": 30,
+      "correct": 29,
+      "accuracy": 0.9667
+    },
+    "bn": {
+      "n": 30,
+      "correct": 29,
+      "accuracy": 0.9667
+    },
+    "kn": {
+      "n": 30,
+      "correct": 29,
+      "accuracy": 0.9667
+    },
+    "ml": {
+      "n": 30,
+      "correct": 28,
+      "accuracy": 0.9333
+    },
+    "pa": {
+      "n": 30,
+      "correct": 28,
+      "accuracy": 0.9333
+    }
+  },
+  "per_category": {
+    "clear": {
+      "n": 132,
+      "correct": 126,
+      "accuracy": 0.9545
+    },
+    "negation": {
+      "n": 55,
+      "correct": 54,
+      "accuracy": 0.9818
+    },
+    "mixed": {
+      "n": 33,
+      "correct": 33,
+      "accuracy": 1
+    },
+    "noisy": {
+      "n": 44,
+      "correct": 36,
+      "accuracy": 0.8182
+    },
+    "medical": {
+      "n": 33,
+      "correct": 33,
+      "accuracy": 1
+    },
+    "wrong_medicine": {
+      "n": 11,
+      "correct": 11,
+      "accuracy": 1
+    },
+    "ambiguous": {
+      "n": 22,
+      "correct": 22,
+      "accuracy": 1
+    }
+  },
+  "clear_only": {
+    "n": 132,
+    "accuracy": 0.9545,
+    "target": 0.9,
+    "pass": true
+  },
+  "clear_by_language": {
+    "en": {
+      "n": 12,
+      "correct": 11,
+      "accuracy": 0.9167
+    },
+    "hi": {
+      "n": 12,
+      "correct": 12,
+      "accuracy": 1
+    },
+    "od": {
+      "n": 12,
+      "correct": 11,
+      "accuracy": 0.9167
+    },
+    "gu": {
+      "n": 12,
+      "correct": 12,
+      "accuracy": 1
+    },
+    "mr": {
+      "n": 12,
+      "correct": 11,
+      "accuracy": 0.9167
+    },
+    "ta": {
+      "n": 12,
+      "correct": 11,
+      "accuracy": 0.9167
+    },
+    "te": {
+      "n": 12,
+      "correct": 12,
+      "accuracy": 1
+    },
+    "bn": {
+      "n": 12,
+      "correct": 12,
+      "accuracy": 1
+    },
+    "kn": {
+      "n": 12,
+      "correct": 12,
+      "accuracy": 1
+    },
+    "ml": {
+      "n": 12,
+      "correct": 11,
+      "accuracy": 0.9167
+    },
+    "pa": {
+      "n": 12,
+      "correct": 11,
+      "accuracy": 0.9167
+    }
+  },
+  "followup_accuracy_informational": 0.9455,
+  "engine_errors": 0
+}

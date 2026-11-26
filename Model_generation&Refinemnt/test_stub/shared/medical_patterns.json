@@ -1,0 +1,10 @@
+[
+{"language":"en","pattern":"\\b(should|can|may|could|do) i (take|have|skip|stop|double|miss)\\b","type":"dosage"},
+{"language":"en","pattern":"\\b(double|extra|half|two|three|2|3)\\s+(tablet|tablets|pill|pills|dose|doses)\\b","type":"dosage"},
+{"language":"en","pattern":"\\b(skip|skipped|missed|miss|forgot)\\b.*\\b(dose|tablet|pill)\\b","type":"skip"},
+{"language":"en","pattern":"\\b(dizzy|dizziness|chest pain|headache|vomit|vomiting|nausea|swelling|palpitations?)\\b","type":"symptom"},
+{"language":"en","pattern":"\\bside effects?\\b","type":"side_effect"},
+{"language":"hi","pattern":"(chakkar|चक्कर|घबराहट|ghabrahat|sir dard|seene mein dard|saans phool)","type":"symptom"},
+{"language":"hi","pattern":"\\b(kitni|kitna)\\s+(goli|tablet|dawa|khurak)","type":"dosage"},
+{"language":"hi","pattern":"\\b(goli|dawa|tablet)\\s+(chhod|band|skip)","type":"skip"}
+]
