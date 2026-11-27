@@ -1,0 +1,137 @@
+{
+  "_meta": {
+    "version": "1.0.0",
+    "note": "Shared translation file for Backend, Processing, and Frontend. All non-English entries have needs_native_review: true and must be verified by native speakers before the demo.",
+    "keys": [
+      "greeting",
+      "ask_dose",
+      "thanks",
+      "remind_later",
+      "did_not_catch",
+      "family_summary",
+      "disclaimer",
+      "medical_redirect"
+    ]
+  },
+  "en-IN": {
+    "needs_native_review": false,
+    "greeting": "Namaste {name}, here is your medicine reminder.",
+    "ask_dose": "{name}, did you take your {medicine}?",
+    "thanks": "Thank you {name}, marked {medicine} as taken.",
+    "remind_later": "No problem {name}. I will remind you again in {minutes} minutes.",
+    "did_not_catch": "I did not catch that clearly. Please say Yes or Not yet, or tap a button below.",
+    "family_summary": "{name} took {taken} of {total} medicines today. {pending_note}",
+    "disclaimer": "Reminder tool only, not medical advice.",
+    "medical_redirect": "I can only remind you about your schedule. Please ask your doctor or family member about medical questions."
+  },
+  "hi-IN": {
+    "needs_native_review": true,
+    "greeting": "नमस्ते {name}, आपकी दवाई का समय हो गया है।",
+    "ask_dose": "{name}, क्या आपने {medicine} ली?",
+    "thanks": "बहुत अच्छा {name}, {medicine} दर्ज कर ली गई है।",
+    "remind_later": "कोई बात नहीं {name}। मैं {minutes} मिनट बाद फिर याद दिलाऊँगी।",
+    "did_not_catch": "मुझे साफ़ सुनाई नहीं दिया। कृपया 'हाँ' या 'अभी नहीं' बोलें, या नीचे बटन दबाएँ।",
+    "family_summary": "{name} ने आज {total} में से {taken} दवाइयाँ ली हैं। {pending_note}",
+    "disclaimer": "यह केवल याद दिलाने का साधन है, चिकित्सीय सलाह नहीं।",
+    "medical_redirect": "मैं केवल दवाई याद दिला सकती हूँ। किसी भी चिकित्सीय सवाल के लिए कृपया डॉक्टर या परिवार से पूछें।"
+  },
+  "or-IN": {
+    "needs_native_review": true,
+    "greeting": "ନମସ୍କାର {name}, ଆପଣଙ୍କ ଔଷଧର ସମୟ ହୋଇଗଲା।",
+    "ask_dose": "{name}, ଆପଣ {medicine} ଖାଇଲେ କି?",
+    "thanks": "ଧନ୍ୟବାଦ {name}, {medicine} ନିଆଯାଇଛି ବୋଲି ଲେଖାଗଲା।",
+    "remind_later": "କିଛି ଅସୁବିଧା ନାହିଁ {name}। ମୁଁ {minutes} ମିନିଟ୍ ପରେ ପୁଣି ମନେ ପକାଇବି।",
+    "did_not_catch": "ମୁଁ ସ୍ପଷ୍ଟ ଶୁଣିପାରିଲି ନାହିଁ। ଦୟାକରି 'ହଁ' କିମ୍ବା 'ଏବେ ନୁହେଁ' କୁହନ୍ତୁ, କିମ୍ବା ତଳେ ବଟନ୍ ଦବାନ୍ତୁ।",
+    "family_summary": "{name} ଆଜି {total}ଟି ମଧ୍ୟରୁ {taken}ଟି ଔଷଧ ନେଇଛନ୍ତି। {pending_note}",
+    "disclaimer": "ଏହା କେବଳ ମନେ ପକାଇବା ସାଧନ, ଡାକ୍ତରୀ ପରାମର୍ଶ ନୁହେଁ।",
+    "medical_redirect": "ମୁଁ କେବଳ ଔଷଧ ସମୟ ମନେ ପକାଇପାରିବି। ଡାକ୍ତରୀ ପ୍ରଶ୍ନ ପାଇଁ ଦୟାକରି ଡାକ୍ତର କିମ୍ବା ପରିବାରକୁ ପଚାରନ୍ତୁ।"
+  },
+  "gu-IN": {
+    "needs_native_review": true,
+    "greeting": "નમસ્તે {name}, તમારી દવાનો સમય થઈ ગયો છે.",
+    "ask_dose": "{name}, શું તમે {medicine} લીધી?",
+    "thanks": "આભાર {name}, {medicine} નોંધાઈ ગઈ છે.",
+    "remind_later": "વાંધો નહીં {name}. હું {minutes} મિનિટ પછી ફરી યાદ અપાવીશ.",
+    "did_not_catch": "મને સ્પષ્ટ સંભળાયું નહીં. કૃપા કરીને 'હા' અથવા 'હજી નહીં' બોલો, અથવા નીચેનું બટન દબાવો.",
+    "family_summary": "{name} એ આજે {total} માંથી {taken} દવાઓ લીધી છે. {pending_note}",
+    "disclaimer": "આ ફક્ત યાદ અપાવવાનું સાધન છે, તબીબી સલાહ નથી.",
+    "medical_redirect": "હું ફક્ત દવાનો સમય યાદ અપાવી શકું છું. કોઈ પણ તબીબી પ્રશ્ન માટે કૃપા કરીને ડૉક્ટર અથવા પરિવારને પૂછો."
+  },
+  "mr-IN": {
+    "needs_native_review": true,
+    "greeting": "नमस्कार {name}, तुमच्या औषधाची वेळ झाली आहे.",
+    "ask_dose": "{name}, तुम्ही {medicine} घेतली का?",
+    "thanks": "धन्यवाद {name}, {medicine} घेतल्याची नोंद झाली आहे.",
+    "remind_later": "हरकत नाही {name}. मी {minutes} मिनिटांनी पुन्हा आठवण करून देईन.",
+    "did_not_catch": "मला नीट ऐकू आले नाही. कृपया 'हो' किंवा 'अजून नाही' बोला, किंवा खालील बटण दाबा.",
+    "family_summary": "{name} यांनी आज {total} पैकी {taken} औषधे घेतली आहेत. {pending_note}",
+    "disclaimer": "हे फक्त आठवण करून देण्याचे साधन आहे, वैद्यकीय सल्ला नाही.",
+    "medical_redirect": "मी फक्त औषधांची आठवण करून देऊ शकते. वैद्यकीय प्रश्नांसाठी कृपया डॉक्टरांना किंवा कुटुंबाला विचारा."
+  },
+  "ta-IN": {
+    "needs_native_review": true,
+    "greeting": "வணக்கம் {name}, உங்கள் மருந்து நேரம் ஆகிவிட்டது.",
+    "ask_dose": "{name}, நீங்கள் {medicine} எடுத்துக்கொண்டீர்களா?",
+    "thanks": "நன்றி {name}, {medicine} எடுத்துக்கொண்டதாக பதிவு செய்யப்பட்டது.",
+    "remind_later": "பரவாயில்லை {name}. {minutes} நிமிடங்களில் மீண்டும் நினைவூட்டுகிறேன்.",
+    "did_not_catch": "தெளிவாகக் கேட்கவில்லை. தயவுசெய்து 'ஆம்' அல்லது 'இன்னும் இல்லை' என்று சொல்லவும், அல்லது கீழே உள்ள பட்டனை அழுத்தவும்.",
+    "family_summary": "{name} இன்று {total} மருந்துகளில் {taken} எடுத்துக்கொண்டார். {pending_note}",
+    "disclaimer": "இது நினைவூட்டும் கருவி மட்டுமே, மருத்துவ ஆலோசனை அல்ல.",
+    "medical_redirect": "மருந்து நேரத்தை மட்டுமே நினைவூட்ட முடியும். மருத்துவ கேள்விகளுக்கு மருத்துவர் அல்லது குடும்பத்தினரிடம் கேளுங்கள்."
+  },
+  "te-IN": {
+    "needs_native_review": true,
+    "greeting": "నమస్కారం {name}, మీ మందుల సమయం అయింది.",
+    "ask_dose": "{name}, మీరు {medicine} వేసుకున్నారా?",
+    "thanks": "ధన్యవాదాలు {name}, {medicine} వేసుకున్నట్లు నమోదు చేయబడింది.",
+    "remind_later": "పర్వాలేదు {name}. {minutes} నిమిషాల తర్వాత మళ్ళీ గుర్తు చేస్తాను.",
+    "did_not_catch": "నాకు స్పష్టంగా వినిపించలేదు. దయచేసి 'అవును' లేదా 'ఇంకా లేదు' అని చెప్పండి, లేదా కింద బటన్ నొక్కండి.",
+    "family_summary": "{name} ఈరోజు {total} మందులలో {taken} వేసుకున్నారు. {pending_note}",
+    "disclaimer": "ఇది కేవలం గుర్తు చేసే సాధనం మాత్రమే, వైద్య సలహా కాదు.",
+    "medical_redirect": "నేను మందుల సమయాన్ని మాత్రమే గుర్తు చేయగలను. వైద్య ప్రశ్నల కోసం దయచేసి డాక్టర్ లేదా కుటుంబ సభ్యులను అడగండి."
+  },
+  "bn-IN": {
+    "needs_native_review": true,
+    "greeting": "নমস্কার {name}, আপনার ওষুধের সময় হয়েছে।",
+    "ask_dose": "{name}, আপনি কি {medicine} খেয়েছেন?",
+    "thanks": "ধন্যবাদ {name}, {medicine} নেওয়া হয়েছে বলে লেখা হলো।",
+    "remind_later": "কোনো অসুবিধা নেই {name}। আমি {minutes} মিনিট পরে আবার মনে করিয়ে দেব।",
+    "did_not_catch": "আমি পরিষ্কার শুনতে পাইনি। অনুগ্রহ করে 'হ্যাঁ' বা 'এখনো না' বলুন, অথবা নিচের বোতামে চাপ দিন।",
+    "family_summary": "{name} আজ {total}টি ওষুধের মধ্যে {taken}টি খেয়েছেন। {pending_note}",
+    "disclaimer": "এটি শুধুই মনে করানোর যন্ত্র, কোনো চিকিৎসা পরামর্শ নয়।",
+    "medical_redirect": "আমি শুধু ওষুধের সময় মনে করিয়ে দিতে পারি। চিকিৎসার বিষয়ে অনুগ্রহ করে ডাক্তার বা পরিবারের কাউকে জিজ্ঞাসা করুন।"
+  },
+  "kn-IN": {
+    "needs_native_review": true,
+    "greeting": "ನಮಸ್ಕಾರ {name}, ನಿಮ್ಮ ಔಷಧಿಯ ಸಮಯವಾಗಿದೆ.",
+    "ask_dose": "{name}, ನೀವು {medicine} ತೆಗೆದುಕೊಂಡಿದ್ದೀರಾ?",
+    "thanks": "ಧನ್ಯವಾದಗಳು {name}, {medicine} ತೆಗೆದುಕೊಂಡಿದ್ದೀರಿ ಎಂದು ಗುರುತಿಸಲಾಗಿದೆ.",
+    "remind_later": "ಪರವಾಗಿಲ್ಲ {name}. {minutes} ನಿಮಿಷಗಳ ನಂತರ ಮತ್ತೆ ನೆನಪಿಸುತ್ತೇನೆ.",
+    "did_not_catch": "ನನಗೆ ಸ್ಪಷ್ಟವಾಗಿ ಕೇಳಿಸಲಿಲ್ಲ. ದಯವಿಟ್ಟು 'ಹೌದು' ಅಥವಾ 'ಇನ್ನೂ ಇಲ್ಲ' ಎಂದು ಹೇಳಿ, ಅಥವಾ ಕೆಳಗಿನ ಬಟನ್ ಒತ್ತಿರಿ.",
+    "family_summary": "{name} ಇಂದು {total} ಔಷಧಿಗಳಲ್ಲಿ {taken} ತೆಗೆದುಕೊಂಡಿದ್ದಾರೆ. {pending_note}",
+    "disclaimer": "ಇದು ಕೇವಲ ನೆನಪಿಸುವ ಸಾಧನ ಮಾತ್ರ, ವೈದ್ಯಕೀಯ ಸಲಹೆಯಲ್ಲ.",
+    "medical_redirect": "ನಾನು ಕೇವಲ ಔಷಧಿಯ ಸಮಯವನ್ನು ಮಾತ್ರ ನೆನಪಿಸಬಲ್ಲೆ. ವೈದ್ಯಕೀಯ ಪ್ರಶ್ನೆಗಳಿಗೆ ದಯವಿಟ್ಟು ವೈದ್ಯರು ಅಥವಾ ಕುಟುಂಬದವರನ್ನು ಕೇಳಿ."
+  },
+  "ml-IN": {
+    "needs_native_review": true,
+    "greeting": "നമസ്കാരം {name}, നിങ്ങളുടെ മരുന്നിന്റെ സമയമായി.",
+    "ask_dose": "{name}, നിങ്ങൾ {medicine} കഴിച്ചോ?",
+    "thanks": "നന്ദി {name}, {medicine} കഴിച്ചതായി രേഖപ്പെടുത്തിയിട്ടുണ്ട്.",
+    "remind_later": "കുഴപ്പമില്ല {name}. {minutes} മിനിറ്റിന് ശേഷം വീണ്ടും ഓർമ്മിപ്പിക്കാം.",
+    "did_not_catch": "വ്യക്തമായി കേട്ടില്ല. ദയവായി 'അതെ' അല്ലെങ്കിൽ 'ഇതുവരെ ഇല്ല' എന്ന് പറയുക, അല്ലെങ്കിൽ താഴെയുള്ള ബട്ടൺ അമർത്തുക.",
+    "family_summary": "{name} ഇന്ന് {total} മരുന്നുകളിൽ {taken} എണ്ണം കഴിച്ചു. {pending_note}",
+    "disclaimer": "ഇത് ഓർമ്മപ്പെടുത്താനുള്ള ഉപകരണം മാത്രമാണ്, വൈദ്യോപദേശമല്ല.",
+    "medical_redirect": "എനിക്ക് മരുന്നിന്റെ സമയം മാത്രമേ ഓർമ്മിപ്പിക്കാൻ കഴിയൂ. വൈദ്യപരമായ ചോദ്യങ്ങൾക്ക് ദയവായി ഡോക്ടറോടോ കുടുംബാംഗങ്ങളോടോ ചോദിക്കുക."
+  },
+  "pa-IN": {
+    "needs_native_review": true,
+    "greeting": "ਸਤ ਸ੍ਰੀ ਅਕਾਲ {name}, ਤੁਹਾਡੀ ਦਵਾਈ ਦਾ ਸਮਾਂ ਹੋ ਗਿਆ ਹੈ।",
+    "ask_dose": "{name}, ਕੀ ਤੁਸੀਂ {medicine} ਲੈ ਲਈ ਹੈ?",
+    "thanks": "ਧੰਨਵਾਦ {name}, {medicine} ਦਰਜ ਕਰ ਲਈ ਗਈ ਹੈ।",
+    "remind_later": "ਕੋਈ ਗੱਲ ਨਹੀਂ {name}। ਮੈਂ {minutes} ਮਿੰਟ ਬਾਅਦ ਫਿਰ ਯਾਦ ਕਰਾਵਾਂਗੀ।",
+    "did_not_catch": "ਮੈਨੂੰ ਸਾਫ਼ ਸੁਣਾਈ ਨਹੀਂ ਦਿੱਤਾ। ਕਿਰਪਾ ਕਰਕੇ 'ਹਾਂ' ਜਾਂ 'ਅਜੇ ਨਹੀਂ' ਬੋਲੋ, ਜਾਂ ਹੇਠਾਂ ਦਿੱਤਾ ਬਟਨ ਦਬਾਓ।",
+    "family_summary": "{name} ਨੇ ਅੱਜ {total} ਵਿੱਚੋਂ {taken} ਦਵਾਈਆਂ ਲਈਆਂ ਹਨ। {pending_note}",
+    "disclaimer": "ਇਹ ਸਿਰਫ਼ ਯਾਦ ਦਿਵਾਉਣ ਵਾਲਾ ਸਾਧਨ ਹੈ, ਡਾਕਟਰੀ ਸਲਾਹ ਨਹੀਂ।",
+    "medical_redirect": "ਮੈਂ ਸਿਰਫ਼ ਦਵਾਈ ਦਾ ਸਮਾਂ ਯਾਦ ਦਿਵਾ ਸਕਦੀ ਹਾਂ। ਡਾਕਟਰੀ ਸਵਾਲਾਂ ਲਈ ਕਿਰਪਾ ਕਰਕੇ ਡਾਕਟਰ ਜਾਂ ਪਰਿવાર ਨੂੰ ਪੁੱਛੋ।"
+  }
+}
