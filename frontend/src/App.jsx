@@ -9,15 +9,18 @@ import SkeletonLoader from './components/SkeletonLoader';
 import {
   fetchAlerts,
   fetchDosesToday,
+  fetchHealth,
   fetchSummary,
   subscribeToEvents,
-  updateSeniorLanguageAndRole
+  upsertAlert,
+  upsertDose
 } from './services/api';
 
 const SENIOR_LANG_STORAGE_KEY = 'dawai_saathi_senior_lang_v1';
 const FAMILY_LANG_STORAGE_KEY = 'dawai_saathi_family_lang_v1';
 const LEGACY_LANG_STORAGE_KEY = 'dawai_saathi_language_v1';
 const ROLE_STORAGE_KEY = 'dawai_saathi_role_v1';
+const PROFILE_STORAGE_KEY = 'dawai_saathi_profile_v1';
 
 function readInitialSeniorLanguage() {
   try {
@@ -39,9 +42,23 @@ function readInitialFamilyLanguage() {
   }
 }
 
+function readInitialProfile() {
+  try {
+    const raw = localStorage.getItem(PROFILE_STORAGE_KEY);
+    if (raw) {
+      const parsed = JSON.parse(raw);
+      if (parsed && typeof parsed === 'object') return parsed;
+    }
+  } catch {
+    // ignore storage errors
+  }
+  return { name: 'Dadi', family_contact: '+91 98000 00000 (Demo)' };
+}
+
 export default function App() {
   const [savedSeniorLanguage, setSavedSeniorLanguage] = useState(readInitialSeniorLanguage);
   const [familyLanguage, setFamilyLanguage] = useState(readInitialFamilyLanguage);
+  const [profile, setProfile] = useState(readInitialProfile);
 
   const [savedRole, setSavedRole] = useState(() => {
     try {
@@ -56,90 +73,118 @@ export default function App() {
   // First launch shows Language Picker for Senior until a language is chosen
   const [mode, setMode] = useState(() => (savedSeniorLanguage ? 'senior' : 'language'));
   const [returnMode, setReturnMode] = useState('senior');
-  const [pickerTarget, setPickerTarget] = useState('senior'); // 'senior' | 'family'
+  const [pickerTarget, setPickerTarget] = useState('senior');
 
   const [translations, setTranslations] = useState(null);
-  const [senior, setSenior] = useState(null);
   const [doses, setDoses] = useState([]);
   const [alerts, setAlerts] = useState([]);
   const [summary, setSummary] = useState(null);
+  const [serverHealth, setServerHealth] = useState(null);
 
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState('');
-  const [fastTimers, setFastTimers] = useState(true);
   const [activeReminderDoseId, setActiveReminderDoseId] = useState(null);
+  const [reminderSignal, setReminderSignal] = useState(null);
   const [lastInterpret, setLastInterpret] = useState(null);
   const [liveAnnouncement, setLiveAnnouncement] = useState('');
+
+  const refreshSummary = useCallback(async () => {
+    try {
+      const summaryRes = await fetchSummary();
+      setSummary(summaryRes);
+    } catch {
+      // ignore background summary refresh errors
+    }
+  }, []);
 
   const loadAppData = useCallback(async () => {
     setError('');
     try {
-      const [doseRes, alertRes, summaryRes] = await Promise.all([
+      const [doseRes, alertRes, summaryRes, healthRes] = await Promise.all([
         fetchDosesToday(),
         fetchAlerts(),
-        fetchSummary()
+        fetchSummary(),
+        fetchHealth().catch(() => null)
       ]);
 
-      setSenior(doseRes.senior);
       setDoses(doseRes.doses || []);
       setAlerts(alertRes.alerts || []);
       setSummary(summaryRes);
+      if (healthRes) setServerHealth(healthRes);
+      return true;
     } catch (err) {
-      setError(err.message || 'Could not load medicine data.');
+      setError(
+        err.message ||
+          'Could not connect to backend. The Render free-tier server may still be waking up.'
+      );
+      return false;
     }
   }, []);
 
+  // Voice flow step 1: on load, fetch doses, alerts, summary, and translations FIRST, then open SSE
   useEffect(() => {
     let active = true;
+    let unsubscribeSse = null;
+
     Promise.all([
       loadAppData(),
       fetch('/translations.json')
         .then((res) => (res.ok ? res.json() : null))
         .catch(() => null)
     ])
-      .then(([, transRes]) => {
+      .then(([initialOk, transRes]) => {
         if (!active) return;
         setTranslations(
           transRes || {
             'en-IN': {
               ask_dose: '{name}, did you take your {medicine}?',
               thanks: 'Thank you {name}, marked {medicine} as taken.',
-              remind_later: 'No problem {name}. I will remind you again in {minutes} minutes.',
+              remind_later: 'No problem {name}. I will remind you again later.',
               did_not_catch: 'I did not catch that clearly.',
               disclaimer: 'Reminder tool only, not medical advice.',
               medical_redirect: 'Please ask your doctor or family member.'
             }
           }
         );
-      })
-      .finally(() => {
-        if (active) setLoading(false);
+        setLoading(false);
+
+        if (initialOk) {
+          unsubscribeSse = subscribeToEvents({
+            onReminderDue: (dose) => {
+              setDoses((prev) => upsertDose(prev, dose));
+              setActiveReminderDoseId(dose.id);
+              setReminderSignal({ doseId: dose.id, seq: Date.now() });
+              refreshSummary();
+            },
+            onDoseUpdated: (dose) => {
+              setDoses((prev) => upsertDose(prev, dose));
+              refreshSummary();
+            },
+            onAlertCreated: (alert) => {
+              setAlerts((prev) => upsertAlert(prev, alert));
+              refreshSummary();
+            },
+            onReconnect: () => {
+              // Re-fetch doses & alerts because missed SSE events are not replayed
+              loadAppData();
+            }
+          });
+        }
       });
 
     return () => {
       active = false;
+      if (unsubscribeSse) unsubscribeSse();
     };
-  }, [loadAppData]);
+  }, [loadAppData, refreshSummary]);
 
-  useEffect(() => {
-    const unsubscribe = subscribeToEvents((evt) => {
-      if (evt.type === 'reminder_due' && evt.payload?.id) {
-        setActiveReminderDoseId(evt.payload.id);
-      }
-      loadAppData();
-    });
-    return unsubscribe;
-  }, [loadAppData]);
-
-  const handleSelectSeniorLanguage = async (code) => {
+  const handleSelectSeniorLanguage = (code) => {
     setSavedSeniorLanguage(code);
     try {
       localStorage.setItem(SENIOR_LANG_STORAGE_KEY, code);
     } catch {
       // ignore storage failure
     }
-    await updateSeniorLanguageAndRole(code, savedRole);
-    await loadAppData();
   };
 
   const handleSelectFamilyLanguage = (code) => {
@@ -151,20 +196,17 @@ export default function App() {
     }
   };
 
-  const handleSelectRole = async (role) => {
+  const handleSelectRole = (role) => {
     setSavedRole(role);
     try {
       localStorage.setItem(ROLE_STORAGE_KEY, role);
     } catch {
       // ignore storage failure
     }
-    await updateSeniorLanguageAndRole(seniorLanguage, role);
-    await loadAppData();
   };
 
   const handleOpenLanguagePicker = (target = null) => {
-    const resolvedTarget =
-      target || (mode === 'senior' ? 'senior' : 'family');
+    const resolvedTarget = target || (mode === 'senior' ? 'senior' : 'family');
     if (mode !== 'language') {
       setReturnMode(mode === 'setup' ? 'setup' : mode);
     }
@@ -172,21 +214,40 @@ export default function App() {
     setMode('language');
   };
 
-  const handleLanguageDone = async () => {
+  const handleLanguageDone = () => {
     if (pickerTarget === 'senior' && !savedSeniorLanguage) {
-      await handleSelectSeniorLanguage('hi-IN');
+      handleSelectSeniorLanguage('hi-IN');
     }
     setMode(returnMode === 'language' ? 'senior' : returnMode);
   };
 
+  const handleDoseUpdatedFromPost = useCallback(
+    (dose) => {
+      setDoses((prev) => upsertDose(prev, dose));
+      refreshSummary();
+    },
+    [refreshSummary]
+  );
+
   const handleReminderSimulated = (doseId) => {
     setActiveReminderDoseId(doseId);
+    setReminderSignal({ doseId, seq: Date.now() });
     setMode('senior');
   };
 
-  const effectiveSenior = senior
-    ? { ...senior, role: senior.role || savedRole, language_code: seniorLanguage }
-    : { id: 'senior-dadi', name: 'Dadi', role: savedRole, language_code: seniorLanguage };
+  const effectiveSenior = {
+    id: doses[0]?.senior_id || 1,
+    name: profile.name || 'Dadi',
+    role: savedRole,
+    language_code: seniorLanguage,
+    family_contact: profile.family_contact || '+91 98000 00000 (Demo)',
+    medicines: doses.map((d) => ({
+      id: d.id,
+      medicine: d.medicine,
+      dose_amount: d.dose_amount || '1 tablet',
+      time: d.time
+    }))
+  };
 
   const activeLanguage =
     mode === 'senior'
@@ -218,11 +279,14 @@ export default function App() {
 
       <main className="app-main">
         {loading ? (
-          <SkeletonLoader />
+          <SkeletonLoader message="Connecting to server... First request on Render free tier can take 30 to 60 seconds." />
         ) : error ? (
           <div className="state-box state-box--error" role="alert">
-            <p style={{ margin: 0, fontWeight: 600 }}>Could not reach medicine schedule</p>
+            <p style={{ margin: 0, fontWeight: 600 }}>Could not reach medicine server</p>
             <p style={{ margin: 0 }}>{error}</p>
+            <p style={{ margin: 0, fontSize: '14px', color: 'var(--text-muted)' }}>
+              If you see a CORS error in console, ask the backend owner to allow this origin ({window.location.origin}).
+            </p>
             <button type="button" className="btn-secondary" onClick={loadAppData}>
               Retry
             </button>
@@ -246,16 +310,19 @@ export default function App() {
             senior={effectiveSenior}
             familyLanguage={familyLanguage}
             seniorLanguage={seniorLanguage}
-            onSaved={async (newSeniorLang, newRole) => {
-              setSavedSeniorLanguage(newSeniorLang);
-              setSavedRole(newRole);
+            onSaved={async (newSeniorLang, newRole, newName, newContact) => {
+              handleSelectSeniorLanguage(newSeniorLang);
+              handleSelectRole(newRole);
+              const nextProfile = {
+                name: newName || 'Dadi',
+                family_contact: newContact || '+91 98000 00000 (Demo)'
+              };
+              setProfile(nextProfile);
               try {
-                localStorage.setItem(SENIOR_LANG_STORAGE_KEY, newSeniorLang);
-                localStorage.setItem(ROLE_STORAGE_KEY, newRole);
+                localStorage.setItem(PROFILE_STORAGE_KEY, JSON.stringify(nextProfile));
               } catch {
                 // ignore storage failure
               }
-              await loadAppData();
               setMode('family');
             }}
             onCancel={() => setMode('family')}
@@ -266,13 +333,13 @@ export default function App() {
             doses={doses}
             alerts={alerts}
             summary={summary}
+            serverHealth={serverHealth}
             familyLanguage={familyLanguage}
             translations={translations}
-            fastTimers={fastTimers}
             lastInterpret={lastInterpret}
-            onToggleFastTimers={setFastTimers}
             onOpenSetup={() => setMode('setup')}
             onDataChanged={loadAppData}
+            onDoseUpdated={handleDoseUpdatedFromPost}
             onReminderSimulated={handleReminderSimulated}
             onInterpretRecorded={setLastInterpret}
             onAnnounce={setLiveAnnouncement}
@@ -283,10 +350,10 @@ export default function App() {
             doses={doses}
             languageCode={seniorLanguage}
             translations={translations}
-            fastTimers={fastTimers}
             activeReminderDoseId={activeReminderDoseId}
+            reminderSignal={reminderSignal}
             onLanguageChange={handleSelectSeniorLanguage}
-            onDataChanged={loadAppData}
+            onDoseUpdated={handleDoseUpdatedFromPost}
             onInterpretRecorded={setLastInterpret}
             onAnnounce={setLiveAnnouncement}
           />

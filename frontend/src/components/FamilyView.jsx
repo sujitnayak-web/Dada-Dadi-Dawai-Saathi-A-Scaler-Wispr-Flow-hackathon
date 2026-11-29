@@ -9,20 +9,13 @@ import {
   Phone,
   Printer,
   RotateCcw,
-  Settings,
   Volume2,
   X
 } from 'lucide-react';
 import { resolveSeniorDisplay } from '../data/honorifics';
 import { getLocaleStrings, interpolate } from '../data/localeStrings';
 import { localizeMedicineName } from '../data/uiStrings';
-import {
-  formatTime12h,
-  isMockMode,
-  markMockDoseEscalation,
-  resetDemo,
-  simulateReminder
-} from '../services/api';
+import { formatTime12h, resetDemo, simulateReminder } from '../services/api';
 import { speakText } from '../services/speech';
 
 function StatusChip({ status, labels }) {
@@ -42,12 +35,32 @@ function StatusChip({ status, labels }) {
       </span>
     );
   }
+  if (status === 'pending') {
+    return (
+      <span className="status-chip status-chip--pending">
+        <Clock size={14} strokeWidth={1.75} aria-hidden="true" />
+        <span>{labels.statusPending}</span>
+      </span>
+    );
+  }
+  // Graceful fallback for any unknown status value
   return (
-    <span className="status-chip status-chip--pending">
+    <span className="status-chip status-chip--unknown">
       <Clock size={14} strokeWidth={1.75} aria-hidden="true" />
-      <span>{labels.statusPending}</span>
+      <span>{String(status || 'Unknown')}</span>
     </span>
   );
+}
+
+const DEMO_WEEK_BASELINES = {
+  'bp tablet': ['taken', 'missed', 'taken', 'taken', 'missed', 'taken'],
+  'sugar tablet': ['taken', 'taken', 'taken', 'taken', 'taken', 'taken'],
+  'calcium': ['taken', 'taken', 'missed', 'taken', 'taken', 'taken']
+};
+
+function getBaselineHistory(medicineName) {
+  const key = String(medicineName || '').trim().toLowerCase();
+  return DEMO_WEEK_BASELINES[key] || ['taken', 'taken', 'taken', 'taken', 'taken', 'taken'];
 }
 
 function buildWeeklyStats(doses) {
@@ -59,7 +72,7 @@ function buildWeeklyStats(doses) {
   doses.forEach((dose) => {
     const history = Array.isArray(dose.weekHistory)
       ? dose.weekHistory
-      : ['taken', 'taken', 'taken', 'taken', 'taken', 'taken'];
+      : getBaselineHistory(dose.medicine);
     const week = [...history.slice(-6), dose.status];
     totalSlots += week.length;
     takenSlots += week.filter((s) => s === 'taken').length;
@@ -78,13 +91,14 @@ export default function FamilyView({
   senior,
   doses,
   alerts,
+  summary,
+  serverHealth,
   familyLanguage,
   translations,
-  fastTimers,
   lastInterpret,
-  onToggleFastTimers,
   onOpenSetup,
   onDataChanged,
+  onDoseUpdated,
   onReminderSimulated,
   onInterpretRecorded,
   onAnnounce
@@ -92,6 +106,7 @@ export default function FamilyView({
   const [drawerOpen, setDrawerOpen] = useState(false);
   const [spokenSummaryVisible, setSpokenSummaryVisible] = useState(false);
   const [callNote, setCallNote] = useState('');
+  const [demoNotice, setDemoNotice] = useState('');
   const [busyAction, setBusyAction] = useState(false);
 
   const L = getLocaleStrings(familyLanguage).family;
@@ -108,10 +123,11 @@ export default function FamilyView({
   const totalCount = doses.length;
   const takenCount = doses.filter((d) => d.status === 'taken').length;
   const pendingDoses = doses.filter((d) => d.status === 'pending');
-  const missedCount = doses.filter(
-    (d) => d.status === 'missed' || d.status === 'no_response'
-  ).length;
+  const noResponseCount = doses.filter((d) => d.status === 'no_response').length;
+  const missedCount = doses.filter((d) => d.status === 'missed').length;
   const progressPct = totalCount > 0 ? Math.round((takenCount / totalCount) * 100) : 0;
+
+  const weekly = buildWeeklyStats(doses);
 
   let pendingNote = '';
   if (totalCount > 0 && takenCount === totalCount) {
@@ -122,26 +138,37 @@ export default function FamilyView({
       time: formatTime12h(next.time),
       medicine: localizeMedicineName(next.medicine, familyLanguage)
     });
-  } else if (missedCount > 0) {
-    pendingNote = interpolate(L.followupNote, { count: missedCount });
+  } else if (missedCount + noResponseCount > 0) {
+    pendingNote = interpolate(L.followupNote, { count: missedCount + noResponseCount });
   }
 
   const t = translations?.[familyLanguage] || translations?.['en-IN'];
-  const summaryText = t?.family_summary
-    ? interpolate(t.family_summary, {
-        name: seniorName,
-        taken: takenCount,
-        total: totalCount,
-        pending_note: pendingNote
-      }).trim()
-    : `${seniorName} took ${takenCount} of ${totalCount} medicines today. ${pendingNote}`.trim();
+  const summaryInSync =
+    summary?.text &&
+    summary?.counts?.taken === takenCount &&
+    summary?.counts?.total === totalCount &&
+    summary?.counts?.pending === pendingDoses.length;
+
+  const summaryText =
+    familyLanguage === 'en-IN' && summaryInSync
+      ? summary.text
+      : t?.family_summary
+        ? interpolate(t.family_summary, {
+            name: seniorName,
+            taken: takenCount,
+            total: totalCount,
+            pending_note: pendingNote
+          }).trim()
+        : `${seniorName} took ${takenCount} of ${totalCount} medicines today. ${pendingNote}`.trim();
 
   let localizedAlertText = latestAlert?.text || '';
-  if (latestAlert) {
-    const matchedDose = doses.find((d) => d.id === latestAlert.dose_id);
+  if (latestAlert && familyLanguage !== 'en-IN') {
+    const matchedDose = doses.find((d) => Number(d.id) === Number(latestAlert.dose_id));
     if (matchedDose) {
       const alertTemplate =
-        latestAlert.severity === 'red' ? L.missedAlertText : L.noResponseAlertText;
+        latestAlert.kind === 'missed' || latestAlert.severity === 'red'
+          ? L.missedAlertText
+          : L.noResponseAlertText;
       localizedAlertText = interpolate(alertTemplate, {
         name: seniorName,
         time: formatTime12h(matchedDose.time),
@@ -150,27 +177,36 @@ export default function FamilyView({
     }
   }
 
-  const weekly = buildWeeklyStats(doses);
-
   const handleAskSummary = async () => {
     setSpokenSummaryVisible(true);
     if (onAnnounce) onAnnounce(summaryText);
 
     await speakText(summaryText, familyLanguage, {
       onNoVoice: () => {
-        speakText(summaryText, 'en-IN');
+        if (familyLanguage !== 'en-IN') {
+          speakText(summary?.text || summaryText, 'en-IN');
+        }
       }
     });
   };
 
   const handleSimulateReminder = async () => {
     setBusyAction(true);
+    setDemoNotice('');
     try {
       const res = await simulateReminder();
+      if (res?.dose && onDoseUpdated) onDoseUpdated(res.dose);
       if (onDataChanged) await onDataChanged();
       if (onReminderSimulated && res?.dose?.id) {
         onReminderSimulated(res.dose.id);
       }
+    } catch (err) {
+      // Branch on HTTP status (404 when no pending doses are left)
+      setDemoNotice(
+        err.status === 404
+          ? err.message || 'No pending dose left to simulate. Click Reset first.'
+          : err.message || 'Could not simulate reminder.'
+      );
     } finally {
       setBusyAction(false);
     }
@@ -178,22 +214,18 @@ export default function FamilyView({
 
   const handleResetDemo = async () => {
     setBusyAction(true);
+    setDemoNotice('');
     try {
       await resetDemo();
       setSpokenSummaryVisible(false);
       setCallNote('');
       if (onInterpretRecorded) onInterpretRecorded(null);
       if (onDataChanged) await onDataChanged();
+    } catch (err) {
+      setDemoNotice(err.message || 'Could not reset demo doses.');
     } finally {
       setBusyAction(false);
     }
-  };
-
-  const handleTriggerDemoAlert = async () => {
-    const target = doses.find((d) => d.status !== 'taken') || doses[0];
-    if (!target) return;
-    markMockDoseEscalation(target.id, 'missed');
-    if (onDataChanged) await onDataChanged();
   };
 
   const sanitizedTel = (senior?.family_contact || '+919800000000').replace(/[^+\d]/g, '');
@@ -241,13 +273,12 @@ export default function FamilyView({
             {interpolate(L.emptySchedule, { name: seniorName })}
           </p>
           <button type="button" className="btn-secondary" onClick={onOpenSetup}>
-            <Settings size={16} strokeWidth={1.75} aria-hidden="true" />
             <span>{L.addInSetup}</span>
           </button>
         </div>
       ) : (
         <div className="family-grid">
-          {/* Left column on desktop: Medicine chart + summary + 7-day clinic pattern */}
+          {/* Left column on desktop: Medicine chart + live summary + live counts */}
           <div className="family-left">
             <div className="chart-card" role="table" aria-label={L.chartHeading}>
               {doses.map((dose, idx) => (
@@ -261,9 +292,6 @@ export default function FamilyView({
                   </span>
                   <span role="cell" className="chart-medicine">
                     <span>{localizeMedicineName(dose.medicine, familyLanguage)}</span>
-                    {dose.dose_amount && dose.dose_amount !== '1 tablet' && (
-                      <span className="chart-dose-note"> · {dose.dose_amount}</span>
-                    )}
                   </span>
                   <span role="cell">
                     <StatusChip status={dose.status} labels={L} />
@@ -289,7 +317,7 @@ export default function FamilyView({
                 {doses.map((dose) => {
                   const history = Array.isArray(dose.weekHistory)
                     ? dose.weekHistory
-                    : ['taken', 'taken', 'taken', 'taken', 'taken', 'taken'];
+                    : getBaselineHistory(dose.medicine);
                   const sevenDays = [...history.slice(-6), dose.status];
                   const medDisplay = localizeMedicineName(dose.medicine, familyLanguage);
                   return (
@@ -300,7 +328,7 @@ export default function FamilyView({
                           <span
                             key={dayIdx}
                             className={`week-dot week-dot--${st}`}
-                            title={dayIdx === 6 ? `Today: ${st}` : `Day -${6 - dayIdx}: ${st}`}
+                            title={dayIdx === 6 ? `Today (live): ${st}` : `Day -${6 - dayIdx}: ${st}`}
                           />
                         ))}
                       </div>
@@ -318,6 +346,9 @@ export default function FamilyView({
                   })}
                 </p>
               )}
+              <p className="weekly-baseline-note">
+                Last dot = live today status · First 6 dots = demo baseline
+              </p>
             </div>
           </div>
 
@@ -334,6 +365,12 @@ export default function FamilyView({
                   />
                   <p className="alert-text">{localizedAlertText}</p>
                 </div>
+
+                {alerts.length > 1 && (
+                  <p className="sms-preview" style={{ margin: 0 }}>
+                    +{alerts.length - 1} earlier alert{alerts.length > 2 ? 's' : ''} today
+                  </p>
+                )}
 
                 <div className="sms-preview">
                   <MessageSquare size={14} strokeWidth={1.75} aria-hidden="true" />
@@ -406,14 +443,12 @@ export default function FamilyView({
 
               {drawerOpen && (
                 <div className="drawer-content">
-                  <label className="checkbox-row">
-                    <input
-                      type="checkbox"
-                      checked={fastTimers}
-                      onChange={(e) => onToggleFastTimers(e.target.checked)}
-                    />
-                    <span>{L.fastTimers}</span>
-                  </label>
+                  {serverHealth && (
+                    <p style={{ margin: 0, fontSize: '13px', color: 'var(--text-muted)' }}>
+                      Server status: Connected ·{' '}
+                      {serverHealth.demoMode ? 'DEMO_MODE ON (seconds)' : 'Normal schedule'}
+                    </p>
+                  )}
 
                   <div className="drawer-actions">
                     <button
@@ -424,17 +459,6 @@ export default function FamilyView({
                     >
                       {L.simulateReminder}
                     </button>
-
-                    {isMockMode() && (
-                      <button
-                        type="button"
-                        className="btn-secondary"
-                        onClick={handleTriggerDemoAlert}
-                        disabled={busyAction}
-                      >
-                        {L.simulateMissed}
-                      </button>
-                    )}
 
                     <button
                       type="button"
@@ -447,12 +471,18 @@ export default function FamilyView({
                     </button>
                   </div>
 
+                  {demoNotice && (
+                    <p className="voice-brain-reason" role="status">
+                      {demoNotice}
+                    </p>
+                  )}
+
                   {interpretData && (
                     <div className="voice-brain-card" aria-label={L.voiceBrainTitle}>
                       <div className="voice-brain-head">
                         <strong>{L.voiceBrainTitle}</strong>
                         <span className={`intent-badge intent-badge--${interpretData.intent}`}>
-                          {interpretData.intent}
+                          {interpretData.intent || 'unknown'}
                         </span>
                       </div>
                       <p className="voice-brain-line">
@@ -468,7 +498,9 @@ export default function FamilyView({
                           <span className="confidence-threshold" title="0.75 threshold" />
                         </div>
                       </div>
-                      <p className="voice-brain-reason">{interpretData.reason}</p>
+                      {interpretData.message && (
+                        <p className="voice-brain-reason">{interpretData.message}</p>
+                      )}
                     </div>
                   )}
                 </div>

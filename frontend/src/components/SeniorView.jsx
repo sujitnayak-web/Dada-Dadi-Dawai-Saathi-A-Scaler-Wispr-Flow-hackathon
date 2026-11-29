@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import {
   CheckCircle2,
   ChevronDown,
@@ -18,10 +18,9 @@ import {
   getUiStrings,
   localizeMedicineName
 } from '../data/uiStrings';
-import { formatTime12h, markMockDoseEscalation, submitDoseResponse } from '../services/api';
+import { formatTime12h, submitDoseResponse } from '../services/api';
 import {
   hasSpeechRecognition,
-  playSoftChime,
   speakText,
   startRecognition,
   stopSpeaking
@@ -47,10 +46,10 @@ export default function SeniorView({
   doses,
   languageCode,
   translations,
-  fastTimers,
   activeReminderDoseId,
+  reminderSignal,
   onLanguageChange,
-  onDataChanged,
+  onDoseUpdated,
   onInterpretRecorded,
   onAnnounce
 }) {
@@ -59,11 +58,15 @@ export default function SeniorView({
   const t = translations?.[languageCode] || translations?.['en-IN'] || {};
   const seniorDisplay = resolveSeniorDisplay(senior, languageCode);
 
-  const pendingDoses = doses.filter((d) => d.status === 'pending');
+  const pendingDoses = doses.filter(
+    (d) => d.status === 'pending' || d.status === 'no_response'
+  );
   const activeDose =
-    pendingDoses.find((d) => d.id === activeReminderDoseId) || pendingDoses[0] || null;
+    pendingDoses.find((d) => Number(d.id) === Number(activeReminderDoseId)) ||
+    pendingDoses[0] ||
+    null;
   const nextDose = activeDose
-    ? pendingDoses.find((d) => d.id !== activeDose.id) || null
+    ? pendingDoses.find((d) => Number(d.id) !== Number(activeDose.id)) || null
     : null;
 
   const [listening, setListening] = useState(false);
@@ -81,18 +84,14 @@ export default function SeniorView({
   const demoPhrases = getDemoPhrasesForLanguage(languageCode);
 
   const recognitionRef = useRef(null);
-  const reRemindTimerRef = useRef(null);
+  const lastHandledReminderSeqRef = useRef(0);
 
   const weekdayLabel = new Date().toLocaleDateString('en-IN', { weekday: 'long' });
   const timeOfDay = getTimeOfDayMeta(activeDose?.time);
   const TimeIcon = timeOfDay.Icon;
 
-  const doseSuffix =
-    activeDose?.dose_amount && activeDose.dose_amount !== '1 tablet'
-      ? ` (${activeDose.dose_amount})`
-      : '';
   const localizedMed = activeDose
-    ? `${localizeMedicineName(activeDose.medicine, languageCode)}${doseSuffix}`
+    ? localizeMedicineName(activeDose.medicine, languageCode)
     : '';
   const questionText = activeDose
     ? fillTemplate(t.ask_dose || '{name}, did you take your {medicine}?', {
@@ -101,7 +100,7 @@ export default function SeniorView({
       })
     : '';
   const englishSubQuestion = activeDose
-    ? `${seniorDisplay.romanName}, did you take your ${activeDose.medicine}${doseSuffix}?`
+    ? `${seniorDisplay.romanName}, did you take your ${activeDose.medicine}?`
     : '';
 
   useEffect(() => {
@@ -113,217 +112,295 @@ export default function SeniorView({
       if (recognitionRef.current) {
         recognitionRef.current.stop();
       }
-      if (reRemindTimerRef.current) {
-        clearTimeout(reRemindTimerRef.current);
-      }
       stopSpeaking();
     };
   }, [activeDose?.id, languageCode]);
 
-  const speakLine = async (line) => {
-    if (!line) return;
-    if (onAnnounce) onAnnounce(line);
+  const speakLine = useCallback(
+    async (line, speakLang = languageCode) => {
+      if (!line) return;
+      if (onAnnounce) onAnnounce(line);
 
-    await speakText(line, languageCode, {
-      onNoVoice: () => {
-        setNoVoiceLang(languageCode);
+      await speakText(line, speakLang, {
+        onNoVoice: () => {
+          if (speakLang === languageCode) {
+            setNoVoiceLang(languageCode);
+          }
+        }
+      });
+    },
+    [languageCode, onAnnounce]
+  );
+
+  const handleActionResult = useCallback(
+    async (result, doseSnapshot, rawTranscript, listenFn, currentRetry = 0) => {
+      if (onInterpretRecorded) {
+        onInterpretRecorded({
+          transcript: rawTranscript || '',
+          interpret: {
+            intent: result.intent,
+            confidence: result.confidence,
+            message: result.message,
+            retry: result.retry
+          },
+          dose: doseSnapshot
+        });
       }
-    });
-  };
+
+      if (result.dose && onDoseUpdated) {
+        onDoseUpdated(result.dose);
+      }
+
+      // 1. Medical question guard: show ONLY the backend's fixed safe message.
+      if (result.intent === 'medical_question') {
+        const backendSafeMsg =
+          result.message || 'Please ask your doctor or family about this.';
+        setFeedback({ type: 'warning', text: backendSafeMsg });
+        await speakLine(backendSafeMsg, 'en-IN');
+        return;
+      }
+
+      // 2. Unclear / retry: ask again (max 2 retries = 3 attempts; backend escalates on silence)
+      if (result.retry) {
+        const nextRetry = currentRetry + 1;
+        setRetryCount(nextRetry);
+
+        const retryMsg =
+          languageCode === 'en-IN'
+            ? result.message || t.did_not_catch
+            : fillTemplate(
+                t.did_not_catch ||
+                  'I did not catch that clearly. Please say Yes or Not yet.',
+                {
+                  name: seniorDisplay.nativeName,
+                  status: result.dose?.status || 'pending',
+                  time: formatTime12h(doseSnapshot.time)
+                }
+              );
+
+        if (nextRetry <= 2) {
+          setFeedback({ type: 'warning', text: retryMsg });
+          await speakLine(retryMsg);
+          if (listenFn && !micDenied && !micUnsupported) {
+            listenFn(nextRetry);
+          }
+        } else {
+          setFeedback({ type: 'warning', text: ui.switchToButtons });
+          await speakLine(ui.switchToButtons);
+        }
+        return;
+      }
+
+      // 3. Confirmed yes: ONLY trust dose.status === 'taken' from backend
+      if (result.intent === 'yes' && result.dose?.status === 'taken') {
+        const medLocalized = localizeMedicineName(doseSnapshot.medicine, languageCode);
+        const nextInfo = nextDose
+          ? `${ui.nextDosePrefix}: ${localizeMedicineName(nextDose.medicine, languageCode)} (${formatTime12h(nextDose.time)})`
+          : '';
+        const thanksMsg =
+          languageCode === 'en-IN' && result.message
+            ? result.message
+            : fillTemplate(
+                t.thanks || 'Thank you {name}, marked {medicine} as taken.',
+                {
+                  name: seniorDisplay.nativeName,
+                  medicine: medLocalized,
+                  status: result.dose.status,
+                  time: formatTime12h(doseSnapshot.time)
+                }
+              );
+        const fullFeedback = nextInfo ? `${thanksMsg} ${nextInfo}` : thanksMsg;
+        setFeedback({ type: 'success', text: fullFeedback });
+        setRetryCount(0);
+        await speakLine(thanksMsg);
+        return;
+      }
+
+      // 4. Not yet / No: stays pending; backend schedules the next reminder
+      if (result.intent === 'not_yet' || result.intent === 'no') {
+        const laterMsg =
+          languageCode === 'en-IN' && result.message
+            ? result.message
+            : fillTemplate(
+                t.remind_later ||
+                  'No problem {name}. I will remind you again later.',
+                {
+                  name: seniorDisplay.nativeName,
+                  minutes: 15,
+                  status: result.dose?.status || 'pending',
+                  time: formatTime12h(doseSnapshot.time)
+                }
+              );
+
+        setFeedback({ type: 'info', text: laterMsg });
+        setRetryCount(0);
+        await speakLine(laterMsg);
+        return;
+      }
+
+      // 5. Fallback for any other backend message (e.g. already missed / unknown status)
+      if (result.message) {
+        setFeedback({ type: 'info', text: result.message });
+      }
+    },
+    [
+      languageCode,
+      micDenied,
+      micUnsupported,
+      nextDose,
+      onDoseUpdated,
+      onInterpretRecorded,
+      seniorDisplay.nativeName,
+      speakLine,
+      t,
+      ui.nextDosePrefix,
+      ui.switchToButtons
+    ]
+  );
+
+  const beginListening = useCallback(
+    async (currentRetryCount = 0) => {
+      if (!activeDose || listening || submitting) return;
+      if (micUnsupported || micDenied) return;
+
+      stopSpeaking();
+      setListening(true);
+      setTranscriptPreview('');
+
+      const session = startRecognition(languageCode, { timeoutMs: 12000 });
+      recognitionRef.current = session;
+
+      try {
+        const { transcript } = await session.promise;
+        setListening(false);
+
+        const trimmed = String(transcript || '').trim();
+        if (!trimmed) {
+          throw Object.assign(new Error('No speech captured'), { code: 'no-speech' });
+        }
+
+        setTranscriptPreview(trimmed);
+        setSubmitting(true);
+
+        const res = await submitDoseResponse(activeDose.id, {
+          transcript: trimmed,
+          language: languageCode
+        });
+
+        setSubmitting(false);
+        await handleActionResult(res, activeDose, trimmed, beginListening, currentRetryCount);
+      } catch (err) {
+        setListening(false);
+        setSubmitting(false);
+
+        if (err.code === 'not-allowed') {
+          setMicDenied(true);
+          setFeedback({ type: 'warning', text: ui.micDeniedBody });
+          return;
+        }
+
+        if (err.code === 'unsupported') {
+          setFeedback({ type: 'warning', text: ui.micUnsupportedBody });
+          return;
+        }
+
+        if (err.code === 'aborted') {
+          return;
+        }
+
+        if (err.code === 'no-speech' || err.code === 'recognition-error') {
+          const nextRetry = currentRetryCount + 1;
+          setRetryCount(nextRetry);
+
+          if (nextRetry <= 2) {
+            const promptAgain = fillTemplate(t.did_not_catch || questionText, {
+              name: seniorDisplay.nativeName
+            });
+            setFeedback({ type: 'warning', text: promptAgain });
+            await speakLine(promptAgain);
+            beginListening(nextRetry);
+          } else {
+            setFeedback({ type: 'warning', text: ui.switchToButtons });
+          }
+          return;
+        }
+
+        setFeedback({ type: 'warning', text: err.message || 'Could not send reply.' });
+      }
+    },
+    [
+      activeDose,
+      handleActionResult,
+      languageCode,
+      listening,
+      micDenied,
+      micUnsupported,
+      questionText,
+      seniorDisplay.nativeName,
+      speakLine,
+      submitting,
+      t.did_not_catch,
+      ui.micDeniedBody,
+      ui.micUnsupportedBody,
+      ui.switchToButtons
+    ]
+  );
+
+  // Voice flow step 2: On reminder_due SSE event, speak reminder then start SpeechRecognition
+  useEffect(() => {
+    if (!reminderSignal?.seq) return;
+    if (reminderSignal.seq === lastHandledReminderSeqRef.current) return;
+    if (!activeDose || Number(activeDose.id) !== Number(reminderSignal.doseId)) return;
+
+    lastHandledReminderSeqRef.current = reminderSignal.seq;
+    setFeedback({ type: 'info', text: questionText });
+
+    let cancelled = false;
+    (async () => {
+      await speakLine(questionText);
+      if (!cancelled && !micDenied && !micUnsupported) {
+        beginListening(0);
+      }
+    })();
+
+    return () => {
+      cancelled = true;
+    };
+  }, [
+    reminderSignal,
+    activeDose,
+    questionText,
+    speakLine,
+    beginListening,
+    micDenied,
+    micUnsupported
+  ]);
 
   const handleReplayQuestion = () => {
     if (!questionText) return;
     speakLine(questionText);
   };
 
-  const handleActionResult = async (result, doseSnapshot, rawTranscript) => {
-    if (onInterpretRecorded && result?.interpret) {
-      onInterpretRecorded({
-        transcript: rawTranscript || '',
-        interpret: result.interpret,
-        dose: doseSnapshot
-      });
-    }
-
-    const medLocalized = localizeMedicineName(doseSnapshot.medicine, languageCode);
-
-    if (result.medical_question) {
-      const msg = t.medical_redirect || 'Please ask your doctor or family member.';
-      setFeedback({ type: 'warning', text: msg });
-      await speakLine(msg);
-      return;
-    }
-
-    if (result.retry) {
-      const nextRetry = retryCount + 1;
-      setRetryCount(nextRetry);
-
-      if (nextRetry < 2) {
-        const retryMsg =
-          t.did_not_catch ||
-          'I did not catch that clearly. Please say Yes or Not yet.';
-        setFeedback({ type: 'warning', text: retryMsg });
-        await speakLine(retryMsg);
-        beginListening(nextRetry);
-      } else {
-        const fallbackMsg = ui.switchToButtons;
-        setFeedback({ type: 'warning', text: fallbackMsg });
-        await speakLine(fallbackMsg);
-      }
-      return;
-    }
-
-    if (result.dose?.status === 'taken') {
-      const nextInfo = nextDose
-        ? `${ui.nextDosePrefix}: ${localizeMedicineName(nextDose.medicine, languageCode)} (${formatTime12h(nextDose.time)})`
-        : '';
-      const thanksMsg = fillTemplate(t.thanks || 'Thank you {name}, marked {medicine} as taken.', {
-        name: seniorDisplay.nativeName,
-        medicine: medLocalized
-      });
-      const fullFeedback = nextInfo ? `${thanksMsg} ${nextInfo}` : thanksMsg;
-      setFeedback({ type: 'success', text: fullFeedback });
-      setRetryCount(0);
-      await speakLine(thanksMsg);
-      if (onDataChanged) await onDataChanged();
-      return;
-    }
-
-    if (result.re_remind) {
-      const delayMs = fastTimers ? 15000 : 15 * 60 * 1000;
-      const baseLaterMsg = fillTemplate(
-        t.remind_later || 'No problem {name}. I will remind you again in {minutes} minutes.',
-        { name: seniorDisplay.nativeName, minutes: 15 }
-      );
-      const laterMsg = fastTimers
-        ? `${baseLaterMsg} (Demo fast timer: 15s)`
-        : baseLaterMsg;
-
-      setFeedback({
-        type: 'info',
-        text: laterMsg
-      });
-      setRetryCount(0);
-      await speakLine(baseLaterMsg);
-      if (onDataChanged) await onDataChanged();
-
-      if (reRemindTimerRef.current) clearTimeout(reRemindTimerRef.current);
-      reRemindTimerRef.current = setTimeout(() => {
-        playSoftChime();
-        speakLine(questionText);
-        setFeedback({ type: 'info', text: questionText });
-      }, delayMs);
-    }
-  };
-
-  const beginListening = async (currentRetryCount = retryCount) => {
-    if (!activeDose || listening || submitting) return;
-    if (micUnsupported || micDenied) return;
-
-    stopSpeaking();
-    setListening(true);
-    setTranscriptPreview('');
-
-    const timeoutMs = fastTimers ? 5000 : 20000;
-    const session = startRecognition(languageCode, { timeoutMs });
-    recognitionRef.current = session;
-
-    try {
-      const { transcript, confidence } = await session.promise;
-      setListening(false);
-      setTranscriptPreview(transcript);
-      setSubmitting(true);
-
-      const res = await submitDoseResponse(activeDose.id, {
-        transcript,
-        language: languageCode,
-        expected_medicine: activeDose.medicine,
-        recognition_confidence: confidence
-      });
-
-      setSubmitting(false);
-      await handleActionResult(res, activeDose, transcript);
-    } catch (err) {
-      setListening(false);
-
-      if (err.code === 'not-allowed') {
-        setMicDenied(true);
-        setFeedback({ type: 'warning', text: ui.micDeniedBody });
-        return;
-      }
-
-      if (err.code === 'unsupported') {
-        setFeedback({ type: 'warning', text: ui.micUnsupportedBody });
-        return;
-      }
-
-      if (err.code === 'aborted') {
-        return;
-      }
-
-      const nextRetry = currentRetryCount + 1;
-      setRetryCount(nextRetry);
-
-      if (nextRetry < 2) {
-        const promptAgain = t.did_not_catch || questionText;
-        setFeedback({ type: 'warning', text: promptAgain });
-        await speakLine(promptAgain);
-        beginListening(nextRetry);
-      } else {
-        markMockDoseEscalation(activeDose.id, 'no_response');
-        setFeedback({ type: 'warning', text: ui.switchToButtons });
-        if (onDataChanged) await onDataChanged();
-      }
-    }
-  };
-
-  const handleButtonTap = async (action) => {
-    if (!activeDose || submitting) return;
+  const submitTextReply = async (rawText) => {
+    const trimmed = String(rawText || '').trim();
+    if (!trimmed || !activeDose || submitting) return;
     if (recognitionRef.current) {
       recognitionRef.current.stop();
       setListening(false);
     }
 
-    const label = action === 'yes' ? ui.yesButton : ui.notYetButton;
+    setTranscriptPreview(trimmed);
     setSubmitting(true);
     try {
       const res = await submitDoseResponse(activeDose.id, {
-        transcript: label,
-        language: languageCode,
-        expected_medicine: activeDose.medicine,
-        recognition_confidence: 1,
-        directAction: action
+        transcript: trimmed,
+        language: languageCode
       });
       setSubmitting(false);
-      await handleActionResult(res, activeDose, label);
+      await handleActionResult(res, activeDose, trimmed, beginListening);
     } catch (err) {
       setSubmitting(false);
-      setFeedback({ type: 'warning', text: err.message });
-    }
-  };
-
-  const handleDemoPhraseTest = async (phraseText) => {
-    const phrase = phraseText.trim();
-    if (!phrase || !activeDose || submitting) return;
-    if (recognitionRef.current) {
-      recognitionRef.current.stop();
-      setListening(false);
-    }
-
-    setTranscriptPreview(phrase);
-    setSubmitting(true);
-    try {
-      const res = await submitDoseResponse(activeDose.id, {
-        transcript: phrase,
-        language: languageCode,
-        expected_medicine: activeDose.medicine,
-        recognition_confidence: 0.9
-      });
-      setSubmitting(false);
-      await handleActionResult(res, activeDose, phrase);
-    } catch (err) {
-      setSubmitting(false);
-      setFeedback({ type: 'warning', text: err.message });
+      setFeedback({ type: 'warning', text: err.message || 'Could not reach server.' });
     }
   };
 
@@ -344,9 +421,19 @@ export default function SeniorView({
           <span>{weekdayLabel}</span>
         </div>
         <div className="senior-question-card">
-          <div style={{ display: 'flex', alignItems: 'center', gap: '10px', color: 'var(--taken-text)', marginBottom: '8px' }}>
+          <div
+            style={{
+              display: 'flex',
+              alignItems: 'center',
+              gap: '10px',
+              color: 'var(--taken-text)',
+              marginBottom: '8px'
+            }}
+          >
             <CheckCircle2 size={28} strokeWidth={1.75} aria-hidden="true" />
-            <span style={{ fontWeight: 600, fontSize: '20px' }}>{seniorDisplay.nativeName}</span>
+            <span style={{ fontWeight: 600, fontSize: '20px' }}>
+              {seniorDisplay.nativeName}
+            </span>
           </div>
           <p className="senior-question-text">{ui.allDoneTitle}</p>
           <p className="senior-question-sub">{ui.allDoneSubtitle}</p>
@@ -405,7 +492,7 @@ export default function SeniorView({
         </div>
       )}
 
-      {(micDenied || micUnsupported) ? (
+      {micDenied || micUnsupported ? (
         <div className="senior-feedback-banner senior-feedback-banner--warning" role="status">
           <div style={{ display: 'flex', alignItems: 'center', gap: '10px', fontWeight: 600 }}>
             <MicOff size={24} strokeWidth={1.75} aria-hidden="true" />
@@ -432,10 +519,10 @@ export default function SeniorView({
             {submitting ? ui.processing : listening ? ui.listening : ui.tapToSpeak}
           </p>
           {retryCount > 0 && (
-            <div className="retry-dots" aria-label={`Voice attempt ${retryCount + 1} of 2`}>
+            <div className="retry-dots" aria-label={`Voice attempt ${Math.min(retryCount + 1, 3)} of 3`}>
               <span className="retry-dot retry-dot--used" />
               <span className={`retry-dot ${retryCount >= 2 ? 'retry-dot--used' : ''}`} />
-              <span className="retry-label">Try {Math.min(retryCount + 1, 2)} of 2</span>
+              <span className="retry-label">Try {Math.min(retryCount + 1, 3)} of 3</span>
             </div>
           )}
           {transcriptPreview && (
@@ -467,7 +554,7 @@ export default function SeniorView({
         <button
           type="button"
           className="senior-btn senior-btn--yes"
-          onClick={() => handleButtonTap('yes')}
+          onClick={() => submitTextReply(ui.yesButton)}
           disabled={submitting}
         >
           {ui.yesButton}
@@ -475,7 +562,7 @@ export default function SeniorView({
         <button
           type="button"
           className="senior-btn senior-btn--not-yet"
-          onClick={() => handleButtonTap('not_yet')}
+          onClick={() => submitTextReply(ui.notYetButton)}
           disabled={submitting}
         >
           {ui.notYetButton}
@@ -506,7 +593,7 @@ export default function SeniorView({
                   type="button"
                   className="phrase-chip"
                   disabled={submitting}
-                  onClick={() => handleDemoPhraseTest(chip.label)}
+                  onClick={() => submitTextReply(chip.label)}
                 >
                   <span>{chip.label}</span>
                   <span className="phrase-chip-tag">{chip.tag}</span>
@@ -518,7 +605,7 @@ export default function SeniorView({
               className="phrase-input-row"
               onSubmit={(e) => {
                 e.preventDefault();
-                handleDemoPhraseTest(customPhrase);
+                submitTextReply(customPhrase);
                 setCustomPhrase('');
               }}
             >

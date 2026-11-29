@@ -4,12 +4,10 @@ import { HONORIFICS_BY_LANGUAGE } from '../data/honorifics';
 import { SUPPORTED_LANGUAGES } from '../data/languages';
 import { getLocaleStrings, interpolate } from '../data/localeStrings';
 import { localizeMedicineName } from '../data/uiStrings';
-import { updateSeniorSetup } from '../services/api';
 import {
   DEFAULT_TIMES_BY_FREQUENCY,
   SAMPLE_PRESCRIPTIONS,
   TIME_SLOT_PRESETS,
-  expandMedicineGroupsToDoses,
   extractPrescriptionFromFile,
   groupDosesForSetup,
   parsePrescriptionText
@@ -241,35 +239,23 @@ export default function SetupView({
     e.preventDefault();
     setError('');
 
-    const expanded = expandMedicineGroupsToDoses(medicines);
     if (role === 'custom' && !name.trim()) {
       setError(L.errName);
-      return;
-    }
-    if (expanded.length === 0) {
-      setError(L.errMeds);
       return;
     }
 
     const resolvedName =
       role === 'grandmother'
-        ? seniorHonorific.grandmother.roman
+        ? familyHonorific.grandmother.roman
         : role === 'grandfather'
-          ? seniorHonorific.grandfather.roman
+          ? familyHonorific.grandfather.roman
           : name.trim();
 
     setSaving(true);
     try {
-      await updateSeniorSetup({
-        name: resolvedName,
-        role,
-        language_code: targetSeniorLang,
-        family_contact: familyContact.trim(),
-        medicines: expanded
-      });
-      await onSaved(targetSeniorLang, role);
+      await onSaved(targetSeniorLang, role, resolvedName, familyContact.trim());
     } catch (err) {
-      setError(err.message || 'Could not save schedule.');
+      setError(err.message || 'Could not save preferences.');
     } finally {
       setSaving(false);
     }
@@ -282,6 +268,9 @@ export default function SetupView({
           {L.heading}
         </h2>
         <p className="family-date">{L.subtitle}</p>
+        <p className="rx-sub" style={{ marginTop: '6px' }}>
+          Connected to live backend schedule (BP tablet, Sugar tablet, Calcium). Profile name, language, and contact preferences are saved here; prescription parsing previews locally without altering server dose status.
+        </p>
       </div>
 
       {/* Upload Prescription Panel */}

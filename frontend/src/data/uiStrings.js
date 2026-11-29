@@ -291,10 +291,11 @@ const LOCALIZED_MEDICINE_ALIASES = {
 // Demo quick phrase test chips matching each senior voice language
 export const DEMO_PHRASES_BY_LANG = {
   'hi-IN': [
-    { label: 'हाँ, खाना खाकर ले ली', tag: 'Yes' },
-    { label: 'अभी नहीं, बाद में', tag: 'Not Yet' },
-    { label: 'हाँ, पर बीपी वाली नहीं', tag: 'Ambiguity' },
-    { label: 'चक्कर आ रहे हैं, दो गोली लूँ?', tag: 'Medical' }
+    { label: 'haan le li', tag: 'Yes' },
+    { label: 'abhi nahi', tag: 'Not Yet' },
+    { label: 'nahi li', tag: 'Not Yet' },
+    { label: 'kya main do goli le sakta hoon', tag: 'Medical' },
+    { label: 'hmm', tag: 'Retry' }
   ],
   'or-IN': [
     { label: 'ହଁ, ଖାଇଛି', tag: 'Yes' },

@@ -85,14 +85,21 @@ export function findVoiceForLanguage(voices, langCode) {
 
   const normalized = (langCode || 'en-IN').toLowerCase();
   const baseLang = normalized.split('-')[0];
+  const baseAliases = baseLang === 'or' ? ['or', 'ory'] : [baseLang];
 
   const exact = voices.find((v) => v.lang && v.lang.toLowerCase() === normalized);
   if (exact) return { voice: exact, exactMatch: true };
 
-  const prefix = voices.find((v) => v.lang && v.lang.toLowerCase().startsWith(`${baseLang}-`));
+  const prefix = voices.find(
+    (v) =>
+      v.lang &&
+      baseAliases.some((alias) => v.lang.toLowerCase().startsWith(`${alias}-`))
+  );
   if (prefix) return { voice: prefix, exactMatch: true };
 
-  const baseOnly = voices.find((v) => v.lang && v.lang.toLowerCase() === baseLang);
+  const baseOnly = voices.find(
+    (v) => v.lang && baseAliases.includes(v.lang.toLowerCase())
+  );
   if (baseOnly) return { voice: baseOnly, exactMatch: true };
 
   return { voice: null, exactMatch: false };
