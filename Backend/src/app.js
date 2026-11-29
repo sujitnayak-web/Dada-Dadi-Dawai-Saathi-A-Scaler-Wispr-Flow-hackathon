@@ -60,6 +60,7 @@ function mountRouter(relativePath) {
   './routes/responses',
   './routes/alerts',
   './routes/summary',
+  './routes/audio'
 ].forEach(mountRouter);
 
 // Anything not matched above -> JSON 404
