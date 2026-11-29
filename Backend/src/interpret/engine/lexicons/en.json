@@ -1,0 +1,1146 @@
+{
+ "language": "en",
+ "entries": [
+  {
+   "text": "yes",
+   "script": "roman",
+   "label": "yes",
+   "strength": 1.0,
+   "needs_review": false
+  },
+  {
+   "text": "yeah",
+   "script": "roman",
+   "label": "yes",
+   "strength": 1.0,
+   "needs_review": false
+  },
+  {
+   "text": "yep",
+   "script": "roman",
+   "label": "yes",
+   "strength": 1.0,
+   "needs_review": false
+  },
+  {
+   "text": "yup",
+   "script": "roman",
+   "label": "yes",
+   "strength": 1.0,
+   "needs_review": false
+  },
+  {
+   "text": "yea",
+   "script": "roman",
+   "label": "yes",
+   "strength": 1.0,
+   "needs_review": false
+  },
+  {
+   "text": "sure",
+   "script": "roman",
+   "label": "yes",
+   "strength": 1.0,
+   "needs_review": false
+  },
+  {
+   "text": "of course",
+   "script": "roman",
+   "label": "yes",
+   "strength": 1.0,
+   "needs_review": false
+  },
+  {
+   "text": "definitely",
+   "script": "roman",
+   "label": "yes",
+   "strength": 1.0,
+   "needs_review": false
+  },
+  {
+   "text": "absolutely",
+   "script": "roman",
+   "label": "yes",
+   "strength": 1.0,
+   "needs_review": false
+  },
+  {
+   "text": "correct",
+   "script": "roman",
+   "label": "yes",
+   "strength": 1.0,
+   "needs_review": false
+  },
+  {
+   "text": "right",
+   "script": "roman",
+   "label": "yes",
+   "strength": 1.0,
+   "needs_review": false
+  },
+  {
+   "text": "yes sir",
+   "script": "roman",
+   "label": "yes",
+   "strength": 1.0,
+   "needs_review": false
+  },
+  {
+   "text": "yes madam",
+   "script": "roman",
+   "label": "yes",
+   "strength": 1.0,
+   "needs_review": false
+  },
+  {
+   "text": "yes please",
+   "script": "roman",
+   "label": "yes",
+   "strength": 1.0,
+   "needs_review": false
+  },
+  {
+   "text": "ok",
+   "script": "roman",
+   "label": "yes",
+   "strength": 0.7,
+   "needs_review": false,
+   "note": "ambiguous / may be filler"
+  },
+  {
+   "text": "okay",
+   "script": "roman",
+   "label": "yes",
+   "strength": 0.7,
+   "needs_review": false,
+   "note": "ambiguous / may be filler"
+  },
+  {
+   "text": "alright",
+   "script": "roman",
+   "label": "yes",
+   "strength": 0.7,
+   "needs_review": false,
+   "note": "ambiguous / may be filler"
+  },
+  {
+   "text": "i took it",
+   "script": "roman",
+   "label": "taken",
+   "strength": 1.0,
+   "needs_review": false
+  },
+  {
+   "text": "i have taken it",
+   "script": "roman",
+   "label": "taken",
+   "strength": 1.0,
+   "needs_review": false
+  },
+  {
+   "text": "i have taken",
+   "script": "roman",
+   "label": "taken",
+   "strength": 1.0,
+   "needs_review": false
+  },
+  {
+   "text": "i took",
+   "script": "roman",
+   "label": "taken",
+   "strength": 1.0,
+   "needs_review": false
+  },
+  {
+   "text": "took it",
+   "script": "roman",
+   "label": "taken",
+   "strength": 1.0,
+   "needs_review": false
+  },
+  {
+   "text": "already taken",
+   "script": "roman",
+   "label": "taken",
+   "strength": 1.0,
+   "needs_review": false
+  },
+  {
+   "text": "i already took it",
+   "script": "roman",
+   "label": "taken",
+   "strength": 1.0,
+   "needs_review": false
+  },
+  {
+   "text": "i've taken it",
+   "script": "roman",
+   "label": "taken",
+   "strength": 1.0,
+   "needs_review": false
+  },
+  {
+   "text": "i took my tablet",
+   "script": "roman",
+   "label": "taken",
+   "strength": 1.0,
+   "needs_review": false
+  },
+  {
+   "text": "i took my bp tablet",
+   "script": "roman",
+   "label": "taken",
+   "strength": 1.0,
+   "needs_review": false
+  },
+  {
+   "text": "had it",
+   "script": "roman",
+   "label": "taken",
+   "strength": 1.0,
+   "needs_review": false
+  },
+  {
+   "text": "i had it",
+   "script": "roman",
+   "label": "taken",
+   "strength": 1.0,
+   "needs_review": false
+  },
+  {
+   "text": "done",
+   "script": "roman",
+   "label": "taken",
+   "strength": 1.0,
+   "needs_review": false
+  },
+  {
+   "text": "it is done",
+   "script": "roman",
+   "label": "taken",
+   "strength": 1.0,
+   "needs_review": false
+  },
+  {
+   "text": "just took it",
+   "script": "roman",
+   "label": "taken",
+   "strength": 1.0,
+   "needs_review": false
+  },
+  {
+   "text": "took it this morning",
+   "script": "roman",
+   "label": "taken",
+   "strength": 1.0,
+   "needs_review": false
+  },
+  {
+   "text": "nope",
+   "script": "roman",
+   "label": "no",
+   "strength": 1.0,
+   "needs_review": false
+  },
+  {
+   "text": "no sir",
+   "script": "roman",
+   "label": "no",
+   "strength": 1.0,
+   "needs_review": false
+  },
+  {
+   "text": "no madam",
+   "script": "roman",
+   "label": "no",
+   "strength": 1.0,
+   "needs_review": false
+  },
+  {
+   "text": "not at all",
+   "script": "roman",
+   "label": "no",
+   "strength": 1.0,
+   "needs_review": false
+  },
+  {
+   "text": "no thanks",
+   "script": "roman",
+   "label": "no",
+   "strength": 1.0,
+   "needs_review": false
+  },
+  {
+   "text": "nah",
+   "script": "roman",
+   "label": "no",
+   "strength": 1.0,
+   "needs_review": false
+  },
+  {
+   "text": "in a while",
+   "script": "roman",
+   "label": "not_yet",
+   "strength": 0.95,
+   "needs_review": false
+  },
+  {
+   "text": "after some time",
+   "script": "roman",
+   "label": "not_yet",
+   "strength": 0.95,
+   "needs_review": false
+  },
+  {
+   "text": "not now",
+   "script": "roman",
+   "label": "not_yet",
+   "strength": 0.95,
+   "needs_review": false
+  },
+  {
+   "text": "will take later",
+   "script": "roman",
+   "label": "not_yet",
+   "strength": 0.95,
+   "needs_review": false
+  },
+  {
+   "text": "i will take it later",
+   "script": "roman",
+   "label": "not_yet",
+   "strength": 0.95,
+   "needs_review": false
+  },
+  {
+   "text": "i'll take it later",
+   "script": "roman",
+   "label": "not_yet",
+   "strength": 0.95,
+   "needs_review": false
+  },
+  {
+   "text": "after food",
+   "script": "roman",
+   "label": "not_yet",
+   "strength": 0.95,
+   "needs_review": false
+  },
+  {
+   "text": "after breakfast",
+   "script": "roman",
+   "label": "not_yet",
+   "strength": 0.95,
+   "needs_review": false
+  },
+  {
+   "text": "after lunch",
+   "script": "roman",
+   "label": "not_yet",
+   "strength": 0.95,
+   "needs_review": false
+  },
+  {
+   "text": "after dinner",
+   "script": "roman",
+   "label": "not_yet",
+   "strength": 0.95,
+   "needs_review": false
+  },
+  {
+   "text": "in some time",
+   "script": "roman",
+   "label": "not_yet",
+   "strength": 0.95,
+   "needs_review": false
+  },
+  {
+   "text": "little later",
+   "script": "roman",
+   "label": "not_yet",
+   "strength": 0.95,
+   "needs_review": false
+  },
+  {
+   "text": "i forgot",
+   "script": "roman",
+   "label": "not_yet",
+   "strength": 0.95,
+   "needs_review": false
+  },
+  {
+   "text": "forgot",
+   "script": "roman",
+   "label": "not_yet",
+   "strength": 0.95,
+   "needs_review": false
+  },
+  {
+   "text": "haven't yet",
+   "script": "roman",
+   "label": "not_yet",
+   "strength": 0.95,
+   "needs_review": false
+  },
+  {
+   "text": "have not yet",
+   "script": "roman",
+   "label": "not_yet",
+   "strength": 0.95,
+   "needs_review": false
+  },
+  {
+   "text": "no",
+   "script": "roman",
+   "label": "negator",
+   "strength": 0.95,
+   "needs_review": false,
+   "note": "pre-verb"
+  },
+  {
+   "text": "don't",
+   "script": "roman",
+   "label": "negator",
+   "strength": 0.95,
+   "needs_review": false,
+   "note": "pre-verb"
+  },
+  {
+   "text": "do not",
+   "script": "roman",
+   "label": "negator",
+   "strength": 0.95,
+   "needs_review": false,
+   "note": "pre-verb"
+  },
+  {
+   "text": "didn't",
+   "script": "roman",
+   "label": "negator",
+   "strength": 0.95,
+   "needs_review": false,
+   "note": "pre-verb"
+  },
+  {
+   "text": "did not",
+   "script": "roman",
+   "label": "negator",
+   "strength": 0.95,
+   "needs_review": false,
+   "note": "pre-verb"
+  },
+  {
+   "text": "haven't",
+   "script": "roman",
+   "label": "negator",
+   "strength": 0.95,
+   "needs_review": false,
+   "note": "pre-verb"
+  },
+  {
+   "text": "have not",
+   "script": "roman",
+   "label": "negator",
+   "strength": 0.95,
+   "needs_review": false,
+   "note": "pre-verb"
+  },
+  {
+   "text": "never",
+   "script": "roman",
+   "label": "negator",
+   "strength": 0.95,
+   "needs_review": false,
+   "note": "pre-verb"
+  },
+  {
+   "text": "not taken",
+   "script": "roman",
+   "label": "negator",
+   "strength": 0.95,
+   "needs_review": false,
+   "note": "pre-verb"
+  },
+  {
+   "text": "didn't take",
+   "script": "roman",
+   "label": "negator",
+   "strength": 0.95,
+   "needs_review": false,
+   "note": "pre-verb"
+  },
+  {
+   "text": "haven't taken",
+   "script": "roman",
+   "label": "negator",
+   "strength": 0.95,
+   "needs_review": false,
+   "note": "pre-verb"
+  },
+  {
+   "text": "have not taken",
+   "script": "roman",
+   "label": "negator",
+   "strength": 0.95,
+   "needs_review": false,
+   "note": "pre-verb"
+  },
+  {
+   "text": "wont",
+   "script": "roman",
+   "label": "negator",
+   "strength": 0.95,
+   "needs_review": false,
+   "note": "pre-verb"
+  },
+  {
+   "text": "won't",
+   "script": "roman",
+   "label": "negator",
+   "strength": 0.95,
+   "needs_review": false,
+   "note": "pre-verb"
+  },
+  {
+   "text": "taken not",
+   "script": "roman",
+   "label": "negator",
+   "strength": 0.8,
+   "needs_review": false,
+   "note": "post-verb"
+  },
+  {
+   "text": "took not",
+   "script": "roman",
+   "label": "negator",
+   "strength": 0.8,
+   "needs_review": false,
+   "note": "post-verb"
+  },
+  {
+   "text": "did it not",
+   "script": "roman",
+   "label": "negator",
+   "strength": 0.8,
+   "needs_review": false,
+   "note": "post-verb"
+  },
+  {
+   "text": "can",
+   "script": "roman",
+   "label": "question_cue",
+   "strength": 0.95,
+   "needs_review": false
+  },
+  {
+   "text": "can i",
+   "script": "roman",
+   "label": "question_cue",
+   "strength": 0.95,
+   "needs_review": false
+  },
+  {
+   "text": "may i",
+   "script": "roman",
+   "label": "question_cue",
+   "strength": 0.95,
+   "needs_review": false
+  },
+  {
+   "text": "what",
+   "script": "roman",
+   "label": "question_cue",
+   "strength": 0.95,
+   "needs_review": false
+  },
+  {
+   "text": "when",
+   "script": "roman",
+   "label": "question_cue",
+   "strength": 0.95,
+   "needs_review": false
+  },
+  {
+   "text": "how",
+   "script": "roman",
+   "label": "question_cue",
+   "strength": 0.95,
+   "needs_review": false
+  },
+  {
+   "text": "why",
+   "script": "roman",
+   "label": "question_cue",
+   "strength": 0.95,
+   "needs_review": false
+  },
+  {
+   "text": "how many",
+   "script": "roman",
+   "label": "question_cue",
+   "strength": 0.95,
+   "needs_review": false
+  },
+  {
+   "text": "how much",
+   "script": "roman",
+   "label": "question_cue",
+   "strength": 0.95,
+   "needs_review": false
+  },
+  {
+   "text": "is it okay",
+   "script": "roman",
+   "label": "question_cue",
+   "strength": 0.95,
+   "needs_review": false
+  },
+  {
+   "text": "is it ok",
+   "script": "roman",
+   "label": "question_cue",
+   "strength": 0.95,
+   "needs_review": false
+  },
+  {
+   "text": "do i need",
+   "script": "roman",
+   "label": "question_cue",
+   "strength": 0.95,
+   "needs_review": false
+  },
+  {
+   "text": "shall i",
+   "script": "roman",
+   "label": "question_cue",
+   "strength": 0.95,
+   "needs_review": false
+  },
+  {
+   "text": "which",
+   "script": "roman",
+   "label": "question_cue",
+   "strength": 0.95,
+   "needs_review": false
+  },
+  {
+   "text": "who",
+   "script": "roman",
+   "label": "question_cue",
+   "strength": 0.95,
+   "needs_review": false
+  },
+  {
+   "text": "where",
+   "script": "roman",
+   "label": "question_cue",
+   "strength": 0.95,
+   "needs_review": false
+  },
+  {
+   "text": "is it fine",
+   "script": "roman",
+   "label": "question_cue",
+   "strength": 0.95,
+   "needs_review": false
+  },
+  {
+   "text": "will it",
+   "script": "roman",
+   "label": "question_cue",
+   "strength": 0.95,
+   "needs_review": false
+  },
+  {
+   "text": "umm",
+   "script": "roman",
+   "label": "filler",
+   "strength": 0.8,
+   "needs_review": false
+  },
+  {
+   "text": "uh",
+   "script": "roman",
+   "label": "filler",
+   "strength": 0.8,
+   "needs_review": false
+  },
+  {
+   "text": "hmm",
+   "script": "roman",
+   "label": "filler",
+   "strength": 0.8,
+   "needs_review": false
+  },
+  {
+   "text": "well",
+   "script": "roman",
+   "label": "filler",
+   "strength": 0.8,
+   "needs_review": false
+  },
+  {
+   "text": "so",
+   "script": "roman",
+   "label": "filler",
+   "strength": 0.8,
+   "needs_review": false
+  },
+  {
+   "text": "like",
+   "script": "roman",
+   "label": "filler",
+   "strength": 0.8,
+   "needs_review": false
+  },
+  {
+   "text": "you know",
+   "script": "roman",
+   "label": "filler",
+   "strength": 0.8,
+   "needs_review": false
+  },
+  {
+   "text": "actually",
+   "script": "roman",
+   "label": "filler",
+   "strength": 0.8,
+   "needs_review": false
+  },
+  {
+   "text": "you see",
+   "script": "roman",
+   "label": "filler",
+   "strength": 0.8,
+   "needs_review": false
+  },
+  {
+   "text": "basically",
+   "script": "roman",
+   "label": "filler",
+   "strength": 0.8,
+   "needs_review": false
+  },
+  {
+   "text": "haan",
+   "script": "roman",
+   "label": "yes",
+   "strength": 0.9,
+   "needs_review": false,
+   "note": "Hindi/English mixed form"
+  },
+  {
+   "text": "ji",
+   "script": "roman",
+   "label": "yes",
+   "strength": 0.9,
+   "needs_review": false,
+   "note": "Hindi/English mixed form"
+  },
+  {
+   "text": "haan ji",
+   "script": "roman",
+   "label": "yes",
+   "strength": 0.9,
+   "needs_review": false,
+   "note": "Hindi/English mixed form"
+  },
+  {
+   "text": "ji haan",
+   "script": "roman",
+   "label": "yes",
+   "strength": 0.9,
+   "needs_review": false,
+   "note": "Hindi/English mixed form"
+  },
+  {
+   "text": "yes ji",
+   "script": "roman",
+   "label": "yes",
+   "strength": 0.9,
+   "needs_review": false,
+   "note": "Hindi/English mixed form"
+  },
+  {
+   "text": "avunu",
+   "script": "roman",
+   "label": "yes",
+   "strength": 0.5,
+   "needs_review": false,
+   "note": "cross-language seed word; ambiguous outside its home language"
+  },
+  {
+   "text": "aam",
+   "script": "roman",
+   "label": "yes",
+   "strength": 0.5,
+   "needs_review": false,
+   "note": "cross-language seed word; ambiguous outside its home language"
+  },
+  {
+   "text": "athe",
+   "script": "roman",
+   "label": "yes",
+   "strength": 0.5,
+   "needs_review": false,
+   "note": "cross-language seed word; ambiguous outside its home language"
+  },
+  {
+   "text": "hou",
+   "script": "roman",
+   "label": "yes",
+   "strength": 0.5,
+   "needs_review": false,
+   "note": "cross-language seed word; ambiguous outside its home language"
+  },
+  {
+   "text": "ha",
+   "script": "roman",
+   "label": "yes",
+   "strength": 0.5,
+   "needs_review": false,
+   "note": "cross-language seed word; ambiguous outside its home language"
+  },
+  {
+   "text": "sari",
+   "script": "roman",
+   "label": "yes",
+   "strength": 0.5,
+   "needs_review": false,
+   "note": "cross-language seed word; ambiguous outside its home language"
+  },
+  {
+   "text": "ho gaya",
+   "script": "roman",
+   "label": "taken",
+   "strength": 0.9,
+   "needs_review": false,
+   "note": "Hindi/English mixed form"
+  },
+  {
+   "text": "ho gaya sir",
+   "script": "roman",
+   "label": "taken",
+   "strength": 0.9,
+   "needs_review": false,
+   "note": "Hindi/English mixed form"
+  },
+  {
+   "text": "kha li",
+   "script": "roman",
+   "label": "taken",
+   "strength": 0.9,
+   "needs_review": false,
+   "note": "Hindi/English mixed form"
+  },
+  {
+   "text": "le li",
+   "script": "roman",
+   "label": "taken",
+   "strength": 0.9,
+   "needs_review": false,
+   "note": "Hindi/English mixed form"
+  },
+  {
+   "text": "haan li",
+   "script": "roman",
+   "label": "taken",
+   "strength": 0.9,
+   "needs_review": false,
+   "note": "Hindi/English mixed form"
+  },
+  {
+   "text": "haan kha li",
+   "script": "roman",
+   "label": "taken",
+   "strength": 0.9,
+   "needs_review": false,
+   "note": "Hindi/English mixed form"
+  },
+  {
+   "text": "yes kha liya",
+   "script": "roman",
+   "label": "taken",
+   "strength": 0.9,
+   "needs_review": false,
+   "note": "Hindi/English mixed form"
+  },
+  {
+   "text": "kha liya",
+   "script": "roman",
+   "label": "taken",
+   "strength": 0.9,
+   "needs_review": false,
+   "note": "Hindi/English mixed form"
+  },
+  {
+   "text": "le liya",
+   "script": "roman",
+   "label": "taken",
+   "strength": 0.9,
+   "needs_review": false,
+   "note": "Hindi/English mixed form"
+  },
+  {
+   "text": "ji li",
+   "script": "roman",
+   "label": "taken",
+   "strength": 0.9,
+   "needs_review": false,
+   "note": "Hindi/English mixed form"
+  },
+  {
+   "text": "tablet le li",
+   "script": "roman",
+   "label": "taken",
+   "strength": 0.9,
+   "needs_review": false,
+   "note": "Hindi/English mixed form"
+  },
+  {
+   "text": "goli kha li",
+   "script": "roman",
+   "label": "taken",
+   "strength": 0.9,
+   "needs_review": false,
+   "note": "Hindi/English mixed form"
+  },
+  {
+   "text": "taken",
+   "script": "roman",
+   "label": "taken",
+   "strength": 0.9,
+   "needs_review": false,
+   "note": "Hindi/English mixed form"
+  },
+  {
+   "text": "li",
+   "script": "roman",
+   "label": "taken",
+   "strength": 0.6,
+   "needs_review": false,
+   "note": "bare 'li' is ambiguous without context"
+  },
+  {
+   "text": "nahi",
+   "script": "roman",
+   "label": "no",
+   "strength": 0.9,
+   "needs_review": false,
+   "note": "Hindi/English mixed form"
+  },
+  {
+   "text": "no",
+   "script": "roman",
+   "label": "no",
+   "strength": 0.9,
+   "needs_review": false,
+   "note": "Hindi/English mixed form"
+  },
+  {
+   "text": "abhi nahi",
+   "script": "roman",
+   "label": "not_yet",
+   "strength": 0.85,
+   "needs_review": false,
+   "note": "Hindi/English mixed form"
+  },
+  {
+   "text": "baad mein",
+   "script": "roman",
+   "label": "not_yet",
+   "strength": 0.85,
+   "needs_review": false,
+   "note": "Hindi/English mixed form"
+  },
+  {
+   "text": "baad me",
+   "script": "roman",
+   "label": "not_yet",
+   "strength": 0.85,
+   "needs_review": false,
+   "note": "Hindi/English mixed form"
+  },
+  {
+   "text": "later",
+   "script": "roman",
+   "label": "not_yet",
+   "strength": 0.85,
+   "needs_review": false,
+   "note": "Hindi/English mixed form"
+  },
+  {
+   "text": "not yet",
+   "script": "roman",
+   "label": "not_yet",
+   "strength": 0.85,
+   "needs_review": false,
+   "note": "Hindi/English mixed form"
+  },
+  {
+   "text": "nahi",
+   "script": "roman",
+   "label": "negator",
+   "strength": 0.9,
+   "needs_review": false,
+   "note": "generic negator"
+  },
+  {
+   "text": "na",
+   "script": "roman",
+   "label": "negator",
+   "strength": 0.9,
+   "needs_review": false,
+   "note": "generic negator"
+  },
+  {
+   "text": "mat",
+   "script": "roman",
+   "label": "negator",
+   "strength": 0.9,
+   "needs_review": false,
+   "note": "generic negator"
+  },
+  {
+   "text": "not",
+   "script": "roman",
+   "label": "negator",
+   "strength": 0.9,
+   "needs_review": false,
+   "note": "generic negator"
+  },
+  {
+   "text": "nahi li",
+   "script": "roman",
+   "label": "negator",
+   "strength": 0.9,
+   "needs_review": false,
+   "note": "pre-verb pattern"
+  },
+  {
+   "text": "nahi kha li",
+   "script": "roman",
+   "label": "negator",
+   "strength": 0.9,
+   "needs_review": false,
+   "note": "pre-verb pattern"
+  },
+  {
+   "text": "li nahi",
+   "script": "roman",
+   "label": "negator",
+   "strength": 0.9,
+   "needs_review": false,
+   "note": "post-verb pattern"
+  },
+  {
+   "text": "kha li nahi",
+   "script": "roman",
+   "label": "negator",
+   "strength": 0.9,
+   "needs_review": false,
+   "note": "post-verb pattern"
+  },
+  {
+   "text": "kya",
+   "script": "roman",
+   "label": "question_cue",
+   "strength": 0.8,
+   "needs_review": false,
+   "note": "mixed form"
+  },
+  {
+   "text": "should",
+   "script": "roman",
+   "label": "question_cue",
+   "strength": 0.8,
+   "needs_review": false,
+   "note": "mixed form"
+  },
+  {
+   "text": "kaise",
+   "script": "roman",
+   "label": "question_cue",
+   "strength": 0.8,
+   "needs_review": false,
+   "note": "mixed form"
+  },
+  {
+   "text": "swallowed",
+   "script": "roman",
+   "label": "taken",
+   "strength": 0.92,
+   "needs_review": true
+  },
+  {
+   "text": "swallowed my pill",
+   "script": "roman",
+   "label": "taken",
+   "strength": 0.92,
+   "needs_review": true
+  },
+  {
+   "text": "popped",
+   "script": "roman",
+   "label": "taken",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "had my tablet",
+   "script": "roman",
+   "label": "taken",
+   "strength": 0.92,
+   "needs_review": true
+  },
+  {
+   "text": "have had it",
+   "script": "roman",
+   "label": "taken",
+   "strength": 0.92,
+   "needs_review": true
+  },
+  {
+   "text": "will take it after",
+   "script": "roman",
+   "label": "not_yet",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "give me a minute",
+   "script": "roman",
+   "label": "not_yet",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "after my tea",
+   "script": "roman",
+   "label": "not_yet",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "after tea",
+   "script": "roman",
+   "label": "not_yet",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "after my coffee",
+   "script": "roman",
+   "label": "not_yet",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "after my meal",
+   "script": "roman",
+   "label": "not_yet",
+   "strength": 0.85,
+   "needs_review": true
+  }
+ ]
+}

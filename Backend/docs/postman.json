@@ -1,0 +1,106 @@
+{
+  "info": {
+    "name": "Dadi-Dada Dawai Saathi API",
+    "description": "Backend prototype. Set the baseUrl variable. Dose id defaults to 3.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    { "key": "baseUrl", "value": "http://localhost:3000" },
+    { "key": "doseId", "value": "3" }
+  ],
+  "item": [
+    {
+      "name": "Health",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": { "raw": "{{baseUrl}}/api/health", "host": ["{{baseUrl}}"], "path": ["api", "health"] }
+      }
+    },
+    {
+      "name": "Today's doses",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": { "raw": "{{baseUrl}}/api/doses/today", "host": ["{{baseUrl}}"], "path": ["api", "doses", "today"] }
+      }
+    },
+    {
+      "name": "Response: yes (high confidence)",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": { "mode": "raw", "raw": "{\n  \"transcript\": \"haan le li\",\n  \"language\": \"hi-IN\"\n}" },
+        "url": { "raw": "{{baseUrl}}/api/doses/{{doseId}}/response", "host": ["{{baseUrl}}"], "path": ["api", "doses", "{{doseId}}", "response"] }
+      }
+    },
+    {
+      "name": "Response: low confidence",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": { "mode": "raw", "raw": "{\n  \"transcript\": \"hmm ok\",\n  \"language\": \"en-IN\"\n}" },
+        "url": { "raw": "{{baseUrl}}/api/doses/{{doseId}}/response", "host": ["{{baseUrl}}"], "path": ["api", "doses", "{{doseId}}", "response"] }
+      }
+    },
+    {
+      "name": "Response: not yet",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": { "mode": "raw", "raw": "{\n  \"transcript\": \"abhi nahi\",\n  \"language\": \"hi-IN\"\n}" },
+        "url": { "raw": "{{baseUrl}}/api/doses/{{doseId}}/response", "host": ["{{baseUrl}}"], "path": ["api", "doses", "{{doseId}}", "response"] }
+      }
+    },
+    {
+      "name": "Response: medical question",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": { "mode": "raw", "raw": "{\n  \"transcript\": \"can I take two tablets?\",\n  \"language\": \"en-IN\"\n}" },
+        "url": { "raw": "{{baseUrl}}/api/doses/{{doseId}}/response", "host": ["{{baseUrl}}"], "path": ["api", "doses", "{{doseId}}", "response"] }
+      }
+    },
+    {
+      "name": "Alerts",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": { "raw": "{{baseUrl}}/api/alerts", "host": ["{{baseUrl}}"], "path": ["api", "alerts"] }
+      }
+    },
+    {
+      "name": "Summary",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": { "raw": "{{baseUrl}}/api/summary", "host": ["{{baseUrl}}"], "path": ["api", "summary"] }
+      }
+    },
+    {
+      "name": "Simulate reminder",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": { "mode": "raw", "raw": "{\n  \"doseId\": 3\n}" },
+        "url": { "raw": "{{baseUrl}}/api/reminders/simulate", "host": ["{{baseUrl}}"], "path": ["api", "reminders", "simulate"] }
+      }
+    },
+    {
+      "name": "Reset demo data",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": { "raw": "{{baseUrl}}/api/reset", "host": ["{{baseUrl}}"], "path": ["api", "reset"] }
+      }
+    },
+    {
+      "name": "Live events (SSE)",
+      "request": {
+        "method": "GET",
+        "header": [{ "key": "Accept", "value": "text/event-stream" }],
+        "url": { "raw": "{{baseUrl}}/api/events", "host": ["{{baseUrl}}"], "path": ["api", "events"] }
+      }
+    }
+  ]
+}

@@ -1,0 +1,847 @@
+[
+ {
+  "canonical": "amlodipine",
+  "aliases": [
+   "amlodipin",
+   "amlodepine",
+   "amlong",
+   "amlokind",
+   "amlip",
+   "stamlo",
+   "एम्लोडिपिन",
+   "अम्लोडिपिन",
+   "अमलोडिपिन",
+   "অ্যামলোডিপিন",
+   "એમ્લોડિપિન",
+   "ਐਮਲੋਡਿਪਿਨ",
+   "அம்லோடிபின்",
+   "అమ్లోడిపిన్",
+   "ಅಮ್ಲೋಡಿಪಿನ್",
+   "അംലോഡിപ്പിൻ",
+   "ଆମଲୋଡିପିନ୍"
+  ],
+  "category": "bp",
+  "needs_review": true
+ },
+ {
+  "canonical": "telmisartan",
+  "aliases": [
+   "telmisartin",
+   "telma",
+   "telmikind",
+   "telsartan",
+   "टेल्मिसार्टन",
+   "टेलमिसार्टन",
+   "টেলমিসারটান",
+   "ટેલ્મિસાર્ટન",
+   "ਟੈਲਮਿਸਾਰਟਨ",
+   "டெல்மிசார்டன்",
+   "టెల్మిసార్టన్",
+   "ಟೆಲ್ಮಿಸಾರ್ಟನ್",
+   "ടെൽമിസാർട്ടൻ",
+   "ଟେଲମିସାର୍ଟାନ୍"
+  ],
+  "category": "bp",
+  "needs_review": true
+ },
+ {
+  "canonical": "losartan",
+  "aliases": [
+   "losartin",
+   "losar",
+   "losacar",
+   "repace",
+   "लोसार्टन",
+   "লোসারটান",
+   "લોસાર્ટન",
+   "ਲੋਸਾਰਟਨ",
+   "லோசார்டன்",
+   "లోసార్టన్",
+   "ಲೋಸಾರ್ಟನ್",
+   "ലോസാർട്ടൻ",
+   "ଲୋସାର୍ଟାନ୍"
+  ],
+  "category": "bp",
+  "needs_review": true
+ },
+ {
+  "canonical": "atenolol",
+  "aliases": [
+   "atenolal",
+   "aten",
+   "tenormin",
+   "एटेनोलोल",
+   "एटीनोलोल"
+  ],
+  "category": "bp",
+  "needs_review": true
+ },
+ {
+  "canonical": "metoprolol",
+  "aliases": [
+   "metoprolal",
+   "metolar",
+   "betaloc",
+   "metoprolol xl",
+   "मेटोप्रोलोल"
+  ],
+  "category": "bp",
+  "needs_review": true
+ },
+ {
+  "canonical": "enalapril",
+  "aliases": [
+   "enalapryl",
+   "envas",
+   "enam",
+   "एनालाप्रिल"
+  ],
+  "category": "bp",
+  "needs_review": true
+ },
+ {
+  "canonical": "ramipril",
+  "aliases": [
+   "ramipryl",
+   "cardace",
+   "रैमिप्रिल",
+   "रामिप्रिल"
+  ],
+  "category": "bp",
+  "needs_review": true
+ },
+ {
+  "canonical": "olmesartan",
+  "aliases": [
+   "olmesarten",
+   "olmezest",
+   "ओल्मेसार्टन",
+   "ओलमेसार्टन"
+  ],
+  "category": "bp",
+  "needs_review": true
+ },
+ {
+  "canonical": "lisinopril",
+  "aliases": [
+   "lisinopryl",
+   "listril",
+   "लिसिनोप्रिल"
+  ],
+  "category": "bp",
+  "needs_review": true
+ },
+ {
+  "canonical": "bisoprolol",
+  "aliases": [
+   "bisoprolal",
+   "concor",
+   "बाइसोप्रोलोल",
+   "बिसोप्रोलोल"
+  ],
+  "category": "bp",
+  "needs_review": true
+ },
+ {
+  "canonical": "carvedilol",
+  "aliases": [
+   "carvedilal",
+   "carca",
+   "कार्वेडिलोल"
+  ],
+  "category": "bp",
+  "needs_review": true
+ },
+ {
+  "canonical": "nebivolol",
+  "aliases": [
+   "nebivolal",
+   "nebicard",
+   "नेबिवोलोल"
+  ],
+  "category": "bp",
+  "needs_review": true
+ },
+ {
+  "canonical": "hydrochlorothiazide",
+  "aliases": [
+   "hctz",
+   "hydroclorothiazide",
+   "h.c.t.z",
+   "हाइड्रोक्लोरोथियाज़ाइड"
+  ],
+  "category": "bp",
+  "needs_review": true
+ },
+ {
+  "canonical": "chlorthalidone",
+  "aliases": [
+   "clorthalidone",
+   "chlortalidone",
+   "क्लोरथैलिडोन"
+  ],
+  "category": "bp",
+  "needs_review": true
+ },
+ {
+  "canonical": "cilnidipine",
+  "aliases": [
+   "cilnidipin",
+   "cilacar",
+   "सिलनिडिपाइन"
+  ],
+  "category": "bp",
+  "needs_review": true
+ },
+ {
+  "canonical": "valsartan",
+  "aliases": [
+   "valsartin",
+   "diovan",
+   "valzaar",
+   "वैलसार्टन",
+   "वालसार्टन"
+  ],
+  "category": "bp",
+  "needs_review": true
+ },
+ {
+  "canonical": "azilsartan",
+  "aliases": [
+   "azilsartin",
+   "अज़िलसार्टन"
+  ],
+  "category": "bp",
+  "needs_review": true
+ },
+ {
+  "canonical": "nifedipine",
+  "aliases": [
+   "nifedipin",
+   "adalat",
+   "निफेडिपिन"
+  ],
+  "category": "bp",
+  "needs_review": true
+ },
+ {
+  "canonical": "prazosin",
+  "aliases": [
+   "prazosyn",
+   "minipress",
+   "प्राज़ोसिन"
+  ],
+  "category": "bp",
+  "needs_review": true
+ },
+ {
+  "canonical": "indapamide",
+  "aliases": [
+   "indapamid",
+   "natrilix",
+   "इंडापामाइड"
+  ],
+  "category": "bp",
+  "needs_review": true
+ },
+ {
+  "canonical": "furosemide",
+  "aliases": [
+   "frusemide",
+   "lasix",
+   "लैसिक्स",
+   "फ्यूरोसेमाइड"
+  ],
+  "category": "bp",
+  "needs_review": true
+ },
+ {
+  "canonical": "amlodipine_telmisartan",
+  "aliases": [
+   "telma am",
+   "telma-am",
+   "telmikind am",
+   "telmikind-am",
+   "amlodipine telmisartan"
+  ],
+  "category": "bp",
+  "needs_review": true
+ },
+ {
+  "canonical": "amlodipine_atenolol",
+  "aliases": [
+   "amlokind at",
+   "amlokind-at",
+   "amlodipine atenolol"
+  ],
+  "category": "bp",
+  "needs_review": true
+ },
+ {
+  "canonical": "losartan_hctz",
+  "aliases": [
+   "losar h",
+   "losar-h",
+   "losacar h",
+   "losartan h",
+   "losartan hctz"
+  ],
+  "category": "bp",
+  "needs_review": true
+ },
+ {
+  "canonical": "bp_tablet",
+  "aliases": [
+   "BP ki goli",
+   "bp ki goli",
+   "BP ka dawa",
+   "bp ka dawa",
+   "bp ki dawai",
+   "bp ki dawa",
+   "pressure tablet",
+   "pressure ki goli",
+   "pressure ki dawa",
+   "BP tablet",
+   "bp tablet",
+   "BP goli",
+   "bp medicine",
+   "bp pill",
+   "blood pressure tablet",
+   "blood pressure medicine",
+   "blood pressure pill",
+   "बीपी की गोली",
+   "बीपी की दवा",
+   "बीपी की दवाई",
+   "बीपी का दवा",
+   "बीपी टैबलेट",
+   "प्रेशर की गोली",
+   "प्रेशर की दवा",
+   "बीपी की गोळी",
+   "बीपीची गोळी",
+   "बीपीचं औषध",
+   "प्रेशरची गोळी",
+   "ବିପି ଗୋଳି",
+   "ବିପି ଔଷଧ",
+   "bp aushadha",
+   "bp goli",
+   "pressure aushadha",
+   "ପ୍ରେସର ଔଷଧ",
+   "બીપીની ગોળી",
+   "બીપીની દવા",
+   "બીપી ની ગોળી",
+   "bp ni goli",
+   "bp ni dawa",
+   "પ્રેશરની ગોળી",
+   "பிபி மாத்திரை",
+   "பிரஷர் மாத்திரை",
+   "bp mathirai",
+   "pressure mathirai",
+   "பிபி மருந்து",
+   "బీపీ మాత్ర",
+   "బీపీ మందు",
+   "ప్రెషర్ మందు",
+   "ప్రెషర్ మాత్ర",
+   "bp matra",
+   "bp mandu",
+   "pressure mandu",
+   "বিপির ওষুধ",
+   "বিপি ট্যাবলেট",
+   "প্রেশারের ওষুধ",
+   "প্রেশারের ট্যাবলেট",
+   "bp r oshudh",
+   "bp er oshudh",
+   "presharer oshudh",
+   "ಬಿಪಿ ಮಾತ್ರೆ",
+   "ಬಿಪಿ ಗುಳಿಗೆ",
+   "ಪ್ರೆಶರ್ ಮಾತ್ರೆ",
+   "bp matre",
+   "bp gulige",
+   "pressure matre",
+   "ബിപി ഗുളിക",
+   "ബിപി മരുന്ന്",
+   "പ്രഷർ ഗുളിക",
+   "പ്രഷർ മരുന്ന്",
+   "bp gulika",
+   "bp marunnu",
+   "pressure gulika",
+   "ਬੀਪੀ ਦੀ ਗੋਲੀ",
+   "ਬੀਪੀ ਦੀ ਦਵਾਈ",
+   "ਪ੍ਰੈਸ਼ਰ ਦੀ ਗੋਲੀ",
+   "bp di goli",
+   "bp di dawai",
+   "pressure di goli"
+  ],
+  "category": "generic",
+  "needs_review": true
+ },
+ {
+  "canonical": "metformin",
+  "aliases": [
+   "metformine",
+   "metphormin",
+   "metformn",
+   "glycomet",
+   "gluconorm",
+   "glucophage",
+   "obimet",
+   "riomet",
+   "मेटफॉर्मिन",
+   "मेटफार्मिन",
+   "মেটফরমিন",
+   "મેટફોર્મિન",
+   "ਮੈਟਫੋਰਮਿਨ",
+   "மெட்ஃபார்மின்",
+   "మెట్ఫార్మిన్",
+   "ಮೆಟ್ಫಾರ್ಮಿನ್",
+   "മെറ്റ്ഫോർമിൻ",
+   "ମେଟଫର୍ମିନ"
+  ],
+  "category": "diabetes",
+  "needs_review": true
+ },
+ {
+  "canonical": "glimepiride",
+  "aliases": [
+   "glimepirid",
+   "glimepride",
+   "amaryl",
+   "glimestar",
+   "glimy",
+   "ग्लिमेपिराइड"
+  ],
+  "category": "diabetes",
+  "needs_review": true
+ },
+ {
+  "canonical": "gliclazide",
+  "aliases": [
+   "gliclazid",
+   "diamicron",
+   "reclide",
+   "glizid"
+  ],
+  "category": "diabetes",
+  "needs_review": true
+ },
+ {
+  "canonical": "sitagliptin",
+  "aliases": [
+   "sitagliptn",
+   "januvia",
+   "istavel",
+   "zita"
+  ],
+  "category": "diabetes",
+  "needs_review": true
+ },
+ {
+  "canonical": "vildagliptin",
+  "aliases": [
+   "vildagliptn",
+   "galvus",
+   "jalra",
+   "zomelis"
+  ],
+  "category": "diabetes",
+  "needs_review": true
+ },
+ {
+  "canonical": "pioglitazone",
+  "aliases": [
+   "pioglitazon",
+   "pioglit",
+   "piozone"
+  ],
+  "category": "diabetes",
+  "needs_review": true
+ },
+ {
+  "canonical": "insulin",
+  "aliases": [
+   "insulin injection",
+   "lantus",
+   "mixtard",
+   "huminsulin",
+   "इंसुलिन"
+  ],
+  "category": "diabetes",
+  "needs_review": true
+ },
+ {
+  "canonical": "atorvastatin",
+  "aliases": [
+   "atorvastatn",
+   "atorva",
+   "storvas",
+   "lipitor",
+   "atocor",
+   "एटोरवास्टेटिन",
+   "cholesterol",
+   "cholestrol",
+   "kolesterol",
+   "cholesterol ki goli",
+   "कोलेस्ट्रॉल"
+  ],
+  "category": "cholesterol",
+  "needs_review": true
+ },
+ {
+  "canonical": "rosuvastatin",
+  "aliases": [
+   "rosuvastatn",
+   "rosuvas",
+   "crestor",
+   "rosulip"
+  ],
+  "category": "cholesterol",
+  "needs_review": true
+ },
+ {
+  "canonical": "aspirin",
+  "aliases": [
+   "ecosprin",
+   "disprin",
+   "aspirine",
+   "एस्पिरिन"
+  ],
+  "category": "heart",
+  "needs_review": true
+ },
+ {
+  "canonical": "clopidogrel",
+  "aliases": [
+   "clopidogrl",
+   "plavix",
+   "clopilet",
+   "deplatt"
+  ],
+  "category": "heart",
+  "needs_review": true
+ },
+ {
+  "canonical": "warfarin",
+  "aliases": [
+   "warfarine",
+   "warf",
+   "acitrom",
+   "coumadin"
+  ],
+  "category": "heart",
+  "needs_review": true
+ },
+ {
+  "canonical": "digoxin",
+  "aliases": [
+   "digoxine",
+   "lanoxin"
+  ],
+  "category": "heart",
+  "needs_review": true
+ },
+ {
+  "canonical": "isosorbide",
+  "aliases": [
+   "isosorbid",
+   "sorbitrate",
+   "monotrate",
+   "ecosorb"
+  ],
+  "category": "heart",
+  "needs_review": true
+ },
+ {
+  "canonical": "levothyroxine",
+  "aliases": [
+   "levothyroxin",
+   "thyronorm",
+   "eltroxin",
+   "thyrox",
+   "thyroid",
+   "thyroid tablet",
+   "thyroid ki goli",
+   "thyroid ki dawai",
+   "thairaid",
+   "thyroxin",
+   "थायरॉइड",
+   "थायराइड",
+   "थायरॉईड",
+   "थायरॉइड की गोली",
+   "தைராய்டு",
+   "థైరాయిడ్",
+   "থাইরয়েড",
+   "ಥೈರಾಯ್ಡ್",
+   "തൈറോയ്ഡ്",
+   "ਥਾਇਰਾਇਡ",
+   "થાઇરોઇડ",
+   "ଥାଇରଏଡ୍"
+  ],
+  "category": "thyroid",
+  "needs_review": true
+ },
+ {
+  "canonical": "pantoprazole",
+  "aliases": [
+   "pantoprazol",
+   "pantocid",
+   "pantop"
+  ],
+  "category": "stomach",
+  "needs_review": true
+ },
+ {
+  "canonical": "omeprazole",
+  "aliases": [
+   "omeprazol",
+   "omez",
+   "prilosec"
+  ],
+  "category": "stomach",
+  "needs_review": true
+ },
+ {
+  "canonical": "ranitidine",
+  "aliases": [
+   "ranitidin",
+   "zinetac",
+   "rantac"
+  ],
+  "category": "stomach",
+  "needs_review": true
+ },
+ {
+  "canonical": "paracetamol",
+  "aliases": [
+   "paracetamole",
+   "acetaminophen",
+   "crocin",
+   "dolo",
+   "calpol",
+   "पैरासिटामोल"
+  ],
+  "category": "pain",
+  "needs_review": true
+ },
+ {
+  "canonical": "calcium",
+  "aliases": [
+   "shelcal",
+   "calcium tablet",
+   "calcimax",
+   "कैल्शियम"
+  ],
+  "category": "supplement",
+  "needs_review": true
+ },
+ {
+  "canonical": "vitamin_d",
+  "aliases": [
+   "vitamin d",
+   "vitamin d3",
+   "d3",
+   "calcirol",
+   "uprise",
+   "cholecalciferol"
+  ],
+  "category": "supplement",
+  "needs_review": true
+ },
+ {
+  "canonical": "vitamin_b12",
+  "aliases": [
+   "vitamin b12",
+   "b12",
+   "methylcobalamin",
+   "mecobalamin",
+   "neurobion"
+  ],
+  "category": "supplement",
+  "needs_review": true
+ },
+ {
+  "canonical": "sugar_tablet",
+  "aliases": [
+   "sugar tablet",
+   "sugar ki goli",
+   "diabetes tablet",
+   "diabetes ki goli",
+   "मधुमेह की गोली",
+   "शुगर की गोली",
+   "sugar",
+   "shugar",
+   "sugar goli",
+   "sugar ushudh",
+   "sugar oshudh",
+   "sugar maathirai",
+   "sugar mathra",
+   "sugar matre",
+   "sugar gulika",
+   "sugar er ushudh",
+   "sugar ki dawai",
+   "diabetes",
+   "madhumeh",
+   "madhumeha",
+   "शुगर",
+   "शुगर की दवा",
+   "sugar ची गोळी",
+   "sugar ni goli",
+   "sugar di goli"
+  ],
+  "category": "diabetes",
+  "needs_review": true
+ },
+ {
+  "canonical": "antibiotic",
+  "aliases": [
+   "antibiotic",
+   "antibiotics",
+   "antibiotic goli",
+   "एंटीबायोटिक"
+  ],
+  "category": "other",
+  "needs_review": true
+ },
+ {
+  "canonical": "painkiller",
+  "aliases": [
+   "painkiller",
+   "pain killer",
+   "pain ki goli",
+   "dard ki goli",
+   "dard ki dawai",
+   "दर्द की गोली",
+   "दर्द की दवा"
+  ],
+  "category": "pain",
+  "needs_review": true
+ },
+ {
+  "canonical": "vitamin_tablet",
+  "aliases": [
+   "vitamin",
+   "vitamins",
+   "multivitamin",
+   "vitamin tablet",
+   "vitamin ki goli",
+   "विटामिन"
+  ],
+  "category": "supplement",
+  "needs_review": true
+ },
+ {
+  "canonical": "iron_tablet",
+  "aliases": [
+   "iron",
+   "iron tablet",
+   "folic acid",
+   "haemoglobin tablet",
+   "आयरन"
+  ],
+  "category": "supplement",
+  "needs_review": true
+ },
+ {
+  "canonical": "acidity_tablet",
+  "aliases": [
+   "acidity",
+   "antacid",
+   "gas ki goli",
+   "gas tablet",
+   "acidity ki goli",
+   "एसिडिटी",
+   "गैस की गोली"
+  ],
+  "category": "stomach",
+  "needs_review": true
+ },
+ {
+  "canonical": "inhaler",
+  "aliases": [
+   "inhaler",
+   "puffer"
+  ],
+  "category": "other",
+  "needs_review": true
+ },
+ {
+  "canonical": "steroid",
+  "aliases": [
+   "steroid",
+   "steroids"
+  ],
+  "category": "other",
+  "needs_review": true
+ },
+ {
+  "canonical": "heart_tablet",
+  "aliases": [
+   "heart tablet",
+   "heart ki goli",
+   "heart ki dawai",
+   "dil ki goli",
+   "dil ki dawai",
+   "दिल की गोली",
+   "दिल की दवा",
+   "blood thinner",
+   "blood thinner tablet"
+  ],
+  "category": "heart",
+  "needs_review": true
+ },
+ {
+  "canonical": "other_medicine",
+  "aliases": [
+   "cetirizine",
+   "levocetirizine",
+   "nimesulide",
+   "montelukast",
+   "diclofenac",
+   "ibuprofen",
+   "combiflam",
+   "saridon",
+   "domperidone",
+   "ondansetron",
+   "azithromycin",
+   "amoxicillin",
+   "augmentin",
+   "ciprofloxacin",
+   "metronidazole",
+   "rabeprazole",
+   "esomeprazole",
+   "escitalopram",
+   "sertraline",
+   "clonazepam",
+   "alprazolam",
+   "phenytoin",
+   "carbamazepine",
+   "gabapentin",
+   "pregabalin",
+   "tamsulosin",
+   "finasteride",
+   "allopurinol",
+   "prednisolone",
+   "deflazacort",
+   "cefixime",
+   "ofloxacin",
+   "norfloxacin",
+   "loperamide",
+   "ors",
+   "sildenafil",
+   "donepezil",
+   "levodopa",
+   "thyronorm",
+   "shelcal",
+   "becosules",
+   "evion",
+   "limcee",
+   "zincovit",
+   "cough syrup",
+   "syrup",
+   "injection",
+   "eye drops",
+   "ointment",
+   "cream"
+  ],
+  "category": "other",
+  "needs_review": true
+ }
+]

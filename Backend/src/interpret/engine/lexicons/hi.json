@@ -1,0 +1,1590 @@
+{
+ "language": "hi",
+ "entries": [
+  {
+   "text": "हाँ",
+   "script": "native",
+   "label": "yes",
+   "strength": 1.0,
+   "needs_review": false
+  },
+  {
+   "text": "हां",
+   "script": "native",
+   "label": "yes",
+   "strength": 1.0,
+   "needs_review": false
+  },
+  {
+   "text": "haa",
+   "script": "roman",
+   "label": "yes",
+   "strength": 1.0,
+   "needs_review": false
+  },
+  {
+   "text": "haan",
+   "script": "roman",
+   "label": "yes",
+   "strength": 1.0,
+   "needs_review": false
+  },
+  {
+   "text": "जी",
+   "script": "native",
+   "label": "yes",
+   "strength": 1.0,
+   "needs_review": false
+  },
+  {
+   "text": "जी हाँ",
+   "script": "native",
+   "label": "yes",
+   "strength": 1.0,
+   "needs_review": false
+  },
+  {
+   "text": "हाँ जी",
+   "script": "native",
+   "label": "yes",
+   "strength": 1.0,
+   "needs_review": false
+  },
+  {
+   "text": "हांजी",
+   "script": "native",
+   "label": "yes",
+   "strength": 1.0,
+   "needs_review": false
+  },
+  {
+   "text": "haanji",
+   "script": "roman",
+   "label": "yes",
+   "strength": 1.0,
+   "needs_review": false
+  },
+  {
+   "text": "ji han",
+   "script": "roman",
+   "label": "yes",
+   "strength": 1.0,
+   "needs_review": false
+  },
+  {
+   "text": "bilkul",
+   "script": "roman",
+   "label": "yes",
+   "strength": 1.0,
+   "needs_review": false
+  },
+  {
+   "text": "बिल्कुल",
+   "script": "native",
+   "label": "yes",
+   "strength": 1.0,
+   "needs_review": false
+  },
+  {
+   "text": "haan bilkul",
+   "script": "roman",
+   "label": "yes",
+   "strength": 1.0,
+   "needs_review": false
+  },
+  {
+   "text": "हाँ बिल्कुल",
+   "script": "native",
+   "label": "yes",
+   "strength": 1.0,
+   "needs_review": false
+  },
+  {
+   "text": "theek hai",
+   "script": "roman",
+   "label": "yes",
+   "strength": 1.0,
+   "needs_review": false
+  },
+  {
+   "text": "ठीक है",
+   "script": "native",
+   "label": "yes",
+   "strength": 1.0,
+   "needs_review": false
+  },
+  {
+   "text": "sahi hai",
+   "script": "roman",
+   "label": "yes",
+   "strength": 1.0,
+   "needs_review": false
+  },
+  {
+   "text": "सही है",
+   "script": "native",
+   "label": "yes",
+   "strength": 1.0,
+   "needs_review": false
+  },
+  {
+   "text": "haan beta",
+   "script": "roman",
+   "label": "yes",
+   "strength": 0.95,
+   "needs_review": true,
+   "note": "polite/elder-directed"
+  },
+  {
+   "text": "हाँ बेटा",
+   "script": "native",
+   "label": "yes",
+   "strength": 0.95,
+   "needs_review": true,
+   "note": "polite/elder-directed"
+  },
+  {
+   "text": "ji beta",
+   "script": "roman",
+   "label": "yes",
+   "strength": 0.95,
+   "needs_review": true,
+   "note": "polite/elder-directed"
+  },
+  {
+   "text": "जी बेटा",
+   "script": "native",
+   "label": "yes",
+   "strength": 0.95,
+   "needs_review": true,
+   "note": "polite/elder-directed"
+  },
+  {
+   "text": "haan bhaiya",
+   "script": "roman",
+   "label": "yes",
+   "strength": 0.95,
+   "needs_review": true,
+   "note": "polite/elder-directed"
+  },
+  {
+   "text": "जी हाँ बेटा",
+   "script": "native",
+   "label": "yes",
+   "strength": 0.95,
+   "needs_review": true,
+   "note": "polite/elder-directed"
+  },
+  {
+   "text": "नहीं",
+   "script": "native",
+   "label": "no",
+   "strength": 1.0,
+   "needs_review": false
+  },
+  {
+   "text": "नही",
+   "script": "native",
+   "label": "no",
+   "strength": 1.0,
+   "needs_review": false
+  },
+  {
+   "text": "nahin",
+   "script": "roman",
+   "label": "no",
+   "strength": 1.0,
+   "needs_review": false
+  },
+  {
+   "text": "nai",
+   "script": "roman",
+   "label": "no",
+   "strength": 1.0,
+   "needs_review": false
+  },
+  {
+   "text": "नहीं जी",
+   "script": "native",
+   "label": "no",
+   "strength": 1.0,
+   "needs_review": false
+  },
+  {
+   "text": "nahi ji",
+   "script": "roman",
+   "label": "no",
+   "strength": 1.0,
+   "needs_review": false
+  },
+  {
+   "text": "nahi beta",
+   "script": "roman",
+   "label": "no",
+   "strength": 1.0,
+   "needs_review": false
+  },
+  {
+   "text": "नहीं बेटा",
+   "script": "native",
+   "label": "no",
+   "strength": 1.0,
+   "needs_review": false
+  },
+  {
+   "text": "ना",
+   "script": "native",
+   "label": "no",
+   "strength": 0.8,
+   "needs_review": true
+  },
+  {
+   "text": "अभी नहीं",
+   "script": "native",
+   "label": "not_yet",
+   "strength": 0.9,
+   "needs_review": false
+  },
+  {
+   "text": "abhi nahin",
+   "script": "roman",
+   "label": "not_yet",
+   "strength": 0.9,
+   "needs_review": false
+  },
+  {
+   "text": "abhi nai",
+   "script": "roman",
+   "label": "not_yet",
+   "strength": 0.9,
+   "needs_review": false
+  },
+  {
+   "text": "अभी नही",
+   "script": "native",
+   "label": "not_yet",
+   "strength": 0.9,
+   "needs_review": false
+  },
+  {
+   "text": "बाद में",
+   "script": "native",
+   "label": "not_yet",
+   "strength": 0.9,
+   "needs_review": false
+  },
+  {
+   "text": "बाद मे",
+   "script": "native",
+   "label": "not_yet",
+   "strength": 0.9,
+   "needs_review": false
+  },
+  {
+   "text": "baad mai",
+   "script": "roman",
+   "label": "not_yet",
+   "strength": 0.9,
+   "needs_review": false
+  },
+  {
+   "text": "थोड़ी देर में",
+   "script": "native",
+   "label": "not_yet",
+   "strength": 0.9,
+   "needs_review": false
+  },
+  {
+   "text": "thodi der mein",
+   "script": "roman",
+   "label": "not_yet",
+   "strength": 0.9,
+   "needs_review": false
+  },
+  {
+   "text": "thodi der baad",
+   "script": "roman",
+   "label": "not_yet",
+   "strength": 0.9,
+   "needs_review": false
+  },
+  {
+   "text": "शाम को",
+   "script": "native",
+   "label": "not_yet",
+   "strength": 0.9,
+   "needs_review": false
+  },
+  {
+   "text": "shaam ko",
+   "script": "roman",
+   "label": "not_yet",
+   "strength": 0.9,
+   "needs_review": false
+  },
+  {
+   "text": "रात को",
+   "script": "native",
+   "label": "not_yet",
+   "strength": 0.9,
+   "needs_review": false
+  },
+  {
+   "text": "raat ko",
+   "script": "roman",
+   "label": "not_yet",
+   "strength": 0.9,
+   "needs_review": false
+  },
+  {
+   "text": "लेटर",
+   "script": "native",
+   "label": "not_yet",
+   "strength": 0.9,
+   "needs_review": false
+  },
+  {
+   "text": "bhool gaya",
+   "script": "roman",
+   "label": "not_yet",
+   "strength": 0.7,
+   "needs_review": true,
+   "note": "forgot / will take shortly"
+  },
+  {
+   "text": "भूल गया",
+   "script": "native",
+   "label": "not_yet",
+   "strength": 0.7,
+   "needs_review": true,
+   "note": "forgot / will take shortly"
+  },
+  {
+   "text": "bhool gayi",
+   "script": "roman",
+   "label": "not_yet",
+   "strength": 0.7,
+   "needs_review": true,
+   "note": "forgot / will take shortly"
+  },
+  {
+   "text": "भूल गई",
+   "script": "native",
+   "label": "not_yet",
+   "strength": 0.7,
+   "needs_review": true,
+   "note": "forgot / will take shortly"
+  },
+  {
+   "text": "bhul gaya",
+   "script": "roman",
+   "label": "not_yet",
+   "strength": 0.7,
+   "needs_review": true,
+   "note": "forgot / will take shortly"
+  },
+  {
+   "text": "abhi lunga",
+   "script": "roman",
+   "label": "not_yet",
+   "strength": 0.7,
+   "needs_review": true,
+   "note": "forgot / will take shortly"
+  },
+  {
+   "text": "अभी लूँगा",
+   "script": "native",
+   "label": "not_yet",
+   "strength": 0.7,
+   "needs_review": true,
+   "note": "forgot / will take shortly"
+  },
+  {
+   "text": "abhi lungi",
+   "script": "roman",
+   "label": "not_yet",
+   "strength": 0.7,
+   "needs_review": true,
+   "note": "forgot / will take shortly"
+  },
+  {
+   "text": "अभी लूँगी",
+   "script": "native",
+   "label": "not_yet",
+   "strength": 0.7,
+   "needs_review": true,
+   "note": "forgot / will take shortly"
+  },
+  {
+   "text": "abhi tak nahi",
+   "script": "roman",
+   "label": "not_yet",
+   "strength": 0.7,
+   "needs_review": true,
+   "note": "forgot / will take shortly"
+  },
+  {
+   "text": "अभी तक नहीं",
+   "script": "native",
+   "label": "not_yet",
+   "strength": 0.7,
+   "needs_review": true,
+   "note": "forgot / will take shortly"
+  },
+  {
+   "text": "नहीं",
+   "script": "native",
+   "label": "negator",
+   "strength": 0.95,
+   "needs_review": false,
+   "note": "pre-verb"
+  },
+  {
+   "text": "न",
+   "script": "native",
+   "label": "negator",
+   "strength": 0.8,
+   "needs_review": true,
+   "note": "pre-verb"
+  },
+  {
+   "text": "ना",
+   "script": "native",
+   "label": "negator",
+   "strength": 0.8,
+   "needs_review": true,
+   "note": "pre-verb"
+  },
+  {
+   "text": "मत",
+   "script": "native",
+   "label": "negator",
+   "strength": 0.95,
+   "needs_review": false,
+   "note": "pre-verb"
+  },
+  {
+   "text": "नहीं ली",
+   "script": "native",
+   "label": "negator",
+   "strength": 0.95,
+   "needs_review": false,
+   "note": "pre-verb"
+  },
+  {
+   "text": "नहीं खाई",
+   "script": "native",
+   "label": "negator",
+   "strength": 0.95,
+   "needs_review": false,
+   "note": "pre-verb"
+  },
+  {
+   "text": "nahi khai",
+   "script": "roman",
+   "label": "negator",
+   "strength": 0.95,
+   "needs_review": false,
+   "note": "pre-verb"
+  },
+  {
+   "text": "नहीं लिया",
+   "script": "native",
+   "label": "negator",
+   "strength": 0.95,
+   "needs_review": false,
+   "note": "pre-verb"
+  },
+  {
+   "text": "nahi liya",
+   "script": "roman",
+   "label": "negator",
+   "strength": 0.95,
+   "needs_review": false,
+   "note": "pre-verb"
+  },
+  {
+   "text": "नहीं ले",
+   "script": "native",
+   "label": "negator",
+   "strength": 0.95,
+   "needs_review": false,
+   "note": "pre-verb"
+  },
+  {
+   "text": "nahi le",
+   "script": "roman",
+   "label": "negator",
+   "strength": 0.95,
+   "needs_review": false,
+   "note": "pre-verb"
+  },
+  {
+   "text": "ली नहीं",
+   "script": "native",
+   "label": "negator",
+   "strength": 0.95,
+   "needs_review": false,
+   "note": "post-verb"
+  },
+  {
+   "text": "खाई नहीं",
+   "script": "native",
+   "label": "negator",
+   "strength": 0.95,
+   "needs_review": false,
+   "note": "post-verb"
+  },
+  {
+   "text": "लिया नहीं",
+   "script": "native",
+   "label": "negator",
+   "strength": 0.95,
+   "needs_review": false,
+   "note": "post-verb"
+  },
+  {
+   "text": "liya nahi",
+   "script": "roman",
+   "label": "negator",
+   "strength": 0.95,
+   "needs_review": false,
+   "note": "post-verb"
+  },
+  {
+   "text": "खाया नहीं",
+   "script": "native",
+   "label": "negator",
+   "strength": 0.95,
+   "needs_review": false,
+   "note": "post-verb"
+  },
+  {
+   "text": "khaya nahi",
+   "script": "roman",
+   "label": "negator",
+   "strength": 0.95,
+   "needs_review": false,
+   "note": "post-verb"
+  },
+  {
+   "text": "खा नहीं पाया",
+   "script": "native",
+   "label": "negator",
+   "strength": 0.95,
+   "needs_review": false,
+   "note": "post-verb"
+  },
+  {
+   "text": "kha nahi paya",
+   "script": "roman",
+   "label": "negator",
+   "strength": 0.95,
+   "needs_review": false,
+   "note": "post-verb"
+  },
+  {
+   "text": "ले नहीं पाया",
+   "script": "native",
+   "label": "negator",
+   "strength": 0.95,
+   "needs_review": false,
+   "note": "post-verb"
+  },
+  {
+   "text": "le nahi paya",
+   "script": "roman",
+   "label": "negator",
+   "strength": 0.95,
+   "needs_review": false,
+   "note": "post-verb"
+  },
+  {
+   "text": "ली",
+   "script": "native",
+   "label": "taken",
+   "strength": 1.0,
+   "needs_review": false
+  },
+  {
+   "text": "ले ली",
+   "script": "native",
+   "label": "taken",
+   "strength": 1.0,
+   "needs_review": false
+  },
+  {
+   "text": "खा ली",
+   "script": "native",
+   "label": "taken",
+   "strength": 1.0,
+   "needs_review": false
+  },
+  {
+   "text": "खा लिया",
+   "script": "native",
+   "label": "taken",
+   "strength": 1.0,
+   "needs_review": false
+  },
+  {
+   "text": "ले लिया",
+   "script": "native",
+   "label": "taken",
+   "strength": 1.0,
+   "needs_review": false
+  },
+  {
+   "text": "हो गया",
+   "script": "native",
+   "label": "taken",
+   "strength": 1.0,
+   "needs_review": false
+  },
+  {
+   "text": "हो गया है",
+   "script": "native",
+   "label": "taken",
+   "strength": 1.0,
+   "needs_review": false
+  },
+  {
+   "text": "ho gya",
+   "script": "roman",
+   "label": "taken",
+   "strength": 1.0,
+   "needs_review": false
+  },
+  {
+   "text": "khali",
+   "script": "roman",
+   "label": "taken",
+   "strength": 1.0,
+   "needs_review": false
+  },
+  {
+   "text": "leli",
+   "script": "roman",
+   "label": "taken",
+   "strength": 1.0,
+   "needs_review": false
+  },
+  {
+   "text": "खा चुका",
+   "script": "native",
+   "label": "taken",
+   "strength": 1.0,
+   "needs_review": false
+  },
+  {
+   "text": "kha chuka",
+   "script": "roman",
+   "label": "taken",
+   "strength": 1.0,
+   "needs_review": false
+  },
+  {
+   "text": "खा चुकी",
+   "script": "native",
+   "label": "taken",
+   "strength": 1.0,
+   "needs_review": false
+  },
+  {
+   "text": "kha chuki",
+   "script": "roman",
+   "label": "taken",
+   "strength": 1.0,
+   "needs_review": false
+  },
+  {
+   "text": "ले चुका",
+   "script": "native",
+   "label": "taken",
+   "strength": 1.0,
+   "needs_review": false
+  },
+  {
+   "text": "le chuka",
+   "script": "roman",
+   "label": "taken",
+   "strength": 1.0,
+   "needs_review": false
+  },
+  {
+   "text": "ले चुकी",
+   "script": "native",
+   "label": "taken",
+   "strength": 1.0,
+   "needs_review": false
+  },
+  {
+   "text": "le chuki",
+   "script": "roman",
+   "label": "taken",
+   "strength": 1.0,
+   "needs_review": false
+  },
+  {
+   "text": "ली है",
+   "script": "native",
+   "label": "taken",
+   "strength": 1.0,
+   "needs_review": false
+  },
+  {
+   "text": "li hai",
+   "script": "roman",
+   "label": "taken",
+   "strength": 1.0,
+   "needs_review": false
+  },
+  {
+   "text": "ले ली है",
+   "script": "native",
+   "label": "taken",
+   "strength": 1.0,
+   "needs_review": false
+  },
+  {
+   "text": "le li hai",
+   "script": "roman",
+   "label": "taken",
+   "strength": 1.0,
+   "needs_review": false
+  },
+  {
+   "text": "खा ली है",
+   "script": "native",
+   "label": "taken",
+   "strength": 1.0,
+   "needs_review": false
+  },
+  {
+   "text": "kha li hai",
+   "script": "roman",
+   "label": "taken",
+   "strength": 1.0,
+   "needs_review": false
+  },
+  {
+   "text": "सुबह ले ली",
+   "script": "native",
+   "label": "taken",
+   "strength": 1.0,
+   "needs_review": false
+  },
+  {
+   "text": "subah le li",
+   "script": "roman",
+   "label": "taken",
+   "strength": 1.0,
+   "needs_review": false
+  },
+  {
+   "text": "खाई",
+   "script": "native",
+   "label": "taken",
+   "strength": 1.0,
+   "needs_review": false
+  },
+  {
+   "text": "khai",
+   "script": "roman",
+   "label": "taken",
+   "strength": 1.0,
+   "needs_review": false
+  },
+  {
+   "text": "खा ली थी",
+   "script": "native",
+   "label": "taken",
+   "strength": 1.0,
+   "needs_review": false
+  },
+  {
+   "text": "kha li thi",
+   "script": "roman",
+   "label": "taken",
+   "strength": 1.0,
+   "needs_review": false
+  },
+  {
+   "text": "क्या",
+   "script": "native",
+   "label": "question_cue",
+   "strength": 0.9,
+   "needs_review": false
+  },
+  {
+   "text": "कैसे",
+   "script": "native",
+   "label": "question_cue",
+   "strength": 0.9,
+   "needs_review": false
+  },
+  {
+   "text": "कब",
+   "script": "native",
+   "label": "question_cue",
+   "strength": 0.9,
+   "needs_review": false
+  },
+  {
+   "text": "kab",
+   "script": "roman",
+   "label": "question_cue",
+   "strength": 0.9,
+   "needs_review": false
+  },
+  {
+   "text": "कितनी",
+   "script": "native",
+   "label": "question_cue",
+   "strength": 0.9,
+   "needs_review": false
+  },
+  {
+   "text": "kitni",
+   "script": "roman",
+   "label": "question_cue",
+   "strength": 0.9,
+   "needs_review": false
+  },
+  {
+   "text": "कितना",
+   "script": "native",
+   "label": "question_cue",
+   "strength": 0.9,
+   "needs_review": false
+  },
+  {
+   "text": "kitna",
+   "script": "roman",
+   "label": "question_cue",
+   "strength": 0.9,
+   "needs_review": false
+  },
+  {
+   "text": "क्यों",
+   "script": "native",
+   "label": "question_cue",
+   "strength": 0.9,
+   "needs_review": false
+  },
+  {
+   "text": "kyon",
+   "script": "roman",
+   "label": "question_cue",
+   "strength": 0.9,
+   "needs_review": false
+  },
+  {
+   "text": "kyun",
+   "script": "roman",
+   "label": "question_cue",
+   "strength": 0.9,
+   "needs_review": false
+  },
+  {
+   "text": "कौन सी",
+   "script": "native",
+   "label": "question_cue",
+   "strength": 0.9,
+   "needs_review": false
+  },
+  {
+   "text": "kaun si",
+   "script": "roman",
+   "label": "question_cue",
+   "strength": 0.9,
+   "needs_review": false
+  },
+  {
+   "text": "क्या मैं",
+   "script": "native",
+   "label": "question_cue",
+   "strength": 0.9,
+   "needs_review": false
+  },
+  {
+   "text": "kya main",
+   "script": "roman",
+   "label": "question_cue",
+   "strength": 0.9,
+   "needs_review": false
+  },
+  {
+   "text": "क्या करूँ",
+   "script": "native",
+   "label": "question_cue",
+   "strength": 0.9,
+   "needs_review": false
+  },
+  {
+   "text": "kya karu",
+   "script": "roman",
+   "label": "question_cue",
+   "strength": 0.9,
+   "needs_review": false
+  },
+  {
+   "text": "चाहिए",
+   "script": "native",
+   "label": "question_cue",
+   "strength": 0.9,
+   "needs_review": false
+  },
+  {
+   "text": "chahiye",
+   "script": "roman",
+   "label": "question_cue",
+   "strength": 0.9,
+   "needs_review": false
+  },
+  {
+   "text": "अच्छा",
+   "script": "native",
+   "label": "filler",
+   "strength": 0.8,
+   "needs_review": false
+  },
+  {
+   "text": "accha",
+   "script": "roman",
+   "label": "filler",
+   "strength": 0.8,
+   "needs_review": false
+  },
+  {
+   "text": "achha",
+   "script": "roman",
+   "label": "filler",
+   "strength": 0.8,
+   "needs_review": false
+  },
+  {
+   "text": "acha",
+   "script": "roman",
+   "label": "filler",
+   "strength": 0.8,
+   "needs_review": false
+  },
+  {
+   "text": "उम्म",
+   "script": "native",
+   "label": "filler",
+   "strength": 0.8,
+   "needs_review": false
+  },
+  {
+   "text": "umm",
+   "script": "roman",
+   "label": "filler",
+   "strength": 0.8,
+   "needs_review": false
+  },
+  {
+   "text": "um",
+   "script": "roman",
+   "label": "filler",
+   "strength": 0.8,
+   "needs_review": false
+  },
+  {
+   "text": "hmm",
+   "script": "roman",
+   "label": "filler",
+   "strength": 0.8,
+   "needs_review": false
+  },
+  {
+   "text": "हम्म",
+   "script": "native",
+   "label": "filler",
+   "strength": 0.8,
+   "needs_review": false
+  },
+  {
+   "text": "अरे",
+   "script": "native",
+   "label": "filler",
+   "strength": 0.8,
+   "needs_review": false
+  },
+  {
+   "text": "arre",
+   "script": "roman",
+   "label": "filler",
+   "strength": 0.8,
+   "needs_review": false
+  },
+  {
+   "text": "are",
+   "script": "roman",
+   "label": "filler",
+   "strength": 0.8,
+   "needs_review": false
+  },
+  {
+   "text": "मतलब",
+   "script": "native",
+   "label": "filler",
+   "strength": 0.8,
+   "needs_review": false
+  },
+  {
+   "text": "matlab",
+   "script": "roman",
+   "label": "filler",
+   "strength": 0.8,
+   "needs_review": false
+  },
+  {
+   "text": "बस",
+   "script": "native",
+   "label": "filler",
+   "strength": 0.8,
+   "needs_review": false
+  },
+  {
+   "text": "bas",
+   "script": "roman",
+   "label": "filler",
+   "strength": 0.8,
+   "needs_review": false
+  },
+  {
+   "text": "तो",
+   "script": "native",
+   "label": "filler",
+   "strength": 0.8,
+   "needs_review": false
+  },
+  {
+   "text": "toh",
+   "script": "roman",
+   "label": "filler",
+   "strength": 0.8,
+   "needs_review": false
+  },
+  {
+   "text": "वो",
+   "script": "native",
+   "label": "filler",
+   "strength": 0.8,
+   "needs_review": false
+  },
+  {
+   "text": "woh",
+   "script": "roman",
+   "label": "filler",
+   "strength": 0.8,
+   "needs_review": false
+  },
+  {
+   "text": "ok",
+   "script": "roman",
+   "label": "filler",
+   "strength": 0.4,
+   "needs_review": true,
+   "note": "ambiguous with yes"
+  },
+  {
+   "text": "okay",
+   "script": "roman",
+   "label": "filler",
+   "strength": 0.4,
+   "needs_review": true,
+   "note": "ambiguous with yes"
+  },
+  {
+   "text": "ओके",
+   "script": "native",
+   "label": "filler",
+   "strength": 0.4,
+   "needs_review": true,
+   "note": "ambiguous with yes"
+  },
+  {
+   "text": "ji",
+   "script": "roman",
+   "label": "yes",
+   "strength": 0.9,
+   "needs_review": false,
+   "note": "Hindi/English mixed form"
+  },
+  {
+   "text": "haan ji",
+   "script": "roman",
+   "label": "yes",
+   "strength": 0.9,
+   "needs_review": false,
+   "note": "Hindi/English mixed form"
+  },
+  {
+   "text": "ji haan",
+   "script": "roman",
+   "label": "yes",
+   "strength": 0.9,
+   "needs_review": false,
+   "note": "Hindi/English mixed form"
+  },
+  {
+   "text": "yes",
+   "script": "roman",
+   "label": "yes",
+   "strength": 0.9,
+   "needs_review": false,
+   "note": "Hindi/English mixed form"
+  },
+  {
+   "text": "yes ji",
+   "script": "roman",
+   "label": "yes",
+   "strength": 0.9,
+   "needs_review": false,
+   "note": "Hindi/English mixed form"
+  },
+  {
+   "text": "yes sir",
+   "script": "roman",
+   "label": "yes",
+   "strength": 0.9,
+   "needs_review": false,
+   "note": "Hindi/English mixed form"
+  },
+  {
+   "text": "avunu",
+   "script": "roman",
+   "label": "yes",
+   "strength": 0.5,
+   "needs_review": true,
+   "note": "cross-language seed word; ambiguous outside its home language"
+  },
+  {
+   "text": "aam",
+   "script": "roman",
+   "label": "yes",
+   "strength": 0.5,
+   "needs_review": true,
+   "note": "cross-language seed word; ambiguous outside its home language"
+  },
+  {
+   "text": "athe",
+   "script": "roman",
+   "label": "yes",
+   "strength": 0.5,
+   "needs_review": true,
+   "note": "cross-language seed word; ambiguous outside its home language"
+  },
+  {
+   "text": "hou",
+   "script": "roman",
+   "label": "yes",
+   "strength": 0.5,
+   "needs_review": true,
+   "note": "cross-language seed word; ambiguous outside its home language"
+  },
+  {
+   "text": "ha",
+   "script": "roman",
+   "label": "yes",
+   "strength": 0.5,
+   "needs_review": true,
+   "note": "cross-language seed word; ambiguous outside its home language"
+  },
+  {
+   "text": "sari",
+   "script": "roman",
+   "label": "yes",
+   "strength": 0.5,
+   "needs_review": true,
+   "note": "cross-language seed word; ambiguous outside its home language"
+  },
+  {
+   "text": "ho gaya",
+   "script": "roman",
+   "label": "taken",
+   "strength": 0.9,
+   "needs_review": false,
+   "note": "Hindi/English mixed form"
+  },
+  {
+   "text": "ho gaya sir",
+   "script": "roman",
+   "label": "taken",
+   "strength": 0.9,
+   "needs_review": false,
+   "note": "Hindi/English mixed form"
+  },
+  {
+   "text": "kha li",
+   "script": "roman",
+   "label": "taken",
+   "strength": 0.9,
+   "needs_review": false,
+   "note": "Hindi/English mixed form"
+  },
+  {
+   "text": "le li",
+   "script": "roman",
+   "label": "taken",
+   "strength": 0.9,
+   "needs_review": false,
+   "note": "Hindi/English mixed form"
+  },
+  {
+   "text": "haan li",
+   "script": "roman",
+   "label": "taken",
+   "strength": 0.9,
+   "needs_review": false,
+   "note": "Hindi/English mixed form"
+  },
+  {
+   "text": "haan kha li",
+   "script": "roman",
+   "label": "taken",
+   "strength": 0.9,
+   "needs_review": false,
+   "note": "Hindi/English mixed form"
+  },
+  {
+   "text": "yes kha liya",
+   "script": "roman",
+   "label": "taken",
+   "strength": 0.9,
+   "needs_review": false,
+   "note": "Hindi/English mixed form"
+  },
+  {
+   "text": "kha liya",
+   "script": "roman",
+   "label": "taken",
+   "strength": 0.9,
+   "needs_review": false,
+   "note": "Hindi/English mixed form"
+  },
+  {
+   "text": "le liya",
+   "script": "roman",
+   "label": "taken",
+   "strength": 0.9,
+   "needs_review": false,
+   "note": "Hindi/English mixed form"
+  },
+  {
+   "text": "ji li",
+   "script": "roman",
+   "label": "taken",
+   "strength": 0.9,
+   "needs_review": false,
+   "note": "Hindi/English mixed form"
+  },
+  {
+   "text": "tablet le li",
+   "script": "roman",
+   "label": "taken",
+   "strength": 0.9,
+   "needs_review": false,
+   "note": "Hindi/English mixed form"
+  },
+  {
+   "text": "goli kha li",
+   "script": "roman",
+   "label": "taken",
+   "strength": 0.9,
+   "needs_review": false,
+   "note": "Hindi/English mixed form"
+  },
+  {
+   "text": "taken",
+   "script": "roman",
+   "label": "taken",
+   "strength": 0.9,
+   "needs_review": false,
+   "note": "Hindi/English mixed form"
+  },
+  {
+   "text": "i took it",
+   "script": "roman",
+   "label": "taken",
+   "strength": 0.9,
+   "needs_review": false,
+   "note": "Hindi/English mixed form"
+  },
+  {
+   "text": "li",
+   "script": "roman",
+   "label": "taken",
+   "strength": 0.6,
+   "needs_review": true,
+   "note": "bare 'li' is ambiguous without context"
+  },
+  {
+   "text": "nahi",
+   "script": "roman",
+   "label": "no",
+   "strength": 0.9,
+   "needs_review": false,
+   "note": "Hindi/English mixed form"
+  },
+  {
+   "text": "no",
+   "script": "roman",
+   "label": "no",
+   "strength": 0.9,
+   "needs_review": false,
+   "note": "Hindi/English mixed form"
+  },
+  {
+   "text": "abhi nahi",
+   "script": "roman",
+   "label": "not_yet",
+   "strength": 0.85,
+   "needs_review": false,
+   "note": "Hindi/English mixed form"
+  },
+  {
+   "text": "baad mein",
+   "script": "roman",
+   "label": "not_yet",
+   "strength": 0.85,
+   "needs_review": false,
+   "note": "Hindi/English mixed form"
+  },
+  {
+   "text": "baad me",
+   "script": "roman",
+   "label": "not_yet",
+   "strength": 0.85,
+   "needs_review": false,
+   "note": "Hindi/English mixed form"
+  },
+  {
+   "text": "later",
+   "script": "roman",
+   "label": "not_yet",
+   "strength": 0.85,
+   "needs_review": false,
+   "note": "Hindi/English mixed form"
+  },
+  {
+   "text": "not yet",
+   "script": "roman",
+   "label": "not_yet",
+   "strength": 0.85,
+   "needs_review": false,
+   "note": "Hindi/English mixed form"
+  },
+  {
+   "text": "nahi",
+   "script": "roman",
+   "label": "negator",
+   "strength": 0.9,
+   "needs_review": false,
+   "note": "generic negator"
+  },
+  {
+   "text": "na",
+   "script": "roman",
+   "label": "negator",
+   "strength": 0.8,
+   "needs_review": true,
+   "note": "generic negator"
+  },
+  {
+   "text": "mat",
+   "script": "roman",
+   "label": "negator",
+   "strength": 0.9,
+   "needs_review": false,
+   "note": "generic negator"
+  },
+  {
+   "text": "not",
+   "script": "roman",
+   "label": "negator",
+   "strength": 0.9,
+   "needs_review": false,
+   "note": "generic negator"
+  },
+  {
+   "text": "nahi li",
+   "script": "roman",
+   "label": "negator",
+   "strength": 0.9,
+   "needs_review": false,
+   "note": "pre-verb pattern"
+  },
+  {
+   "text": "nahi kha li",
+   "script": "roman",
+   "label": "negator",
+   "strength": 0.9,
+   "needs_review": false,
+   "note": "pre-verb pattern"
+  },
+  {
+   "text": "li nahi",
+   "script": "roman",
+   "label": "negator",
+   "strength": 0.9,
+   "needs_review": false,
+   "note": "post-verb pattern"
+  },
+  {
+   "text": "kha li nahi",
+   "script": "roman",
+   "label": "negator",
+   "strength": 0.9,
+   "needs_review": false,
+   "note": "post-verb pattern"
+  },
+  {
+   "text": "kya",
+   "script": "roman",
+   "label": "question_cue",
+   "strength": 0.8,
+   "needs_review": false,
+   "note": "mixed form"
+  },
+  {
+   "text": "should",
+   "script": "roman",
+   "label": "question_cue",
+   "strength": 0.8,
+   "needs_review": false,
+   "note": "mixed form"
+  },
+  {
+   "text": "can i",
+   "script": "roman",
+   "label": "question_cue",
+   "strength": 0.8,
+   "needs_review": false,
+   "note": "mixed form"
+  },
+  {
+   "text": "kaise",
+   "script": "roman",
+   "label": "question_cue",
+   "strength": 0.8,
+   "needs_review": false,
+   "note": "mixed form"
+  },
+  {
+   "text": "baad mein lunga",
+   "script": "roman",
+   "label": "not_yet",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "baad mein lungi",
+   "script": "roman",
+   "label": "not_yet",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "sakta hoon",
+   "script": "roman",
+   "label": "question_cue",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "sakti hoon",
+   "script": "roman",
+   "label": "question_cue",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "sakte hain",
+   "script": "roman",
+   "label": "question_cue",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "सकता हूँ",
+   "script": "native",
+   "label": "question_cue",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "सकती हूँ",
+   "script": "native",
+   "label": "question_cue",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "chai ke baad",
+   "script": "roman",
+   "label": "not_yet",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "chai pi ke",
+   "script": "roman",
+   "label": "not_yet",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "khana khane ke baad",
+   "script": "roman",
+   "label": "not_yet",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "khane ke baad",
+   "script": "roman",
+   "label": "not_yet",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "lunch ke baad",
+   "script": "roman",
+   "label": "not_yet",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "dinner ke baad",
+   "script": "roman",
+   "label": "not_yet",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "nashte ke baad",
+   "script": "roman",
+   "label": "not_yet",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "चाय के बाद",
+   "script": "native",
+   "label": "not_yet",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "खाने के बाद",
+   "script": "native",
+   "label": "not_yet",
+   "strength": 0.85,
+   "needs_review": true
+  }
+ ]
+}

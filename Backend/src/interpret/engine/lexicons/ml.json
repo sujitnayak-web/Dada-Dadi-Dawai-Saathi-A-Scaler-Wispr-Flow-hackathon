@@ -1,0 +1,2014 @@
+{
+ "language": "ml",
+ "entries": [
+  {
+   "text": "അതെ",
+   "script": "native",
+   "label": "yes",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "athe",
+   "script": "roman",
+   "label": "yes",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "ate",
+   "script": "roman",
+   "label": "yes",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "athey",
+   "script": "roman",
+   "label": "yes",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "ഉവ്വ്",
+   "script": "native",
+   "label": "yes",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "uvvu",
+   "script": "roman",
+   "label": "yes",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "uvv",
+   "script": "roman",
+   "label": "yes",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "ആം",
+   "script": "native",
+   "label": "yes",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "aam",
+   "script": "roman",
+   "label": "yes",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "aaam",
+   "script": "roman",
+   "label": "yes",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "ശരി",
+   "script": "native",
+   "label": "yes",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "shari",
+   "script": "roman",
+   "label": "yes",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "sari",
+   "script": "roman",
+   "label": "yes",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "sheri",
+   "script": "roman",
+   "label": "yes",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "ശരിയാണ്",
+   "script": "native",
+   "label": "yes",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "shariyanu",
+   "script": "roman",
+   "label": "yes",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "shariyaanu",
+   "script": "roman",
+   "label": "yes",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "അതെ ചേട്ടാ",
+   "script": "native",
+   "label": "yes",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "athe chetta",
+   "script": "roman",
+   "label": "yes",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "അതെ മോനേ",
+   "script": "native",
+   "label": "yes",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "athe mone",
+   "script": "roman",
+   "label": "yes",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "അതെ മോളേ",
+   "script": "native",
+   "label": "yes",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "athe mole",
+   "script": "roman",
+   "label": "yes",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "അതെ സാർ",
+   "script": "native",
+   "label": "yes",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "athe sir",
+   "script": "roman",
+   "label": "yes",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "അതെ അമ്മേ",
+   "script": "native",
+   "label": "yes",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "athe amme",
+   "script": "roman",
+   "label": "yes",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "ഉവ്വ് മോനേ",
+   "script": "native",
+   "label": "yes",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "uvvu mone",
+   "script": "roman",
+   "label": "yes",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "ഉവ്വ് സാർ",
+   "script": "native",
+   "label": "yes",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "uvvu sir",
+   "script": "roman",
+   "label": "yes",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "അതെ ഡോക്ടർ",
+   "script": "native",
+   "label": "yes",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "athe doctor",
+   "script": "roman",
+   "label": "yes",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "ആണ്",
+   "script": "native",
+   "label": "yes",
+   "strength": 0.9,
+   "needs_review": true
+  },
+  {
+   "text": "aanu",
+   "script": "roman",
+   "label": "yes",
+   "strength": 0.9,
+   "needs_review": true
+  },
+  {
+   "text": "ഹാ",
+   "script": "native",
+   "label": "yes",
+   "strength": 0.9,
+   "needs_review": true
+  },
+  {
+   "text": "haa",
+   "script": "roman",
+   "label": "yes",
+   "strength": 0.9,
+   "needs_review": true
+  },
+  {
+   "text": "ഓ അതെ",
+   "script": "native",
+   "label": "yes",
+   "strength": 0.9,
+   "needs_review": true
+  },
+  {
+   "text": "o athe",
+   "script": "roman",
+   "label": "yes",
+   "strength": 0.9,
+   "needs_review": true
+  },
+  {
+   "text": "ഹാ അതെ",
+   "script": "native",
+   "label": "yes",
+   "strength": 0.9,
+   "needs_review": true
+  },
+  {
+   "text": "haa athe",
+   "script": "roman",
+   "label": "yes",
+   "strength": 0.9,
+   "needs_review": true
+  },
+  {
+   "text": "ഓക്കേ",
+   "script": "native",
+   "label": "yes",
+   "strength": 0.9,
+   "needs_review": true
+  },
+  {
+   "text": "ok",
+   "script": "roman",
+   "label": "yes",
+   "strength": 0.9,
+   "needs_review": true
+  },
+  {
+   "text": "okay",
+   "script": "roman",
+   "label": "yes",
+   "strength": 0.9,
+   "needs_review": true
+  },
+  {
+   "text": "കഴിച്ചു",
+   "script": "native",
+   "label": "taken",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "kazhichu",
+   "script": "roman",
+   "label": "taken",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "kazhichhu",
+   "script": "roman",
+   "label": "taken",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "kazhicchu",
+   "script": "roman",
+   "label": "taken",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "kazhicu",
+   "script": "roman",
+   "label": "taken",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "കഴിച്ചിട്ടുണ്ട്",
+   "script": "native",
+   "label": "taken",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "kazhichittundu",
+   "script": "roman",
+   "label": "taken",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "kazhichittund",
+   "script": "roman",
+   "label": "taken",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "കഴിച്ചു കഴിഞ്ഞു",
+   "script": "native",
+   "label": "taken",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "kazhichu kazhinju",
+   "script": "roman",
+   "label": "taken",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "കഴിച്ചിരുന്നു",
+   "script": "native",
+   "label": "taken",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "kazhichirunnu",
+   "script": "roman",
+   "label": "taken",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "എടുത്തു",
+   "script": "native",
+   "label": "taken",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "eduthu",
+   "script": "roman",
+   "label": "taken",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "എടുത്തിട്ടുണ്ട്",
+   "script": "native",
+   "label": "taken",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "eduthittundu",
+   "script": "roman",
+   "label": "taken",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "eduthittund",
+   "script": "roman",
+   "label": "taken",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "ഗുളിക കഴിച്ചു",
+   "script": "native",
+   "label": "taken",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "gulika kazhichu",
+   "script": "roman",
+   "label": "taken",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "മരുന്ന് കഴിച്ചു",
+   "script": "native",
+   "label": "taken",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "marunnu kazhichu",
+   "script": "roman",
+   "label": "taken",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "ഗുളിക കഴിച്ചിട്ടുണ്ട്",
+   "script": "native",
+   "label": "taken",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "gulika kazhichittundu",
+   "script": "roman",
+   "label": "taken",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "മരുന്ന് കഴിച്ചിട്ടുണ്ട്",
+   "script": "native",
+   "label": "taken",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "marunnu kazhichittundu",
+   "script": "roman",
+   "label": "taken",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "രാവിലെ കഴിച്ചു",
+   "script": "native",
+   "label": "taken",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "raavile kazhichu",
+   "script": "roman",
+   "label": "taken",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "ravile kazhichu",
+   "script": "roman",
+   "label": "taken",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "ഇപ്പോൾ കഴിച്ചു",
+   "script": "native",
+   "label": "taken",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "ippol kazhichu",
+   "script": "roman",
+   "label": "taken",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "ippo kazhichu",
+   "script": "roman",
+   "label": "taken",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "നേരത്തെ കഴിച്ചു",
+   "script": "native",
+   "label": "taken",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "nerathe kazhichu",
+   "script": "roman",
+   "label": "taken",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "കഴിച്ചല്ലോ",
+   "script": "native",
+   "label": "taken",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "kazhichallo",
+   "script": "roman",
+   "label": "taken",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "കഴിച്ചു മോനേ",
+   "script": "native",
+   "label": "taken",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "kazhichu mone",
+   "script": "roman",
+   "label": "taken",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "കഴിച്ചു മോളേ",
+   "script": "native",
+   "label": "taken",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "kazhichu mole",
+   "script": "roman",
+   "label": "taken",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "കഴിച്ചു ചേട്ടാ",
+   "script": "native",
+   "label": "taken",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "kazhichu chetta",
+   "script": "roman",
+   "label": "taken",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "ഗുളിക എടുത്തു",
+   "script": "native",
+   "label": "taken",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "gulika eduthu",
+   "script": "roman",
+   "label": "taken",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "മരുന്ന് എടുത്തു",
+   "script": "native",
+   "label": "taken",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "marunnu eduthu",
+   "script": "roman",
+   "label": "taken",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "കഴിച്ചേ",
+   "script": "native",
+   "label": "taken",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "kazhiche",
+   "script": "roman",
+   "label": "taken",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "കഴിച്ചു സാർ",
+   "script": "native",
+   "label": "taken",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "kazhichu sir",
+   "script": "roman",
+   "label": "taken",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "കഴിഞ്ഞു",
+   "script": "native",
+   "label": "taken",
+   "strength": 0.9,
+   "needs_review": true
+  },
+  {
+   "text": "kazhinju",
+   "script": "roman",
+   "label": "taken",
+   "strength": 0.9,
+   "needs_review": true
+  },
+  {
+   "text": "ആയി",
+   "script": "native",
+   "label": "taken",
+   "strength": 0.9,
+   "needs_review": true
+  },
+  {
+   "text": "aayi",
+   "script": "roman",
+   "label": "taken",
+   "strength": 0.9,
+   "needs_review": true
+  },
+  {
+   "text": "ayi",
+   "script": "roman",
+   "label": "taken",
+   "strength": 0.9,
+   "needs_review": true
+  },
+  {
+   "text": "കഴിച്ചാരുന്നു",
+   "script": "native",
+   "label": "taken",
+   "strength": 0.9,
+   "needs_review": true
+  },
+  {
+   "text": "kazhicharunnu",
+   "script": "roman",
+   "label": "taken",
+   "strength": 0.9,
+   "needs_review": true
+  },
+  {
+   "text": "ബിപി ഗുളിക കഴിച്ചു",
+   "script": "native",
+   "label": "taken",
+   "strength": 0.9,
+   "needs_review": true
+  },
+  {
+   "text": "bp gulika kazhichu",
+   "script": "roman",
+   "label": "taken",
+   "strength": 0.9,
+   "needs_review": true
+  },
+  {
+   "text": "പ്രഷർ ഗുളിക കഴിച്ചു",
+   "script": "native",
+   "label": "taken",
+   "strength": 0.9,
+   "needs_review": true
+  },
+  {
+   "text": "pressure gulika kazhichu",
+   "script": "roman",
+   "label": "taken",
+   "strength": 0.9,
+   "needs_review": true
+  },
+  {
+   "text": "ഷുഗർ ഗുളിക കഴിച്ചു",
+   "script": "native",
+   "label": "taken",
+   "strength": 0.9,
+   "needs_review": true
+  },
+  {
+   "text": "sugar gulika kazhichu",
+   "script": "roman",
+   "label": "taken",
+   "strength": 0.9,
+   "needs_review": true
+  },
+  {
+   "text": "കഴിച്ചില്ല",
+   "script": "native",
+   "label": "negator",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "kazhichilla",
+   "script": "roman",
+   "label": "negator",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "kazhichila",
+   "script": "roman",
+   "label": "negator",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "kazhicchilla",
+   "script": "roman",
+   "label": "negator",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "കഴിച്ചിട്ടില്ല",
+   "script": "native",
+   "label": "negator",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "kazhichittilla",
+   "script": "roman",
+   "label": "negator",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "kazhichittila",
+   "script": "roman",
+   "label": "negator",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "എടുത്തില്ല",
+   "script": "native",
+   "label": "negator",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "eduthilla",
+   "script": "roman",
+   "label": "negator",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "eduthila",
+   "script": "roman",
+   "label": "negator",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "എടുത്തിട്ടില്ല",
+   "script": "native",
+   "label": "negator",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "eduthittilla",
+   "script": "roman",
+   "label": "negator",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "കഴിക്കാൻ പറ്റിയില്ല",
+   "script": "native",
+   "label": "negator",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "kazhikkan pattiyilla",
+   "script": "roman",
+   "label": "negator",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "കഴിച്ചില്ല മോനേ",
+   "script": "native",
+   "label": "negator",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "kazhichilla mone",
+   "script": "roman",
+   "label": "negator",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "കഴിച്ചില്ല മോളേ",
+   "script": "native",
+   "label": "negator",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "kazhichilla mole",
+   "script": "roman",
+   "label": "negator",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "കഴിച്ചില്ല സാർ",
+   "script": "native",
+   "label": "negator",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "kazhichilla sir",
+   "script": "roman",
+   "label": "negator",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "കഴിച്ചില്ലല്ലോ",
+   "script": "native",
+   "label": "negator",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "kazhichillallo",
+   "script": "roman",
+   "label": "negator",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "ഗുളിക കഴിച്ചില്ല",
+   "script": "native",
+   "label": "negator",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "gulika kazhichilla",
+   "script": "roman",
+   "label": "negator",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "മരുന്ന് കഴിച്ചില്ല",
+   "script": "native",
+   "label": "negator",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "marunnu kazhichilla",
+   "script": "roman",
+   "label": "negator",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "ഗുളിക കഴിച്ചിട്ടില്ല",
+   "script": "native",
+   "label": "negator",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "gulika kazhichittilla",
+   "script": "roman",
+   "label": "negator",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "മരുന്ന് കഴിച്ചിട്ടില്ല",
+   "script": "native",
+   "label": "negator",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "marunnu kazhichittilla",
+   "script": "roman",
+   "label": "negator",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "കഴിച്ചിരുന്നില്ല",
+   "script": "native",
+   "label": "negator",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "kazhichirunnilla",
+   "script": "roman",
+   "label": "negator",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "കഴിച്ചില്ലെങ്കിൽ",
+   "script": "native",
+   "label": "negator",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "kazhichillenkil",
+   "script": "roman",
+   "label": "negator",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "ഇല്ല",
+   "script": "native",
+   "label": "no",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "illa",
+   "script": "roman",
+   "label": "no",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "ila",
+   "script": "roman",
+   "label": "no",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "illaa",
+   "script": "roman",
+   "label": "no",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "ഇല്ല മോനേ",
+   "script": "native",
+   "label": "no",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "illa mone",
+   "script": "roman",
+   "label": "no",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "ഇല്ല മോളേ",
+   "script": "native",
+   "label": "no",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "illa mole",
+   "script": "roman",
+   "label": "no",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "ഇല്ല സാർ",
+   "script": "native",
+   "label": "no",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "illa sir",
+   "script": "roman",
+   "label": "no",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "ഇല്ല ചേട്ടാ",
+   "script": "native",
+   "label": "no",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "illa chetta",
+   "script": "roman",
+   "label": "no",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "ഇല്ല അമ്മേ",
+   "script": "native",
+   "label": "no",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "illa amme",
+   "script": "roman",
+   "label": "no",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "വേണ്ട",
+   "script": "native",
+   "label": "no",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "venda",
+   "script": "roman",
+   "label": "no",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "vendaa",
+   "script": "roman",
+   "label": "no",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "അല്ല",
+   "script": "native",
+   "label": "no",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "alla",
+   "script": "roman",
+   "label": "no",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "ഇല്ലല്ലോ",
+   "script": "native",
+   "label": "no",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "illallo",
+   "script": "roman",
+   "label": "no",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "ഇല്ല ഡോക്ടർ",
+   "script": "native",
+   "label": "no",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "illa doctor",
+   "script": "roman",
+   "label": "no",
+   "strength": 0.95,
+   "needs_review": true
+  },
+  {
+   "text": "ഇപ്പോൾ ഇല്ല",
+   "script": "native",
+   "label": "not_yet",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "ippol illa",
+   "script": "roman",
+   "label": "not_yet",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "ippo illa",
+   "script": "roman",
+   "label": "not_yet",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "ഇതുവരെ ഇല്ല",
+   "script": "native",
+   "label": "not_yet",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "ithuvare illa",
+   "script": "roman",
+   "label": "not_yet",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "ഇതുവരെ കഴിച്ചില്ല",
+   "script": "native",
+   "label": "not_yet",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "ithuvare kazhichilla",
+   "script": "roman",
+   "label": "not_yet",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "ഇതുവരെ കഴിച്ചിട്ടില്ല",
+   "script": "native",
+   "label": "not_yet",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "ithuvare kazhichittilla",
+   "script": "roman",
+   "label": "not_yet",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "ഇപ്പോൾ വേണ്ട",
+   "script": "native",
+   "label": "not_yet",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "ippol venda",
+   "script": "roman",
+   "label": "not_yet",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "ippo venda",
+   "script": "roman",
+   "label": "not_yet",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "പിന്നെ",
+   "script": "native",
+   "label": "not_yet",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "pinne",
+   "script": "roman",
+   "label": "not_yet",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "പിന്നെ കഴിക്കാം",
+   "script": "native",
+   "label": "not_yet",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "pinne kazhikkam",
+   "script": "roman",
+   "label": "not_yet",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "പിന്നെ എടുക്കാം",
+   "script": "native",
+   "label": "not_yet",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "pinne edukkam",
+   "script": "roman",
+   "label": "not_yet",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "പിന്നീട്",
+   "script": "native",
+   "label": "not_yet",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "pinneed",
+   "script": "roman",
+   "label": "not_yet",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "pinnit",
+   "script": "roman",
+   "label": "not_yet",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "കുറച്ചു കഴിഞ്ഞ്",
+   "script": "native",
+   "label": "not_yet",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "kurachu kazhinju",
+   "script": "roman",
+   "label": "not_yet",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "kurach kazhinju",
+   "script": "roman",
+   "label": "not_yet",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "കുറച്ചു കഴിഞ്ഞ് കഴിക്കാം",
+   "script": "native",
+   "label": "not_yet",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "kurachu kazhinju kazhikkam",
+   "script": "roman",
+   "label": "not_yet",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "കുറച്ചു നേരം കഴിഞ്ഞ്",
+   "script": "native",
+   "label": "not_yet",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "kurachu neram kazhinju",
+   "script": "roman",
+   "label": "not_yet",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "അൽപം കഴിഞ്ഞ്",
+   "script": "native",
+   "label": "not_yet",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "alpam kazhinju",
+   "script": "roman",
+   "label": "not_yet",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "ഉടനെ കഴിക്കാം",
+   "script": "native",
+   "label": "not_yet",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "udane kazhikkam",
+   "script": "roman",
+   "label": "not_yet",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "ഇപ്പോൾ കഴിക്കാം",
+   "script": "native",
+   "label": "not_yet",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "ippol kazhikkam",
+   "script": "roman",
+   "label": "not_yet",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "ippo kazhikkam",
+   "script": "roman",
+   "label": "not_yet",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "ഇന്ന് ഇല്ല",
+   "script": "native",
+   "label": "not_yet",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "innu illa",
+   "script": "roman",
+   "label": "not_yet",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "ഇപ്പോഴും കഴിച്ചില്ല",
+   "script": "native",
+   "label": "not_yet",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "ippozhum kazhichilla",
+   "script": "roman",
+   "label": "not_yet",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "ഇനിയും കഴിച്ചില്ല",
+   "script": "native",
+   "label": "not_yet",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "iniyum kazhichilla",
+   "script": "roman",
+   "label": "not_yet",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "മറന്നു പോയി",
+   "script": "native",
+   "label": "not_yet",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "marannu poyi",
+   "script": "roman",
+   "label": "not_yet",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "marannupoyi",
+   "script": "roman",
+   "label": "not_yet",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "മറന്നു",
+   "script": "native",
+   "label": "not_yet",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "marannu",
+   "script": "roman",
+   "label": "not_yet",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "ഇപ്പോൾ എടുക്കാം",
+   "script": "native",
+   "label": "not_yet",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "ippol edukkam",
+   "script": "roman",
+   "label": "not_yet",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "കഴിഞ്ഞിട്ട് കഴിക്കാം",
+   "script": "native",
+   "label": "not_yet",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "kazhinjittu kazhikkam",
+   "script": "roman",
+   "label": "not_yet",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "ഭക്ഷണം കഴിഞ്ഞിട്ട്",
+   "script": "native",
+   "label": "not_yet",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "bhakshanam kazhinjittu",
+   "script": "roman",
+   "label": "not_yet",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "ഒരു മിനിറ്റ്",
+   "script": "native",
+   "label": "not_yet",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "oru minute",
+   "script": "roman",
+   "label": "not_yet",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "oru minit",
+   "script": "roman",
+   "label": "not_yet",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "കുറച്ചു കഴിയട്ടെ",
+   "script": "native",
+   "label": "not_yet",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "kurachu kazhiyatte",
+   "script": "roman",
+   "label": "not_yet",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "എന്ത്",
+   "script": "native",
+   "label": "question_cue",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "enthu",
+   "script": "roman",
+   "label": "question_cue",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "എപ്പോൾ",
+   "script": "native",
+   "label": "question_cue",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "eppol",
+   "script": "roman",
+   "label": "question_cue",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "eppo",
+   "script": "roman",
+   "label": "question_cue",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "എങ്ങനെ",
+   "script": "native",
+   "label": "question_cue",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "engane",
+   "script": "roman",
+   "label": "question_cue",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "എത്ര",
+   "script": "native",
+   "label": "question_cue",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "ethra",
+   "script": "roman",
+   "label": "question_cue",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "എന്തിന്",
+   "script": "native",
+   "label": "question_cue",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "enthinu",
+   "script": "roman",
+   "label": "question_cue",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "കഴിക്കാമോ",
+   "script": "native",
+   "label": "question_cue",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "kazhikkamo",
+   "script": "roman",
+   "label": "question_cue",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "കഴിക്കട്ടെ",
+   "script": "native",
+   "label": "question_cue",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "kazhikkatte",
+   "script": "roman",
+   "label": "question_cue",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "ആകുമോ",
+   "script": "native",
+   "label": "question_cue",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "aakumo",
+   "script": "roman",
+   "label": "question_cue",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "akumo",
+   "script": "roman",
+   "label": "question_cue",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "കുഴപ്പമുണ്ടോ",
+   "script": "native",
+   "label": "question_cue",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "kuzhappamundo",
+   "script": "roman",
+   "label": "question_cue",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "കുഴപ്പമുണ്ടോ ഡോക്ടർ",
+   "script": "native",
+   "label": "question_cue",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "kuzhappamundo doctor",
+   "script": "roman",
+   "label": "question_cue",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "വേണോ",
+   "script": "native",
+   "label": "question_cue",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "veno",
+   "script": "roman",
+   "label": "question_cue",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "ചെയ്യാമോ",
+   "script": "native",
+   "label": "question_cue",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "cheyyamo",
+   "script": "roman",
+   "label": "question_cue",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "നിർത്താമോ",
+   "script": "native",
+   "label": "question_cue",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "nirthamo",
+   "script": "roman",
+   "label": "question_cue",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "എന്ത് ചെയ്യും",
+   "script": "native",
+   "label": "question_cue",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "enthu cheyyum",
+   "script": "roman",
+   "label": "question_cue",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "ശരിയാണോ",
+   "script": "native",
+   "label": "question_cue",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "shariyano",
+   "script": "roman",
+   "label": "question_cue",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "ഏതാണ്",
+   "script": "native",
+   "label": "question_cue",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "ethanu",
+   "script": "roman",
+   "label": "question_cue",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "എത്ര ഗുളിക",
+   "script": "native",
+   "label": "question_cue",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "ethra gulika",
+   "script": "roman",
+   "label": "question_cue",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "എപ്പോൾ കഴിക്കണം",
+   "script": "native",
+   "label": "question_cue",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "eppol kazhikkanam",
+   "script": "roman",
+   "label": "question_cue",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "എങ്ങനെ കഴിക്കണം",
+   "script": "native",
+   "label": "question_cue",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "engane kazhikkanam",
+   "script": "roman",
+   "label": "question_cue",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "ഏത് ഗുളിക",
+   "script": "native",
+   "label": "question_cue",
+   "strength": 0.8,
+   "needs_review": true
+  },
+  {
+   "text": "ethu gulika",
+   "script": "roman",
+   "label": "question_cue",
+   "strength": 0.8,
+   "needs_review": true
+  },
+  {
+   "text": "ആണോ",
+   "script": "native",
+   "label": "question_cue",
+   "strength": 0.8,
+   "needs_review": true
+  },
+  {
+   "text": "aano",
+   "script": "roman",
+   "label": "question_cue",
+   "strength": 0.8,
+   "needs_review": true
+  },
+  {
+   "text": "ഉണ്ടോ",
+   "script": "native",
+   "label": "question_cue",
+   "strength": 0.8,
+   "needs_review": true
+  },
+  {
+   "text": "undo",
+   "script": "roman",
+   "label": "question_cue",
+   "strength": 0.8,
+   "needs_review": true
+  },
+  {
+   "text": "ഉം",
+   "script": "native",
+   "label": "filler",
+   "strength": 0.6,
+   "needs_review": true
+  },
+  {
+   "text": "um",
+   "script": "roman",
+   "label": "filler",
+   "strength": 0.6,
+   "needs_review": true
+  },
+  {
+   "text": "umm",
+   "script": "roman",
+   "label": "filler",
+   "strength": 0.6,
+   "needs_review": true
+  },
+  {
+   "text": "അത്",
+   "script": "native",
+   "label": "filler",
+   "strength": 0.6,
+   "needs_review": true
+  },
+  {
+   "text": "athu",
+   "script": "roman",
+   "label": "filler",
+   "strength": 0.6,
+   "needs_review": true
+  },
+  {
+   "text": "അല്ലേ",
+   "script": "native",
+   "label": "filler",
+   "strength": 0.6,
+   "needs_review": true
+  },
+  {
+   "text": "alle",
+   "script": "roman",
+   "label": "filler",
+   "strength": 0.6,
+   "needs_review": true
+  },
+  {
+   "text": "ആ",
+   "script": "native",
+   "label": "filler",
+   "strength": 0.6,
+   "needs_review": true
+  },
+  {
+   "text": "aa",
+   "script": "roman",
+   "label": "filler",
+   "strength": 0.6,
+   "needs_review": true
+  },
+  {
+   "text": "അതായത്",
+   "script": "native",
+   "label": "filler",
+   "strength": 0.6,
+   "needs_review": true
+  },
+  {
+   "text": "athayath",
+   "script": "roman",
+   "label": "filler",
+   "strength": 0.6,
+   "needs_review": true
+  },
+  {
+   "text": "athayathu",
+   "script": "roman",
+   "label": "filler",
+   "strength": 0.6,
+   "needs_review": true
+  },
+  {
+   "text": "പിന്നെ അതേ",
+   "script": "native",
+   "label": "filler",
+   "strength": 0.6,
+   "needs_review": true
+  },
+  {
+   "text": "kazhinju",
+   "script": "roman",
+   "label": "not_yet",
+   "strength": 0.8,
+   "needs_review": true
+  },
+  {
+   "text": "kazhikkaamo",
+   "script": "roman",
+   "label": "question_cue",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "kazhikkaavo",
+   "script": "roman",
+   "label": "question_cue",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "chaya kudichittu",
+   "script": "roman",
+   "label": "not_yet",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "chaya kudichu kazhinju",
+   "script": "roman",
+   "label": "not_yet",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "bhakshanam kazhinju",
+   "script": "roman",
+   "label": "not_yet",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "kazhichittu",
+   "script": "roman",
+   "label": "not_yet",
+   "strength": 0.85,
+   "needs_review": true
+  },
+  {
+   "text": "ഭക്ഷണം കഴിഞ്ഞ്",
+   "script": "native",
+   "label": "not_yet",
+   "strength": 0.85,
+   "needs_review": true
+  }
+ ]
+}

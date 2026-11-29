@@ -1,0 +1,2235 @@
+[
+ {
+  "language": "hi",
+  "pattern": "(do|teen|2|3|double)\\s*(goli|tablet|dawa|dawai)",
+  "type": "dosage",
+  "example": "do goli le lun",
+  "needs_review": true
+ },
+ {
+  "language": "hi",
+  "pattern": "double\\s*(dose|goli|tablet)",
+  "type": "dosage",
+  "example": "double dose le lun",
+  "needs_review": true
+ },
+ {
+  "language": "hi",
+  "pattern": "(zyada|jyada|extra|aur)\\s*(goli|tablet|dawa|dawai)",
+  "type": "dosage",
+  "example": "zyada goli le lun",
+  "needs_review": true
+ },
+ {
+  "language": "hi",
+  "pattern": "(kitni|kitna)\\s*(goli|tablet|dawa|dawai)",
+  "type": "dosage",
+  "example": "kitni goli leni hai",
+  "needs_review": true
+ },
+ {
+  "language": "hi",
+  "pattern": "(chhod|chod)\\s*(du|dun|doon|dein|sakta|sakti)",
+  "type": "skip",
+  "example": "dawa chhod du",
+  "needs_review": true
+ },
+ {
+  "language": "hi",
+  "pattern": "(band|bandh)\\s*(kar|kr)\\s*(du|dun|doon|dein)",
+  "type": "skip",
+  "example": "dawa band kar du",
+  "needs_review": true
+ },
+ {
+  "language": "hi",
+  "pattern": "(na|nahi)\\s*(lun|loon|lu)\\s*(to|toh)\\s*(chalega|theek|kya)",
+  "type": "skip",
+  "example": "nahi lun to chalega",
+  "needs_review": true
+ },
+ {
+  "language": "hi",
+  "pattern": "\\bskip\\b",
+  "type": "skip",
+  "example": "skip kar du",
+  "needs_review": true
+ },
+ {
+  "language": "hi",
+  "pattern": "chakkar",
+  "type": "symptom",
+  "example": "chakkar aa raha hai",
+  "needs_review": true
+ },
+ {
+  "language": "hi",
+  "pattern": "(seene|chhati|chaati)\\s*(me|mein|mai)?\\s*(dard|jalan|bhaari)",
+  "type": "symptom",
+  "example": "seene mein dard hai",
+  "needs_review": true
+ },
+ {
+  "language": "hi",
+  "pattern": "(sir|sar)\\s*(me|mein)?\\s*dard",
+  "type": "symptom",
+  "example": "sir mein dard hai",
+  "needs_review": true
+ },
+ {
+  "language": "hi",
+  "pattern": "\\bulti\\b",
+  "type": "symptom",
+  "example": "ulti ho rahi hai",
+  "needs_review": true
+ },
+ {
+  "language": "hi",
+  "pattern": "(kamzori|kamjori|thakan)",
+  "type": "symptom",
+  "example": "bahut kamzori hai",
+  "needs_review": true
+ },
+ {
+  "language": "hi",
+  "pattern": "(saans|sans)\\s*(phool|nahi|lene)",
+  "type": "symptom",
+  "example": "saans phool rahi hai",
+  "needs_review": true
+ },
+ {
+  "language": "hi",
+  "pattern": "(sujan|soojan)",
+  "type": "side_effect",
+  "example": "pair mein sujan hai",
+  "needs_review": true
+ },
+ {
+  "language": "hi",
+  "pattern": "(le|kha)\\s*(sakta|sakti|sakte)\\s*(hu|hoon|hun)",
+  "type": "other",
+  "example": "kya main le sakta hoon",
+  "needs_review": true
+ },
+ {
+  "language": "hi",
+  "pattern": "(lena|leni|khani)\\s*chahiye",
+  "type": "other",
+  "example": "kab leni chahiye",
+  "needs_review": true
+ },
+ {
+  "language": "hi",
+  "pattern": "doctor\\s*(se|ko)\\s*(puch|pooch|bata)",
+  "type": "other",
+  "example": "doctor se puchna hai",
+  "needs_review": true
+ },
+ {
+  "language": "hi",
+  "pattern": "(side\\s*effect|nuksan|nukasan)",
+  "type": "side_effect",
+  "example": "isse nuksan to nahi",
+  "needs_review": true
+ },
+ {
+  "language": "hi",
+  "pattern": "(दो|तीन|2|3)\\s*(गोली|गोलियां|गोलियाँ|टैबलेट|दवा)",
+  "type": "dosage",
+  "example": "दो गोली ले लूं",
+  "needs_review": true
+ },
+ {
+  "language": "hi",
+  "pattern": "डबल\\s*(डोज़|डोज|गोली)",
+  "type": "dosage",
+  "example": "डबल डोज ले लूं",
+  "needs_review": true
+ },
+ {
+  "language": "hi",
+  "pattern": "(ज्यादा|ज़्यादा|एक्स्ट्रा|और)\\s*(गोली|दवा|दवाई|टैबलेट)",
+  "type": "dosage",
+  "example": "ज्यादा गोली ले लूं",
+  "needs_review": true
+ },
+ {
+  "language": "hi",
+  "pattern": "छोड़\\s*(दूं|दूँ|दें|सकता|सकती)",
+  "type": "skip",
+  "example": "दवा छोड़ दूं",
+  "needs_review": true
+ },
+ {
+  "language": "hi",
+  "pattern": "बंद\\s*कर\\s*(दूं|दूँ|दें)",
+  "type": "skip",
+  "example": "दवा बंद कर दूं",
+  "needs_review": true
+ },
+ {
+  "language": "hi",
+  "pattern": "(न|नहीं)\\s*(लूं|लूँ)\\s*तो\\s*(चलेगा|क्या|ठीक)",
+  "type": "skip",
+  "example": "नहीं लूं तो चलेगा",
+  "needs_review": true
+ },
+ {
+  "language": "hi",
+  "pattern": "चक्कर",
+  "type": "symptom",
+  "example": "चक्कर आ रहे हैं",
+  "needs_review": true
+ },
+ {
+  "language": "hi",
+  "pattern": "(सीने|छाती)\\s*(में)?\\s*(दर्द|जलन|भारीपन)",
+  "type": "symptom",
+  "example": "सीने में दर्द है",
+  "needs_review": true
+ },
+ {
+  "language": "hi",
+  "pattern": "(सिर|सर)\\s*(में)?\\s*दर्द",
+  "type": "symptom",
+  "example": "सिर में दर्द है",
+  "needs_review": true
+ },
+ {
+  "language": "hi",
+  "pattern": "उल्टी",
+  "type": "symptom",
+  "example": "उल्टी हो रही है",
+  "needs_review": true
+ },
+ {
+  "language": "hi",
+  "pattern": "(कमज़ोरी|कमजोरी|थकान)",
+  "type": "symptom",
+  "example": "बहुत कमजोरी है",
+  "needs_review": true
+ },
+ {
+  "language": "hi",
+  "pattern": "(साँस|सांस)\\s*(फूल|नहीं|लेने)",
+  "type": "symptom",
+  "example": "सांस फूल रही है",
+  "needs_review": true
+ },
+ {
+  "language": "hi",
+  "pattern": "सूजन",
+  "type": "side_effect",
+  "example": "पैर में सूजन है",
+  "needs_review": true
+ },
+ {
+  "language": "hi",
+  "pattern": "(ले|खा)\\s*(सकता|सकती|सकते)\\s*(हूँ|हूं)",
+  "type": "other",
+  "example": "क्या मैं ले सकता हूं",
+  "needs_review": true
+ },
+ {
+  "language": "hi",
+  "pattern": "(लेनी|लेना|खानी)\\s*चाहिए",
+  "type": "other",
+  "example": "कब लेनी चाहिए",
+  "needs_review": true
+ },
+ {
+  "language": "hi",
+  "pattern": "डॉक्टर\\s*(से|को)\\s*(पूछ|बता)",
+  "type": "other",
+  "example": "डॉक्टर से पूछना है",
+  "needs_review": true
+ },
+ {
+  "language": "hi",
+  "pattern": "(साइड\\s*इफ़ेक्ट|साइड\\s*इफेक्ट|नुकसान)",
+  "type": "side_effect",
+  "example": "साइड इफेक्ट तो नहीं",
+  "needs_review": true
+ },
+ {
+  "language": "od",
+  "pattern": "(dui|2|tini|3|double)\\s*(goli|tablet|aushadha)",
+  "type": "dosage",
+  "example": "dui goli khaibi",
+  "needs_review": true
+ },
+ {
+  "language": "od",
+  "pattern": "double\\s*(dose|goli)",
+  "type": "dosage",
+  "example": "double dose khaibi",
+  "needs_review": true
+ },
+ {
+  "language": "od",
+  "pattern": "(adhika|jyada|extra)\\s*(goli|aushadha)",
+  "type": "dosage",
+  "example": "adhika goli khaibi",
+  "needs_review": true
+ },
+ {
+  "language": "od",
+  "pattern": "(chhadi|chhadu|band)\\s*(de|kar)",
+  "type": "skip",
+  "example": "goli chhadi debi",
+  "needs_review": true
+ },
+ {
+  "language": "od",
+  "pattern": "(na|nahin)\\s*khaile\\s*(chalibe|thik)",
+  "type": "skip",
+  "example": "na khaile chalibe ki",
+  "needs_review": true
+ },
+ {
+  "language": "od",
+  "pattern": "munda\\s*ghur",
+  "type": "symptom",
+  "example": "munda ghuruchhi",
+  "needs_review": true
+ },
+ {
+  "language": "od",
+  "pattern": "chhati\\w*\\s*(jantrana|bedana|dukha)",
+  "type": "symptom",
+  "example": "chhatire jantrana",
+  "needs_review": true
+ },
+ {
+  "language": "od",
+  "pattern": "munda\\s*(jantrana|bedana)",
+  "type": "symptom",
+  "example": "munda jantrana",
+  "needs_review": true
+ },
+ {
+  "language": "od",
+  "pattern": "(banti|bamana)",
+  "type": "symptom",
+  "example": "banti hauchhi",
+  "needs_review": true
+ },
+ {
+  "language": "od",
+  "pattern": "(durbala|kamajori|thakan)",
+  "type": "symptom",
+  "example": "durbala lagucchi",
+  "needs_review": true
+ },
+ {
+  "language": "od",
+  "pattern": "(khaibi|neba|khaiparibi)\\s*ki",
+  "type": "other",
+  "example": "khaibi ki",
+  "needs_review": true
+ },
+ {
+  "language": "od",
+  "pattern": "(doctor|dakter|daktara)\\w*\\s*(ku|nku)?\\s*(puchh|pachar|kahi)",
+  "type": "other",
+  "example": "doctor ku puchhibi",
+  "needs_review": true
+ },
+ {
+  "language": "od",
+  "pattern": "(side\\s*effect|khyati)",
+  "type": "side_effect",
+  "example": "side effect heba ki",
+  "needs_review": true
+ },
+ {
+  "language": "od",
+  "pattern": "(ଦୁଇ|ତିନି|୨|୩|2|3)\\s*(ଗୋଳି|ବଟିକା|ଔଷଧ)",
+  "type": "dosage",
+  "example": "ଦୁଇ ଗୋଳି ଖାଇବି",
+  "needs_review": true
+ },
+ {
+  "language": "od",
+  "pattern": "ଡବଲ\\s*(ଡୋଜ୍|ଗୋଳି)",
+  "type": "dosage",
+  "example": "ଡବଲ ଡୋଜ୍",
+  "needs_review": true
+ },
+ {
+  "language": "od",
+  "pattern": "(ଅଧିକ|ଜ୍ୟାଦା|ଏକ୍ସଟ୍ରା)\\s*(ଗୋଳି|ଔଷଧ)",
+  "type": "dosage",
+  "example": "ଅଧିକ ଗୋଳି",
+  "needs_review": true
+ },
+ {
+  "language": "od",
+  "pattern": "(ଛାଡ଼ି|ବନ୍ଦ)\\s*(ଦେବି|କରିଦେବି|ଦେଲେ)",
+  "type": "skip",
+  "example": "ଔଷଧ ବନ୍ଦ କରିଦେବି",
+  "needs_review": true
+ },
+ {
+  "language": "od",
+  "pattern": "ନ\\s*ଖାଇଲେ\\s*(ଚଳିବ|ଠିକ)",
+  "type": "skip",
+  "example": "ନ ଖାଇଲେ ଚଳିବ କି",
+  "needs_review": true
+ },
+ {
+  "language": "od",
+  "pattern": "ମୁଣ୍ଡ\\s*ଘୁରୁ",
+  "type": "symptom",
+  "example": "ମୁଣ୍ଡ ଘୁରୁଛି",
+  "needs_review": true
+ },
+ {
+  "language": "od",
+  "pattern": "ଛାତି\\S*\\s*(ଯନ୍ତ୍ରଣା|ଦରଦ|ବ୍ୟଥା)",
+  "type": "symptom",
+  "example": "ଛାତିରେ ଯନ୍ତ୍ରଣା",
+  "needs_review": true
+ },
+ {
+  "language": "od",
+  "pattern": "ମୁଣ୍ଡ\\s*(ଯନ୍ତ୍ରଣା|ଦରଦ|ବିନ୍ଧୁ)",
+  "type": "symptom",
+  "example": "ମୁଣ୍ଡ ଯନ୍ତ୍ରଣା",
+  "needs_review": true
+ },
+ {
+  "language": "od",
+  "pattern": "(ବାନ୍ତି|ବାଂତି)",
+  "type": "symptom",
+  "example": "ବାନ୍ତି ହେଉଛି",
+  "needs_review": true
+ },
+ {
+  "language": "od",
+  "pattern": "(ଦୁର୍ବଳ|ଥକାପଣ)",
+  "type": "symptom",
+  "example": "ଦୁର୍ବଳ ଲାଗୁଛି",
+  "needs_review": true
+ },
+ {
+  "language": "od",
+  "pattern": "(ଖାଇବି|ନେବି|ଖାଇପାରିବି)\\s*କି",
+  "type": "other",
+  "example": "ଖାଇବି କି",
+  "needs_review": true
+ },
+ {
+  "language": "od",
+  "pattern": "ଡାକ୍ତର\\S*\\s*(ପଚାର|କୁହ)",
+  "type": "other",
+  "example": "ଡାକ୍ତରଙ୍କୁ ପଚାରିବି",
+  "needs_review": true
+ },
+ {
+  "language": "od",
+  "pattern": "(ସାଇଡ\\s*ଇଫେକ୍ଟ|କ୍ଷତି)",
+  "type": "side_effect",
+  "example": "ସାଇଡ ଇଫେକ୍ଟ ହେବ କି",
+  "needs_review": true
+ },
+ {
+  "language": "gu",
+  "pattern": "(be|2|tran|3|double)\\s*(goli|tablet|dawa)",
+  "type": "dosage",
+  "example": "be goli lau",
+  "needs_review": true
+ },
+ {
+  "language": "gu",
+  "pattern": "double\\s*(dose|goli)",
+  "type": "dosage",
+  "example": "double dose",
+  "needs_review": true
+ },
+ {
+  "language": "gu",
+  "pattern": "(vadhare|vadhu|extra)\\s*(goli|dawa)",
+  "type": "dosage",
+  "example": "vadhare goli",
+  "needs_review": true
+ },
+ {
+  "language": "gu",
+  "pattern": "(chhodi|chhodu|band)\\s*(dau|du|kari|karu)",
+  "type": "skip",
+  "example": "goli chhodi dau",
+  "needs_review": true
+ },
+ {
+  "language": "gu",
+  "pattern": "(na|nahi)\\s*(laun|lau)\\s*to\\s*(chale|chalshe|saru)",
+  "type": "skip",
+  "example": "na laun to chale",
+  "needs_review": true
+ },
+ {
+  "language": "gu",
+  "pattern": "(chakkar|chakar)",
+  "type": "symptom",
+  "example": "chakkar aave chhe",
+  "needs_review": true
+ },
+ {
+  "language": "gu",
+  "pattern": "(chhati|chhatima)\\s*(dukhe|dard|dukhav)",
+  "type": "symptom",
+  "example": "chhatima dukhe chhe",
+  "needs_review": true
+ },
+ {
+  "language": "gu",
+  "pattern": "(maatha|mathu)\\s*(dukhe|dard|dukhav)",
+  "type": "symptom",
+  "example": "mathu dukhe chhe",
+  "needs_review": true
+ },
+ {
+  "language": "gu",
+  "pattern": "(ulti|ultee)",
+  "type": "symptom",
+  "example": "ulti thay chhe",
+  "needs_review": true
+ },
+ {
+  "language": "gu",
+  "pattern": "(kamzori|nabalai|thaak)",
+  "type": "symptom",
+  "example": "nabalai lage chhe",
+  "needs_review": true
+ },
+ {
+  "language": "gu",
+  "pattern": "(levi|khavi)\\s*joie",
+  "type": "other",
+  "example": "levi joie",
+  "needs_review": true
+ },
+ {
+  "language": "gu",
+  "pattern": "(lai|kha)\\s*(shaku|saku)\\s*(chhu|chu)",
+  "type": "other",
+  "example": "lai shaku chhu",
+  "needs_review": true
+ },
+ {
+  "language": "gu",
+  "pattern": "doctor\\s*(ne|ni)\\s*(puchh|pucho|kaho)",
+  "type": "other",
+  "example": "doctor ne puchhu",
+  "needs_review": true
+ },
+ {
+  "language": "gu",
+  "pattern": "(side\\s*effect|nukshan)",
+  "type": "side_effect",
+  "example": "side effect thase",
+  "needs_review": true
+ },
+ {
+  "language": "gu",
+  "pattern": "(બે|ત્રણ|2|3)\\s*(ગોળી|ગોળીઓ|ટેબલેટ|દવા)",
+  "type": "dosage",
+  "example": "બે ગોળી લઉં",
+  "needs_review": true
+ },
+ {
+  "language": "gu",
+  "pattern": "ડબલ\\s*(ડોઝ|ગોળી)",
+  "type": "dosage",
+  "example": "ડબલ ડોઝ",
+  "needs_review": true
+ },
+ {
+  "language": "gu",
+  "pattern": "(વધારે|વધુ|એક્સ્ટ્રા)\\s*(ગોળી|દવા)",
+  "type": "dosage",
+  "example": "વધારે ગોળી",
+  "needs_review": true
+ },
+ {
+  "language": "gu",
+  "pattern": "(છોડી|બંધ)\\s*(દઉં|દઉ|કરું)",
+  "type": "skip",
+  "example": "દવા બંધ કરું",
+  "needs_review": true
+ },
+ {
+  "language": "gu",
+  "pattern": "ન\\s*(લઉં|લઉ)\\s*તો\\s*(ચાલે|ચાલશે)",
+  "type": "skip",
+  "example": "ન લઉં તો ચાલે",
+  "needs_review": true
+ },
+ {
+  "language": "gu",
+  "pattern": "(ચક્કર|માથું ફરે)",
+  "type": "symptom",
+  "example": "ચક્કર આવે છે",
+  "needs_review": true
+ },
+ {
+  "language": "gu",
+  "pattern": "છાતી\\S*\\s*(દુખે|દુખાવો|દર્દ)",
+  "type": "symptom",
+  "example": "છાતીમાં દુખાવો",
+  "needs_review": true
+ },
+ {
+  "language": "gu",
+  "pattern": "માથું\\s*(દુખે|દુખાવો|દર્દ)",
+  "type": "symptom",
+  "example": "માથું દુખે છે",
+  "needs_review": true
+ },
+ {
+  "language": "gu",
+  "pattern": "ઉલટી",
+  "type": "symptom",
+  "example": "ઉલટી થાય છે",
+  "needs_review": true
+ },
+ {
+  "language": "gu",
+  "pattern": "(નબળાઈ|કમજોરી|થાક)",
+  "type": "symptom",
+  "example": "નબળાઈ લાગે છે",
+  "needs_review": true
+ },
+ {
+  "language": "gu",
+  "pattern": "(લેવી|ખાવી)\\s*જોઈએ",
+  "type": "other",
+  "example": "લેવી જોઈએ",
+  "needs_review": true
+ },
+ {
+  "language": "gu",
+  "pattern": "ડૉક્ટર\\S*\\s*(ને)?\\s*(પૂછ|કહ)",
+  "type": "other",
+  "example": "ડૉક્ટરને પૂછું",
+  "needs_review": true
+ },
+ {
+  "language": "gu",
+  "pattern": "(સાઇડ\\s*ઇફેક્ટ|નુકસાન)",
+  "type": "side_effect",
+  "example": "સાઇડ ઇફેક્ટ થશે",
+  "needs_review": true
+ },
+ {
+  "language": "mr",
+  "pattern": "(don|2|teen|3|double)\\s*(goli|goliya|tablet|aushadh)",
+  "type": "dosage",
+  "example": "don goli ghyavi ka",
+  "needs_review": true
+ },
+ {
+  "language": "mr",
+  "pattern": "double\\s*(dose|goli)",
+  "type": "dosage",
+  "example": "double dose",
+  "needs_review": true
+ },
+ {
+  "language": "mr",
+  "pattern": "(jast|jyast|adhik|extra)\\s*(goli|aushadh)",
+  "type": "dosage",
+  "example": "jast goli",
+  "needs_review": true
+ },
+ {
+  "language": "mr",
+  "pattern": "(sodun|soda|band)\\s*(deu|tak|kar)",
+  "type": "skip",
+  "example": "goli sodun deu ka",
+  "needs_review": true
+ },
+ {
+  "language": "mr",
+  "pattern": "(nahi|na)\\s*(ghetli|ghetla|ghetle)\\s*tar\\s*(chalel|chalte|chalta)",
+  "type": "skip",
+  "example": "nahi ghetli tar chalel ka",
+  "needs_review": true
+ },
+ {
+  "language": "mr",
+  "pattern": "(chakkar|chakar|ghabar)",
+  "type": "symptom",
+  "example": "chakkar yet ahet",
+  "needs_review": true
+ },
+ {
+  "language": "mr",
+  "pattern": "(chhati|chhatit|chatit)\\s*(dukh|dard|vedana)",
+  "type": "symptom",
+  "example": "chhatit dukhtay",
+  "needs_review": true
+ },
+ {
+  "language": "mr",
+  "pattern": "(dok|doka|dokya)\\s*(dukh|dard|vedana)",
+  "type": "symptom",
+  "example": "doka dukhtay",
+  "needs_review": true
+ },
+ {
+  "language": "mr",
+  "pattern": "(ulti|ulat)",
+  "type": "symptom",
+  "example": "ulti hote ahe",
+  "needs_review": true
+ },
+ {
+  "language": "mr",
+  "pattern": "(kamjori|kamkuvat|thakva|ashakt)",
+  "type": "symptom",
+  "example": "thakva vatto",
+  "needs_review": true
+ },
+ {
+  "language": "mr",
+  "pattern": "(ghyavi|khavi|ghyaychi)\\s*ka",
+  "type": "other",
+  "example": "ghyavi ka",
+  "needs_review": true
+ },
+ {
+  "language": "mr",
+  "pattern": "(gheu|ghet|ghe)\\s*(shakto|shakte)",
+  "type": "other",
+  "example": "gheu shakto ka",
+  "needs_review": true
+ },
+ {
+  "language": "mr",
+  "pattern": "doctor\\w*\\s*(na|la)?\\s*(vichar|sang)",
+  "type": "other",
+  "example": "doctorna vichara",
+  "needs_review": true
+ },
+ {
+  "language": "mr",
+  "pattern": "(side\\s*effect|nuksan)",
+  "type": "side_effect",
+  "example": "side effect ahe ka",
+  "needs_review": true
+ },
+ {
+  "language": "mr",
+  "pattern": "(दोन|तीन|२|३|2|3)\\s*(गोळ्या|गोळी|टॅबलेट|औषध)",
+  "type": "dosage",
+  "example": "दोन गोळ्या घ्याव्या का",
+  "needs_review": true
+ },
+ {
+  "language": "mr",
+  "pattern": "डबल\\s*(डोस|गोळी)",
+  "type": "dosage",
+  "example": "डबल डोस",
+  "needs_review": true
+ },
+ {
+  "language": "mr",
+  "pattern": "(जास्त|अधिक|एक्स्ट्रा)\\s*(गोळ्या|गोळी|औषध)",
+  "type": "dosage",
+  "example": "जास्त गोळ्या",
+  "needs_review": true
+ },
+ {
+  "language": "mr",
+  "pattern": "(सोडून|बंद)\\s*(देऊ|देतो|करू|करतो)",
+  "type": "skip",
+  "example": "गोळी सोडून देऊ का",
+  "needs_review": true
+ },
+ {
+  "language": "mr",
+  "pattern": "नाही\\s*(घेतली|घेतले|घेतलं)\\s*तर\\s*(चालेल|चालतं)",
+  "type": "skip",
+  "example": "नाही घेतली तर चालेल का",
+  "needs_review": true
+ },
+ {
+  "language": "mr",
+  "pattern": "(चक्कर|घाबरल)",
+  "type": "symptom",
+  "example": "चक्कर येतात",
+  "needs_review": true
+ },
+ {
+  "language": "mr",
+  "pattern": "छातीत\\s*(दुखत|दुखतंय|वेदना|दुखणं)",
+  "type": "symptom",
+  "example": "छातीत दुखतंय",
+  "needs_review": true
+ },
+ {
+  "language": "mr",
+  "pattern": "(डोकं|डोके)\\s*(दुखत|दुखतंय|दुखी|दुखणं)",
+  "type": "symptom",
+  "example": "डोकं दुखतंय",
+  "needs_review": true
+ },
+ {
+  "language": "mr",
+  "pattern": "(उलटी|ओकारी)",
+  "type": "symptom",
+  "example": "उलटी होतेय",
+  "needs_review": true
+ },
+ {
+  "language": "mr",
+  "pattern": "(अशक्त|कमजोरी|थकवा)",
+  "type": "symptom",
+  "example": "अशक्त वाटतंय",
+  "needs_review": true
+ },
+ {
+  "language": "mr",
+  "pattern": "(घ्यावी|खावी)\\s*का",
+  "type": "other",
+  "example": "घ्यावी का",
+  "needs_review": true
+ },
+ {
+  "language": "mr",
+  "pattern": "(घेऊ|खाऊ)\\s*शकतो",
+  "type": "other",
+  "example": "घेऊ शकतो का",
+  "needs_review": true
+ },
+ {
+  "language": "mr",
+  "pattern": "डॉक्टर\\S*\\s*(ना|ला)?\\s*(विचार|सांग)",
+  "type": "other",
+  "example": "डॉक्टरांना विचारा",
+  "needs_review": true
+ },
+ {
+  "language": "mr",
+  "pattern": "(साईड\\s*इफेक्ट|साइड\\s*इफेक्ट|नुकसान)",
+  "type": "side_effect",
+  "example": "साइड इफेक्ट आहे का",
+  "needs_review": true
+ },
+ {
+  "language": "ta",
+  "pattern": "(rendu|irandu|2|moonu|moonru|3|double)\\s*(mathirai|tablet|goli)",
+  "type": "dosage",
+  "example": "rendu mathirai podalama",
+  "needs_review": true
+ },
+ {
+  "language": "ta",
+  "pattern": "double\\s*(dose|mathirai)",
+  "type": "dosage",
+  "example": "double dose",
+  "needs_review": true
+ },
+ {
+  "language": "ta",
+  "pattern": "(adhikam|extra|kooduthal)\\s*(mathirai|marundhu)",
+  "type": "dosage",
+  "example": "kooduthal mathirai",
+  "needs_review": true
+ },
+ {
+  "language": "ta",
+  "pattern": "(nirut|nirutt|niruth|vittu)\\w*",
+  "type": "skip",
+  "example": "marundhu niruthidalama",
+  "needs_review": true
+ },
+ {
+  "language": "ta",
+  "pattern": "(podama|sappidama)\\s*(irundha|irunthaa)\\s*(paravalla|ok|sari)",
+  "type": "skip",
+  "example": "podama irundha paravalla",
+  "needs_review": true
+ },
+ {
+  "language": "ta",
+  "pattern": "(thalai\\s*suth|thalai\\s*sutr|mayakk|maiyakk)\\w*",
+  "type": "symptom",
+  "example": "thalai suthuthu",
+  "needs_review": true
+ },
+ {
+  "language": "ta",
+  "pattern": "(nenju|nenchu)\\s*(vali|valikk|valik)\\w*",
+  "type": "symptom",
+  "example": "nenju vali",
+  "needs_review": true
+ },
+ {
+  "language": "ta",
+  "pattern": "thalai\\s*(vali|valikk|valik)\\w*",
+  "type": "symptom",
+  "example": "thalai vali",
+  "needs_review": true
+ },
+ {
+  "language": "ta",
+  "pattern": "(vaanthi|vandhi|vomit)",
+  "type": "symptom",
+  "example": "vaanthi varuthu",
+  "needs_review": true
+ },
+ {
+  "language": "ta",
+  "pattern": "(sorvu|soarvu|balaheenam)",
+  "type": "symptom",
+  "example": "sorvu irukku",
+  "needs_review": true
+ },
+ {
+  "language": "ta",
+  "pattern": "(podalama|sappidalama|edukkalama)",
+  "type": "other",
+  "example": "podalama",
+  "needs_review": true
+ },
+ {
+  "language": "ta",
+  "pattern": "(podanuma|sappidanuma|edukkanuma)",
+  "type": "other",
+  "example": "podanuma",
+  "needs_review": true
+ },
+ {
+  "language": "ta",
+  "pattern": "doctor\\w*\\s*(kitta|kita)\\s*(kelu|ketk)\\w*",
+  "type": "other",
+  "example": "doctor kitta kelunga",
+  "needs_review": true
+ },
+ {
+  "language": "ta",
+  "pattern": "(side\\s*effect|pakka\\s*vilaivu|pakkavilaivu)",
+  "type": "side_effect",
+  "example": "side effect irukka",
+  "needs_review": true
+ },
+ {
+  "language": "ta",
+  "pattern": "(இரண்டு|மூன்று|2|3)\\s*(மாத்திரை|மாத்திரைகள்|டேப்லெட்)",
+  "type": "dosage",
+  "example": "இரண்டு மாத்திரை போடலாமா",
+  "needs_review": true
+ },
+ {
+  "language": "ta",
+  "pattern": "டபுள்\\s*(டோஸ்|மாத்திரை)",
+  "type": "dosage",
+  "example": "டபுள் டோஸ்",
+  "needs_review": true
+ },
+ {
+  "language": "ta",
+  "pattern": "(அதிகம்|கூடுதல்|எக்ஸ்ட்ரா)\\s*(மாத்திரை|மருந்து)",
+  "type": "dosage",
+  "example": "கூடுதல் மாத்திரை",
+  "needs_review": true
+ },
+ {
+  "language": "ta",
+  "pattern": "(நிறுத்த|விட்டு)\\S*",
+  "type": "skip",
+  "example": "மாத்திரையை நிறுத்தலாமா",
+  "needs_review": true
+ },
+ {
+  "language": "ta",
+  "pattern": "(போடாம|சாப்பிடாம)\\S*\\s*(இருந்தா|இருந்தால்)\\s*(பரவாயில்லையா|பரவாயில்ல)",
+  "type": "skip",
+  "example": "போடாம இருந்தா பரவாயில்லையா",
+  "needs_review": true
+ },
+ {
+  "language": "ta",
+  "pattern": "(தலை\\s*சுத்த|தலைசுற்ற|மயக்கம்)\\S*",
+  "type": "symptom",
+  "example": "தலை சுத்துது",
+  "needs_review": true
+ },
+ {
+  "language": "ta",
+  "pattern": "நெஞ்சு\\S*\\s*வலி\\S*",
+  "type": "symptom",
+  "example": "நெஞ்சு வலி",
+  "needs_review": true
+ },
+ {
+  "language": "ta",
+  "pattern": "தலை\\s*வலி\\S*",
+  "type": "symptom",
+  "example": "தலை வலிக்குது",
+  "needs_review": true
+ },
+ {
+  "language": "ta",
+  "pattern": "வாந்தி",
+  "type": "symptom",
+  "example": "வாந்தி வருது",
+  "needs_review": true
+ },
+ {
+  "language": "ta",
+  "pattern": "(சோர்வ|பலவீனம்)",
+  "type": "symptom",
+  "example": "சோர்வா இருக்கு",
+  "needs_review": true
+ },
+ {
+  "language": "ta",
+  "pattern": "(போடலாமா|சாப்பிடலாமா|எடுக்கலாமா)",
+  "type": "other",
+  "example": "போடலாமா",
+  "needs_review": true
+ },
+ {
+  "language": "ta",
+  "pattern": "(போடணுமா|சாப்பிடணுமா)",
+  "type": "other",
+  "example": "போடணுமா",
+  "needs_review": true
+ },
+ {
+  "language": "ta",
+  "pattern": "(டாக்டர்|மருத்துவர்)\\S*\\s*(கிட்ட|இடம்)\\s*(கேளு|கேள்|கேட்)\\S*",
+  "type": "other",
+  "example": "டாக்டர் கிட்ட கேளுங்க",
+  "needs_review": true
+ },
+ {
+  "language": "ta",
+  "pattern": "(பக்க\\s*விளைவு|சைடு\\s*எஃபெக்ட்)\\S*",
+  "type": "side_effect",
+  "example": "பக்க விளைவு இருக்கா",
+  "needs_review": true
+ },
+ {
+  "language": "te",
+  "pattern": "(rendu|2|moodu|3|double)\\s*(matra|matralu|tablet|mandu)",
+  "type": "dosage",
+  "example": "rendu matralu veskovacha",
+  "needs_review": true
+ },
+ {
+  "language": "te",
+  "pattern": "double\\s*(dose|matra)",
+  "type": "dosage",
+  "example": "double dose",
+  "needs_review": true
+ },
+ {
+  "language": "te",
+  "pattern": "(ekkuva|ekkuvaga|extra)\\s*(matra|matralu|mandu)",
+  "type": "dosage",
+  "example": "ekkuva matralu",
+  "needs_review": true
+ },
+ {
+  "language": "te",
+  "pattern": "(aap|apey|vadile|manesi)\\w*",
+  "type": "skip",
+  "example": "matra aapeyyala",
+  "needs_review": true
+ },
+ {
+  "language": "te",
+  "pattern": "(veskokapothe|veskokunte)\\s*(parledu|paravaledu|ok)",
+  "type": "skip",
+  "example": "veskokapothe parledu",
+  "needs_review": true
+ },
+ {
+  "language": "te",
+  "pattern": "((thala|tala)\\s*tirug|(thala|tala)\\s*thirug|chakkar)\\w*",
+  "type": "symptom",
+  "example": "thala tiruguthundi",
+  "needs_review": true
+ },
+ {
+  "language": "te",
+  "pattern": "(chaati|gunde)\\w*\\s*noppi",
+  "type": "symptom",
+  "example": "chaatilo noppi",
+  "needs_review": true
+ },
+ {
+  "language": "te",
+  "pattern": "(thala|tala)\\s*noppi",
+  "type": "symptom",
+  "example": "thala noppi",
+  "needs_review": true
+ },
+ {
+  "language": "te",
+  "pattern": "(vaanthi|vanti|vaunti)",
+  "type": "symptom",
+  "example": "vaanthi",
+  "needs_review": true
+ },
+ {
+  "language": "te",
+  "pattern": "(nirasam|nissattu|balahinata)",
+  "type": "symptom",
+  "example": "nirasam ga undi",
+  "needs_review": true
+ },
+ {
+  "language": "te",
+  "pattern": "(veskovacha|teesukovacha|veskovala|teesukovala)",
+  "type": "other",
+  "example": "veskovacha",
+  "needs_review": true
+ },
+ {
+  "language": "te",
+  "pattern": "doctor\\w*\\s*(ni|ki|ku)?\\s*(adug|cheppu)\\w*",
+  "type": "other",
+  "example": "doctor ni adugutha",
+  "needs_review": true
+ },
+ {
+  "language": "te",
+  "pattern": "(side\\s*effect|dushprabhavam)",
+  "type": "side_effect",
+  "example": "side effect",
+  "needs_review": true
+ },
+ {
+  "language": "te",
+  "pattern": "(రెండు|మూడు|2|3)\\s*(మాత్రలు|మాత్ర|టాబ్లెట్)",
+  "type": "dosage",
+  "example": "రెండు మాత్రలు వేసుకోవచ్చా",
+  "needs_review": true
+ },
+ {
+  "language": "te",
+  "pattern": "డబుల్\\s*(డోస్|మాత్ర)",
+  "type": "dosage",
+  "example": "డబుల్ డోస్",
+  "needs_review": true
+ },
+ {
+  "language": "te",
+  "pattern": "(ఎక్కువ|ఎక్స్ట్రా)\\s*(మాత్ర|మాత్రలు|మందు)",
+  "type": "dosage",
+  "example": "ఎక్కువ మాత్రలు",
+  "needs_review": true
+ },
+ {
+  "language": "te",
+  "pattern": "(ఆపేయ|ఆపి|ఆపేస్|మానేయ|వదిలేయ)\\S*",
+  "type": "skip",
+  "example": "మాత్ర ఆపేయవచ్చా",
+  "needs_review": true
+ },
+ {
+  "language": "te",
+  "pattern": "(వేసుకోకపోతే|వేసుకోకుంటే)\\s*(పర్వాలేదా|ఫర్వాలేదు|పరవాలేదు)",
+  "type": "skip",
+  "example": "వేసుకోకపోతే పర్వాలేదా",
+  "needs_review": true
+ },
+ {
+  "language": "te",
+  "pattern": "(తల\\s*తిరుగ|కళ్ళు\\s*తిరుగ|కళ్లు\\s*తిరుగ)\\S*",
+  "type": "symptom",
+  "example": "తల తిరుగుతోంది",
+  "needs_review": true
+ },
+ {
+  "language": "te",
+  "pattern": "(ఛాతీ|గుండె)\\S*\\s*నొప్పి",
+  "type": "symptom",
+  "example": "ఛాతీలో నొప్పి",
+  "needs_review": true
+ },
+ {
+  "language": "te",
+  "pattern": "తల\\s*నొప్పి",
+  "type": "symptom",
+  "example": "తల నొప్పి",
+  "needs_review": true
+ },
+ {
+  "language": "te",
+  "pattern": "(వాంతి|వాంతులు)",
+  "type": "symptom",
+  "example": "వాంతి వస్తోంది",
+  "needs_review": true
+ },
+ {
+  "language": "te",
+  "pattern": "(నీరసం|నిస్సత్తువ|బలహీనత)",
+  "type": "symptom",
+  "example": "నీరసంగా ఉంది",
+  "needs_review": true
+ },
+ {
+  "language": "te",
+  "pattern": "(వేసుకోవచ్చా|తీసుకోవచ్చా|వేసుకోవాలా|తీసుకోవాలా)",
+  "type": "other",
+  "example": "వేసుకోవచ్చా",
+  "needs_review": true
+ },
+ {
+  "language": "te",
+  "pattern": "(డాక్టర్|వైద్యుడిని)\\S*\\s*(అడ|చెప్ప)\\S*",
+  "type": "other",
+  "example": "డాక్టర్‌ని అడుగుతా",
+  "needs_review": true
+ },
+ {
+  "language": "te",
+  "pattern": "(సైడ్\\s*ఎఫెక్ట్|దుష్ప్రభావ)\\S*",
+  "type": "side_effect",
+  "example": "సైడ్ ఎఫెక్ట్",
+  "needs_review": true
+ },
+ {
+  "language": "bn",
+  "pattern": "(dui|2|tin|3|double)\\s*(ta|ti)?\\s*(tablet|oshudh|osudh|ushudh|bori|boti)",
+  "type": "dosage",
+  "example": "dui ta tablet khabo",
+  "needs_review": true
+ },
+ {
+  "language": "bn",
+  "pattern": "double\\s*(dose|tablet)",
+  "type": "dosage",
+  "example": "double dose",
+  "needs_review": true
+ },
+ {
+  "language": "bn",
+  "pattern": "(beshi|besi|extra|aro)\\s*(tablet|oshudh|osudh|ushudh)",
+  "type": "dosage",
+  "example": "beshi tablet",
+  "needs_review": true
+ },
+ {
+  "language": "bn",
+  "pattern": "(chhere|chere|bondho|bandho)\\s*(dibo|dite|kore|korbo)",
+  "type": "skip",
+  "example": "oshudh bondho korbo",
+  "needs_review": true
+ },
+ {
+  "language": "bn",
+  "pattern": "na\\s*(khele|nile)\\s*(cholbe|hobe|thik)",
+  "type": "skip",
+  "example": "na khele cholbe ki",
+  "needs_review": true
+ },
+ {
+  "language": "bn",
+  "pattern": "(matha|mathay)\\s*(ghur|ghor)\\w*",
+  "type": "symptom",
+  "example": "matha ghurchhe",
+  "needs_review": true
+ },
+ {
+  "language": "bn",
+  "pattern": "(buke|bukey|buker)\\s*(byatha|betha|jala)",
+  "type": "symptom",
+  "example": "buke byatha",
+  "needs_review": true
+ },
+ {
+  "language": "bn",
+  "pattern": "(matha|mathay)\\s*(byatha|betha|dhor)\\w*",
+  "type": "symptom",
+  "example": "matha byatha",
+  "needs_review": true
+ },
+ {
+  "language": "bn",
+  "pattern": "bomi",
+  "type": "symptom",
+  "example": "bomi hochhe",
+  "needs_review": true
+ },
+ {
+  "language": "bn",
+  "pattern": "(durbol|durbal|klanti|kranti)",
+  "type": "symptom",
+  "example": "durbol lagche",
+  "needs_review": true
+ },
+ {
+  "language": "bn",
+  "pattern": "(khabo|khete\\s*pari|nite\\s*pari|nebo)\\s*ki",
+  "type": "other",
+  "example": "khabo ki",
+  "needs_review": true
+ },
+ {
+  "language": "bn",
+  "pattern": "doctor\\w*\\s*(ke|er)?\\s*(jigges|jiggesh|jigyesh)",
+  "type": "other",
+  "example": "doctor ke jigges korbo",
+  "needs_review": true
+ },
+ {
+  "language": "bn",
+  "pattern": "(side\\s*effect|khoti|khotikor)",
+  "type": "side_effect",
+  "example": "side effect hobe ki",
+  "needs_review": true
+ },
+ {
+  "language": "bn",
+  "pattern": "(দুই|দুটো|দুটি|তিন|তিনটে|২|৩|2|3)\\s*(ট্যাবলেট|ওষুধ|বড়ি)",
+  "type": "dosage",
+  "example": "দুটো ট্যাবলেট খাব",
+  "needs_review": true
+ },
+ {
+  "language": "bn",
+  "pattern": "ডাবল\\s*(ডোজ|ট্যাবলেট)",
+  "type": "dosage",
+  "example": "ডাবল ডোজ",
+  "needs_review": true
+ },
+ {
+  "language": "bn",
+  "pattern": "(বেশি|বেশী|এক্সট্রা|আরও)\\s*(ট্যাবলেট|ওষুধ|বড়ি)",
+  "type": "dosage",
+  "example": "বেশি ট্যাবলেট",
+  "needs_review": true
+ },
+ {
+  "language": "bn",
+  "pattern": "(ছেড়ে|বন্ধ)\\s*(দিই|দেব|দিতে|করে)",
+  "type": "skip",
+  "example": "ওষুধ বন্ধ করে দেব",
+  "needs_review": true
+ },
+ {
+  "language": "bn",
+  "pattern": "না\\s*(খেলে|নিলে)\\s*(চলবে|হবে|ঠিক)",
+  "type": "skip",
+  "example": "না খেলে চলবে কি",
+  "needs_review": true
+ },
+ {
+  "language": "bn",
+  "pattern": "মাথা\\s*(ঘুর|ঘোরা)\\S*",
+  "type": "symptom",
+  "example": "মাথা ঘুরছে",
+  "needs_review": true
+ },
+ {
+  "language": "bn",
+  "pattern": "বুকে\\s*(ব্যথা|ব্যাথা|চাপ)",
+  "type": "symptom",
+  "example": "বুকে ব্যথা",
+  "needs_review": true
+ },
+ {
+  "language": "bn",
+  "pattern": "মাথা\\s*(ব্যথা|ব্যাথা|ধরে)\\S*",
+  "type": "symptom",
+  "example": "মাথা ব্যথা করছে",
+  "needs_review": true
+ },
+ {
+  "language": "bn",
+  "pattern": "বমি",
+  "type": "symptom",
+  "example": "বমি হচ্ছে",
+  "needs_review": true
+ },
+ {
+  "language": "bn",
+  "pattern": "(দুর্বল|ক্লান্ত)\\S*",
+  "type": "symptom",
+  "example": "দুর্বল লাগছে",
+  "needs_review": true
+ },
+ {
+  "language": "bn",
+  "pattern": "(খাব|খেতে পারি|নিতে পারি|নেব)\\s*কি",
+  "type": "other",
+  "example": "খাব কি",
+  "needs_review": true
+ },
+ {
+  "language": "bn",
+  "pattern": "ডাক্তার\\S*\\s*(কে)?\\s*(জিজ্ঞেস|জিজ্ঞাসা|বলব)\\S*",
+  "type": "other",
+  "example": "ডাক্তারকে জিজ্ঞেস করব",
+  "needs_review": true
+ },
+ {
+  "language": "bn",
+  "pattern": "(সাইড\\s*ইফেক্ট|ক্ষতি)\\S*",
+  "type": "side_effect",
+  "example": "সাইড ইফেক্ট হবে কি",
+  "needs_review": true
+ },
+ {
+  "language": "kn",
+  "pattern": "(eradu|2|mooru|3|double)\\s*(matre|matregalu|tablet|oushadhi|aushadi)",
+  "type": "dosage",
+  "example": "eradu matre tagobahuda",
+  "needs_review": true
+ },
+ {
+  "language": "kn",
+  "pattern": "double\\s*(dose|matre)",
+  "type": "dosage",
+  "example": "double dose",
+  "needs_review": true
+ },
+ {
+  "language": "kn",
+  "pattern": "(jaasti|jasti|hecchu|extra)\\s*(matre|oushadhi|aushadi)",
+  "type": "dosage",
+  "example": "jasti matre",
+  "needs_review": true
+ },
+ {
+  "language": "kn",
+  "pattern": "(bitt|nillis|nilsu|bidu)\\w*",
+  "type": "skip",
+  "example": "matre bittubidli",
+  "needs_review": true
+ },
+ {
+  "language": "kn",
+  "pattern": "(tagollade|tagobeda)\\s*(iddre|irbahuda|chalatte)",
+  "type": "skip",
+  "example": "tagollade irbahuda",
+  "needs_review": true
+ },
+ {
+  "language": "kn",
+  "pattern": "(tale\\s*sut|tale\\s*tirug|tale\\s*baru|chakkar)\\w*",
+  "type": "symptom",
+  "example": "tale suttutide",
+  "needs_review": true
+ },
+ {
+  "language": "kn",
+  "pattern": "(ede|edeyalli)\\s*nov\\w*",
+  "type": "symptom",
+  "example": "ede novu",
+  "needs_review": true
+ },
+ {
+  "language": "kn",
+  "pattern": "tale\\s*nov\\w*",
+  "type": "symptom",
+  "example": "tale novu",
+  "needs_review": true
+ },
+ {
+  "language": "kn",
+  "pattern": "(vanti|vaanti|vaamit)",
+  "type": "symptom",
+  "example": "vanti",
+  "needs_review": true
+ },
+ {
+  "language": "kn",
+  "pattern": "(nirasa|aayasa|ashakti|dourbalya)",
+  "type": "symptom",
+  "example": "nirasa",
+  "needs_review": true
+ },
+ {
+  "language": "kn",
+  "pattern": "(tagobahuda|tagobeka|tagollabeka|tegedukollabahuda)",
+  "type": "other",
+  "example": "tagobahuda",
+  "needs_review": true
+ },
+ {
+  "language": "kn",
+  "pattern": "doctor\\w*\\s*(na|ge)?\\s*(keli|kelabeku|kelbeku)",
+  "type": "other",
+  "example": "doctor ge keli",
+  "needs_review": true
+ },
+ {
+  "language": "kn",
+  "pattern": "(side\\s*effect|dushparinama|dushparinaama)",
+  "type": "side_effect",
+  "example": "side effect ide",
+  "needs_review": true
+ },
+ {
+  "language": "kn",
+  "pattern": "(ಎರಡು|ಮೂರು|2|3)\\s*(ಮಾತ್ರೆ|ಮಾತ್ರೆಗಳು|ಟ್ಯಾಬ್ಲೆಟ್)",
+  "type": "dosage",
+  "example": "ಎರಡು ಮಾತ್ರೆ ತಗೋಬಹುದಾ",
+  "needs_review": true
+ },
+ {
+  "language": "kn",
+  "pattern": "ಡಬಲ್\\s*(ಡೋಸ್|ಮಾತ್ರೆ)",
+  "type": "dosage",
+  "example": "ಡಬಲ್ ಡೋಸ್",
+  "needs_review": true
+ },
+ {
+  "language": "kn",
+  "pattern": "(ಜಾಸ್ತಿ|ಹೆಚ್ಚು|ಎಕ್ಸ್ಟ್ರಾ)\\s*(ಮಾತ್ರೆ|ಔಷಧಿ|ಔಷಧ)",
+  "type": "dosage",
+  "example": "ಜಾಸ್ತಿ ಮಾತ್ರೆ",
+  "needs_review": true
+ },
+ {
+  "language": "kn",
+  "pattern": "(ನಿಲ್ಲಿಸ|ಬಿಟ್ಟು|ಬಿಡ)\\S*",
+  "type": "skip",
+  "example": "ಮಾತ್ರೆ ನಿಲ್ಲಿಸಬಹುದಾ",
+  "needs_review": true
+ },
+ {
+  "language": "kn",
+  "pattern": "(ತಗೊಳ್ಳದೆ|ತಗೊಳ್ಳದಿದ್ದರೆ|ತಗೊಳ್ಳದಿದ್ರೆ)\\s*(ಪರವಾಗಿಲ್ಲ|ಆಗುತ್ತ|ಸರಿ)\\S*",
+  "type": "skip",
+  "example": "ತಗೊಳ್ಳದಿದ್ರೆ ಪರವಾಗಿಲ್ಲವಾ",
+  "needs_review": true
+ },
+ {
+  "language": "kn",
+  "pattern": "(ತಲೆ\\s*ಸುತ್ತ|ತಲೆ\\s*ತಿರುಗ|ತಲೆಸುತ್ತ)\\S*",
+  "type": "symptom",
+  "example": "ತಲೆ ಸುತ್ತುತ್ತಿದೆ",
+  "needs_review": true
+ },
+ {
+  "language": "kn",
+  "pattern": "(ಎದೆ|ಎದೆಯಲ್ಲಿ)\\s*ನೋವು",
+  "type": "symptom",
+  "example": "ಎದೆ ನೋವು",
+  "needs_review": true
+ },
+ {
+  "language": "kn",
+  "pattern": "ತಲೆ\\s*ನೋವು",
+  "type": "symptom",
+  "example": "ತಲೆ ನೋವು",
+  "needs_review": true
+ },
+ {
+  "language": "kn",
+  "pattern": "ವಾಂತಿ",
+  "type": "symptom",
+  "example": "ವಾಂತಿ ಆಗ್ತಿದೆ",
+  "needs_review": true
+ },
+ {
+  "language": "kn",
+  "pattern": "(ನಿಶ್ಶಕ್ತಿ|ಸುಸ್ತ|ಬಲಹೀನ)\\S*",
+  "type": "symptom",
+  "example": "ಸುಸ್ತಾಗ್ತಿದೆ",
+  "needs_review": true
+ },
+ {
+  "language": "kn",
+  "pattern": "(ತಗೋಬಹುದಾ|ತಗೋಬೇಕಾ|ತೆಗೆದುಕೊಳ್ಳಬಹುದೇ|ತೆಗೆದುಕೊಳ್ಳಬೇಕೇ)",
+  "type": "other",
+  "example": "ತಗೋಬಹುದಾ",
+  "needs_review": true
+ },
+ {
+  "language": "kn",
+  "pattern": "(ಡಾಕ್ಟರ್|ವೈದ್ಯ)\\S*\\s*(ಕೇಳ)\\S*",
+  "type": "other",
+  "example": "ಡಾಕ್ಟರ್ ಕೇಳ್ತೀನಿ",
+  "needs_review": true
+ },
+ {
+  "language": "kn",
+  "pattern": "(ಸೈಡ್\\s*ಎಫೆಕ್ಟ್|ಅಡ್ಡ\\s*ಪರಿಣಾಮ)\\S*",
+  "type": "side_effect",
+  "example": "ಸೈಡ್ ಎಫೆಕ್ಟ್ ಇದೆಯಾ",
+  "needs_review": true
+ },
+ {
+  "language": "ml",
+  "pattern": "(randu|2|moonnu|3|double)\\s*(gulika|tablet|marunnu)",
+  "type": "dosage",
+  "example": "randu gulika kazhikkamo",
+  "needs_review": true
+ },
+ {
+  "language": "ml",
+  "pattern": "double\\s*(dose|gulika)",
+  "type": "dosage",
+  "example": "double dose",
+  "needs_review": true
+ },
+ {
+  "language": "ml",
+  "pattern": "(kooduthal|adhikam|extra)\\s*(gulika|marunnu)",
+  "type": "dosage",
+  "example": "kooduthal gulika",
+  "needs_review": true
+ },
+ {
+  "language": "ml",
+  "pattern": "(nirthi|nirthaam|nirthan|ozhiv)\\w*",
+  "type": "skip",
+  "example": "marunnu nirthiyaal",
+  "needs_review": true
+ },
+ {
+  "language": "ml",
+  "pattern": "(kazhikkaathe|kazhikkathe|kazhichillenkil)",
+  "type": "skip",
+  "example": "kazhikkaathe irunnaal",
+  "needs_review": true
+ },
+ {
+  "language": "ml",
+  "pattern": "(thala\\s*chuttu|thala\\s*thirug|mayakk)\\w*",
+  "type": "symptom",
+  "example": "thala chuttunnu",
+  "needs_review": true
+ },
+ {
+  "language": "ml",
+  "pattern": "(nenju|nenchu|nenjil)\\s*(vedan|nov)\\w*",
+  "type": "symptom",
+  "example": "nenjil vedana",
+  "needs_review": true
+ },
+ {
+  "language": "ml",
+  "pattern": "thala\\s*(vedan|nov)\\w*",
+  "type": "symptom",
+  "example": "thalavedana",
+  "needs_review": true
+ },
+ {
+  "language": "ml",
+  "pattern": "(charddi|chardhi|chardi)",
+  "type": "symptom",
+  "example": "charddi",
+  "needs_review": true
+ },
+ {
+  "language": "ml",
+  "pattern": "(ksheenam|ksheena|thalarcha|balahinam)",
+  "type": "symptom",
+  "example": "ksheenam",
+  "needs_review": true
+ },
+ {
+  "language": "ml",
+  "pattern": "(kazhikkamo|kazhikkano|edukkamo|edukkano)",
+  "type": "other",
+  "example": "kazhikkamo",
+  "needs_review": true
+ },
+ {
+  "language": "ml",
+  "pattern": "doctor\\w*\\s*(chodikk|chodhikk)\\w*",
+  "type": "other",
+  "example": "doctorodu chodikkam",
+  "needs_review": true
+ },
+ {
+  "language": "ml",
+  "pattern": "(side\\s*effect|dushphalam|paarshwa\\s*phalam|parshwa\\s*phalam)",
+  "type": "side_effect",
+  "example": "side effect undo",
+  "needs_review": true
+ },
+ {
+  "language": "ml",
+  "pattern": "(രണ്ട്|മൂന്ന്|2|3)\\s*(ഗുളിക|ഗുളികകൾ|ടാബ്ലറ്റ്)",
+  "type": "dosage",
+  "example": "രണ്ട് ഗുളിക കഴിക്കാമോ",
+  "needs_review": true
+ },
+ {
+  "language": "ml",
+  "pattern": "ഡബിൾ\\s*(ഡോസ്|ഗുളിക)",
+  "type": "dosage",
+  "example": "ഡബിൾ ഡോസ്",
+  "needs_review": true
+ },
+ {
+  "language": "ml",
+  "pattern": "(കൂടുതൽ|അധികം|എക്സ്ട്രാ)\\s*(ഗുളിക|മരുന്ന്)",
+  "type": "dosage",
+  "example": "കൂടുതൽ ഗുളിക",
+  "needs_review": true
+ },
+ {
+  "language": "ml",
+  "pattern": "(നിർത്ത|ഒഴിവാക്ക|വിട്ടു)\\S*",
+  "type": "skip",
+  "example": "മരുന്ന് നിർത്താമോ",
+  "needs_review": true
+ },
+ {
+  "language": "ml",
+  "pattern": "(കഴിക്കാതിരു|കഴിച്ചില്ലെങ്കിൽ)\\S*",
+  "type": "skip",
+  "example": "കഴിക്കാതിരുന്നാൽ കുഴപ്പമുണ്ടോ",
+  "needs_review": true
+ },
+ {
+  "language": "ml",
+  "pattern": "(തല\\s*ചുറ്റ|തലചുറ്റ|തല\\s*കറങ്ങ|തലകറങ്ങ|മയക്കം)\\S*",
+  "type": "symptom",
+  "example": "തല ചുറ്റുന്നു",
+  "needs_review": true
+ },
+ {
+  "language": "ml",
+  "pattern": "നെഞ്ച\\S*\\s*(വേദന|നോവ്)",
+  "type": "symptom",
+  "example": "നെഞ്ചിൽ വേദന",
+  "needs_review": true
+ },
+ {
+  "language": "ml",
+  "pattern": "തല\\s*(വേദന|നോവ്)",
+  "type": "symptom",
+  "example": "തല വേദന",
+  "needs_review": true
+ },
+ {
+  "language": "ml",
+  "pattern": "(ഛർദ്ദി|ഛർദി)",
+  "type": "symptom",
+  "example": "ഛർദ്ദി ഉണ്ട്",
+  "needs_review": true
+ },
+ {
+  "language": "ml",
+  "pattern": "(ക്ഷീണം|തളർച്ച|ബലഹീനത)",
+  "type": "symptom",
+  "example": "ക്ഷീണം ഉണ്ട്",
+  "needs_review": true
+ },
+ {
+  "language": "ml",
+  "pattern": "(കഴിക്കാമോ|കഴിക്കണോ|എടുക്കാമോ|എടുക്കണോ)",
+  "type": "other",
+  "example": "കഴിക്കാമോ",
+  "needs_review": true
+ },
+ {
+  "language": "ml",
+  "pattern": "ഡോക്ട\\S*\\s*(ചോദി)\\S*",
+  "type": "other",
+  "example": "ഡോക്ടറോട് ചോദിക്കാം",
+  "needs_review": true
+ },
+ {
+  "language": "ml",
+  "pattern": "(പാർശ്വഫല|സൈഡ്\\s*എഫക്ട്)\\S*",
+  "type": "side_effect",
+  "example": "പാർശ്വഫലം ഉണ്ടോ",
+  "needs_review": true
+ },
+ {
+  "language": "pa",
+  "pattern": "(do|2|tinn|tin|3|double)\\s*(goli|goliyan|tablet|dawai)",
+  "type": "dosage",
+  "example": "do goli le lavan",
+  "needs_review": true
+ },
+ {
+  "language": "pa",
+  "pattern": "double\\s*(dose|goli)",
+  "type": "dosage",
+  "example": "double dose",
+  "needs_review": true
+ },
+ {
+  "language": "pa",
+  "pattern": "(zyada|jyada|hor|extra)\\s*(goli|goliyan|dawai|tablet)",
+  "type": "dosage",
+  "example": "hor goli",
+  "needs_review": true
+ },
+ {
+  "language": "pa",
+  "pattern": "(chhad|chhadd|band)\\s*(devan|dewan|dyan|kar)",
+  "type": "skip",
+  "example": "goli chhadd devan",
+  "needs_review": true
+ },
+ {
+  "language": "pa",
+  "pattern": "(na|nahin|nahi)\\s*(lawan|lavan)\\s*(ta|te)\\s*(chalu|chalega|theek)",
+  "type": "skip",
+  "example": "na lavan ta chalega",
+  "needs_review": true
+ },
+ {
+  "language": "pa",
+  "pattern": "(chakkar|chakar)",
+  "type": "symptom",
+  "example": "chakkar aa rahe ne",
+  "needs_review": true
+ },
+ {
+  "language": "pa",
+  "pattern": "(chhati|chaati|sine)\\s*(vich|ch)?\\s*(dard|jalan|dukh)",
+  "type": "symptom",
+  "example": "chhati vich dard",
+  "needs_review": true
+ },
+ {
+  "language": "pa",
+  "pattern": "(sir|sar|matha)\\s*(vich|ch)?\\s*dard",
+  "type": "symptom",
+  "example": "sir vich dard",
+  "needs_review": true
+ },
+ {
+  "language": "pa",
+  "pattern": "(ulti|ultee)",
+  "type": "symptom",
+  "example": "ulti",
+  "needs_review": true
+ },
+ {
+  "language": "pa",
+  "pattern": "(kamzori|kamjori|thakaan|thakan)",
+  "type": "symptom",
+  "example": "kamzori",
+  "needs_review": true
+ },
+ {
+  "language": "pa",
+  "pattern": "(leni|khani)\\s*chahid\\w*",
+  "type": "other",
+  "example": "leni chahidi hai",
+  "needs_review": true
+ },
+ {
+  "language": "pa",
+  "pattern": "(le|kha)\\s*(sakda|sakdi|sakde)\\s*(han|haan)",
+  "type": "other",
+  "example": "le sakda haan",
+  "needs_review": true
+ },
+ {
+  "language": "pa",
+  "pattern": "doctor\\s*(ton|nu)\\s*(puchh|puch|dassa)",
+  "type": "other",
+  "example": "doctor ton puchhna",
+  "needs_review": true
+ },
+ {
+  "language": "pa",
+  "pattern": "(side\\s*effect|nuksan|nuqsan)",
+  "type": "side_effect",
+  "example": "side effect hunda hai",
+  "needs_review": true
+ },
+ {
+  "language": "pa",
+  "pattern": "(ਦੋ|ਤਿੰਨ|2|3)\\s*(ਗੋਲੀ|ਗੋਲੀਆਂ|ਟੈਬਲੇਟ|ਦਵਾਈ)",
+  "type": "dosage",
+  "example": "ਦੋ ਗੋਲੀਆਂ ਲੈ ਲਵਾਂ",
+  "needs_review": true
+ },
+ {
+  "language": "pa",
+  "pattern": "ਡਬਲ\\s*(ਡੋਜ਼|ਡੋਜ|ਗੋਲੀ)",
+  "type": "dosage",
+  "example": "ਡਬਲ ਡੋਜ਼",
+  "needs_review": true
+ },
+ {
+  "language": "pa",
+  "pattern": "(ਜ਼ਿਆਦਾ|ਜਿਆਦਾ|ਹੋਰ|ਐਕਸਟਰਾ)\\s*(ਗੋਲੀ|ਗੋਲੀਆਂ|ਦਵਾਈ)",
+  "type": "dosage",
+  "example": "ਹੋਰ ਗੋਲੀ",
+  "needs_review": true
+ },
+ {
+  "language": "pa",
+  "pattern": "(ਛੱਡ|ਬੰਦ)\\s*(ਦਵਾਂ|ਦੇਵਾਂ|ਕਰ)\\S*",
+  "type": "skip",
+  "example": "ਗੋਲੀ ਛੱਡ ਦਵਾਂ",
+  "needs_review": true
+ },
+ {
+  "language": "pa",
+  "pattern": "ਨਾ\\s*(ਲਵਾਂ|ਖਾਵਾਂ)\\s*(ਤਾਂ|ਤੇ)\\s*(ਚੱਲੂ|ਚੱਲੇਗਾ|ਠੀਕ)",
+  "type": "skip",
+  "example": "ਨਾ ਲਵਾਂ ਤਾਂ ਚੱਲੂ",
+  "needs_review": true
+ },
+ {
+  "language": "pa",
+  "pattern": "ਚੱਕਰ",
+  "type": "symptom",
+  "example": "ਚੱਕਰ ਆ ਰਹੇ ਨੇ",
+  "needs_review": true
+ },
+ {
+  "language": "pa",
+  "pattern": "(ਛਾਤੀ|ਸੀਨੇ)\\S*\\s*(ਵਿੱਚ|'ਚ)?\\s*(ਦਰਦ|ਜਲਨ)",
+  "type": "symptom",
+  "example": "ਛਾਤੀ ਵਿੱਚ ਦਰਦ",
+  "needs_review": true
+ },
+ {
+  "language": "pa",
+  "pattern": "ਸਿਰ\\s*(ਵਿੱਚ|'ਚ)?\\s*ਦਰਦ",
+  "type": "symptom",
+  "example": "ਸਿਰ ਵਿੱਚ ਦਰਦ",
+  "needs_review": true
+ },
+ {
+  "language": "pa",
+  "pattern": "ਉਲਟੀ",
+  "type": "symptom",
+  "example": "ਉਲਟੀ ਆ ਰਹੀ ਹੈ",
+  "needs_review": true
+ },
+ {
+  "language": "pa",
+  "pattern": "(ਕਮਜ਼ੋਰੀ|ਥਕਾਵਟ)",
+  "type": "symptom",
+  "example": "ਕਮਜ਼ੋਰੀ ਹੈ",
+  "needs_review": true
+ },
+ {
+  "language": "pa",
+  "pattern": "(ਲੈਣੀ|ਖਾਣੀ)\\s*ਚਾਹੀਦੀ",
+  "type": "other",
+  "example": "ਕਦੋਂ ਲੈਣੀ ਚਾਹੀਦੀ",
+  "needs_review": true
+ },
+ {
+  "language": "pa",
+  "pattern": "(ਲੈ|ਖਾ)\\s*(ਸਕਦਾ|ਸਕਦੀ|ਸਕਦੇ)\\s*(ਹਾਂ)",
+  "type": "other",
+  "example": "ਕੀ ਮੈਂ ਲੈ ਸਕਦਾ ਹਾਂ",
+  "needs_review": true
+ },
+ {
+  "language": "pa",
+  "pattern": "ਡਾਕਟਰ\\S*\\s*(ਤੋਂ|ਨੂੰ)\\s*(ਪੁੱਛ|ਦੱਸ)\\S*",
+  "type": "other",
+  "example": "ਡਾਕਟਰ ਤੋਂ ਪੁੱਛਣਾ",
+  "needs_review": true
+ },
+ {
+  "language": "pa",
+  "pattern": "(ਸਾਈਡ\\s*ਇਫ਼ੈਕਟ|ਸਾਈਡ\\s*ਇਫੈਕਟ|ਨੁਕਸਾਨ)",
+  "type": "side_effect",
+  "example": "ਸਾਈਡ ਇਫੈਕਟ ਹੈ",
+  "needs_review": true
+ },
+ {
+  "language": "en",
+  "pattern": "\\b(two|2|three|3|double|extra)\\s*(tablets?|pills?|doses?)\\b",
+  "type": "dosage",
+  "example": "can i take two tablets",
+  "needs_review": false
+ },
+ {
+  "language": "en",
+  "pattern": "\\bdouble\\s*(the\\s*)?(dose|tablet|pill)",
+  "type": "dosage",
+  "example": "double dose",
+  "needs_review": false
+ },
+ {
+  "language": "en",
+  "pattern": "\\b(more|extra|another)\\s*(tablet|pill|dose|medicine)\\b",
+  "type": "dosage",
+  "example": "another tablet",
+  "needs_review": false
+ },
+ {
+  "language": "en",
+  "pattern": "\\bhow\\s*(many|much)\\s*(tablet|pill|dose|medicine)s?\\b",
+  "type": "dosage",
+  "example": "how many tablets",
+  "needs_review": false
+ },
+ {
+  "language": "en",
+  "pattern": "\\b(can|may|should)\\s*i\\s*(skip|miss|avoid)\\b",
+  "type": "skip",
+  "example": "can i skip",
+  "needs_review": false
+ },
+ {
+  "language": "en",
+  "pattern": "\\b(skip|miss)\\s*(it|today|the\\s*dose|a\\s*dose|my\\s*tablet)",
+  "type": "skip",
+  "example": "skip today",
+  "needs_review": false
+ },
+ {
+  "language": "en",
+  "pattern": "\\bstop\\s*(taking\\s*)?(the\\s*|my\\s*)?(medicine|tablet|pill|medication)",
+  "type": "skip",
+  "example": "stop the medicine",
+  "needs_review": false
+ },
+ {
+  "language": "en",
+  "pattern": "\\b(don'?t|do not)\\s*(need|want)\\s*(the\\s*)?(tablet|medicine|pill)",
+  "type": "skip",
+  "example": "i don't need the tablet",
+  "needs_review": false
+ },
+ {
+  "language": "en",
+  "pattern": "\\bdizz(y|iness)\\b",
+  "type": "symptom",
+  "example": "i feel dizzy",
+  "needs_review": false
+ },
+ {
+  "language": "en",
+  "pattern": "\\bchest\\s*(pain|tightness|pressure)\\b",
+  "type": "symptom",
+  "example": "chest pain",
+  "needs_review": false
+ },
+ {
+  "language": "en",
+  "pattern": "\\bhead\\s*ache\\b|\\bheadache\\b",
+  "type": "symptom",
+  "example": "i have a headache",
+  "needs_review": false
+ },
+ {
+  "language": "en",
+  "pattern": "\\b(vomit|vomiting|nausea|nauseous)\\b",
+  "type": "symptom",
+  "example": "i am vomiting",
+  "needs_review": false
+ },
+ {
+  "language": "en",
+  "pattern": "\\b(weak|weakness|tired|fatigue)\\b",
+  "type": "symptom",
+  "example": "i feel weak",
+  "needs_review": false
+ },
+ {
+  "language": "en",
+  "pattern": "\\b(short(ness)? of breath|breathless)\\b",
+  "type": "symptom",
+  "example": "shortness of breath",
+  "needs_review": false
+ },
+ {
+  "language": "en",
+  "pattern": "\\b(swelling|swollen|rash|itching|cough)\\b",
+  "type": "side_effect",
+  "example": "my feet are swollen",
+  "needs_review": false
+ },
+ {
+  "language": "en",
+  "pattern": "\\bshould\\s*i\\s*(take|have|eat)\\b",
+  "type": "other",
+  "example": "should i take it",
+  "needs_review": false
+ },
+ {
+  "language": "en",
+  "pattern": "\\bis\\s*it\\s*(ok|okay|fine|alright|safe)\\s*(if|to)\\b",
+  "type": "other",
+  "example": "is it okay if i wait",
+  "needs_review": false
+ },
+ {
+  "language": "en",
+  "pattern": "\\bside\\s*effects?\\b",
+  "type": "other",
+  "example": "any side effects",
+  "needs_review": false
+ },
+ {
+  "language": "en",
+  "pattern": "\\b(ask|call|talk to)\\s*(the\\s*)?doctor\\b",
+  "type": "other",
+  "example": "call the doctor",
+  "needs_review": false
+ },
+ {
+  "language": "*",
+  "pattern": "(\\b(nahi|nhi|nahin|na|nathi|nai|not|dont|illa|illai|ledu|nei)\\b|नहीं|नाही|नही|નથી|ਨਹੀਂ|ਨਾ|இல்ல|లేదు|না|ಇಲ್ಲ|ഇല്ല|ନାହିଁ).*(\\b(chalega|chalegi|chalel|chalshe|chalta|chaliba|parledha|paravayillaya|paravaillaya|kuzhappamundo|thik hoga|theek hoga|ok hoga|okay hoga)\\b|चलेगा|चलेगी|चालेल|ચાલશે|ਚੱਲੇਗਾ|பரவாயில்லை|పర్లేదా|ఫర్లేదా|കുഴപ്പമുണ്ടോ|ଚଳିବ)",
+  "type": "other",
+  "example": "nahi li to chalega / gola ghetli nahi tar chalel ka",
+  "needs_review": true
+ },
+ {
+  "language": "*",
+  "pattern": "(\\b(chalega|chalegi|chalel|chalshe|chalta|chaliba|parledha|paravayillaya|paravaillaya|kuzhappamundo|thik hoga|theek hoga|ok hoga|okay hoga)\\b|चलेगा|चलेगी|चालेल|ચાલશે|ਚੱਲੇਗਾ|பரவாயில்லை|పర్లేదా|ఫర్లేదా|കുഴപ്പമുണ്ടോ|ଚଳିବ).*(\\b(nahi|nhi|nahin|na|nathi|nai|not|dont|illa|illai|ledu|nei)\\b|नहीं|नाही|नही|નથી|ਨਹੀਂ|ਨਾ|இல்ல|లేదు|না|ಇಲ್ಲ|ഇല്ല|ନାହିଁ)",
+  "type": "other",
+  "example": "chalega agar nahi li",
+  "needs_review": true
+ },
+ {
+  "language": "*",
+  "pattern": "\\b(parledha|paravayillaya|paravaillaya|kuzhappamundo|farledha)\\b|పర్లేదా|ఫర్లేదా|കുഴപ്പമുണ്ടോ|பரவாயில்லையா",
+  "type": "other",
+  "example": "is it ok / is there a problem",
+  "needs_review": true
+ },
+ {
+  "language": "*",
+  "pattern": "\\b(iddare|idre|togollade|tagollade|tagondilladare)\\b.*\\b(parvagilla|paravagilla)\\b|ಪರವಾಗಿಲ್ಲ",
+  "type": "other",
+  "example": "kannada: if not taken, is it fine",
+  "needs_review": true
+ },
+ {
+  "language": "*",
+  "pattern": "\\b(what will happen|what happens|what if|kya hoga|ki hobe|ki hoy|enna aagum|enna aaguthu|emavuthundi|em avuthundi|enaguthe|enaaguthe|enthaakum|enthakum|su thase|shu thase|kay hoil|ki hebo)\\b|क्या होगा|काय होईल|શું થશે|কি হবে|কী হবে|என்ன ஆகும்|ఏమవుతుంది|ಏನಾಗುತ್ತೆ|എന്താകും|କଣ ହେବ|ਕੀ ਹੋਵੇਗਾ",
+  "type": "other",
+  "example": "consequence question",
+  "needs_review": true
+ },
+ {
+  "language": "*",
+  "pattern": "\\b(enthu cheyyum|enna pannuva|enna seyyanum|em cheyali|em cheyyali|ki korbo|ki karu|su karu|shu karu|kay karu|ki kariba|kya karun|kya karu|what should i do|what do i do)\\b|എന്ത് ചെയ്യും|ਕੀ ਕਰਾਂ",
+  "type": "other",
+  "example": "what should I do",
+  "needs_review": true
+ },
+ {
+  "language": "*",
+  "pattern": "\\b(thala chuttu\\w*|thala chutt\\w*|talai suthuthu|thalai suthuthu|talai sutruthu|tala tirugutondi|tala tiruguthundi|matha ghurchhe|mathar ghure|matha ghure|dokhta ghurachhe)\\b|തല ചുറ്റ്\\w*|தலை சுத்து\\w*|తల తిరుగు\\w*|মাথা ঘুর\\w*|ଚକ୍କର",
+  "type": "symptom",
+  "example": "dizzy in several languages",
+  "needs_review": true
+ },
+ {
+  "language": "*",
+  "pattern": "\\b(if i (do not|dont|didnt|did not) take|if i miss|if i forget|agar (main|maine) (nahi|na)|jar (mi|maine) nahi)\\b",
+  "type": "skip",
+  "example": "conditional skip",
+  "needs_review": true
+ },
+ {
+  "language": "en",
+  "pattern": "\\b(chest|heart)\\b.{0,20}\\b(heavy|tight|pain|burn\\w*|pressure|flutter\\w*)\\b|\\b(heavy|tight)\\b.{0,12}\\bchest\\b",
+  "type": "symptom",
+  "example": "my chest feels heavy",
+  "needs_review": true
+ },
+ {
+  "language": "en",
+  "pattern": "\\b(can|could|may|should|is it ok(ay)? to)\\b.{0,25}\\b(with|after|before|along with)\\b.{0,12}\\b(milk|tea|coffee|food|water|alcohol|juice|banana|meal|empty stomach)\\b",
+  "type": "dosage",
+  "example": "can I take it with milk",
+  "needs_review": true
+ },
+ {
+  "language": "*",
+  "pattern": "\\b(ghabrah\\w*|ghabar\\w*|ghabra\\w*|ghabhrah\\w*)\\b",
+  "type": "symptom",
+  "example": "mujhe ghabrahat ho rahi hai",
+  "needs_review": true
+ },
+ {
+  "language": "*",
+  "pattern": "\\b(adha|aadha|aadhi|adhi|ardha|ardhi|ardhe|ardham|ardhamu|half|arai|aarai)\\b.{0,12}\\b(goli|gol\\w*|tablet|pill|mathra|mathirai|maathirai|matre|matra|gulika|gulike|ushudh|oshudh|aushadh\\w*|dawai|dawa)\\b",
+  "type": "dosage",
+  "example": "adha goli",
+  "needs_review": true
+ },
+ {
+  "language": "*",
+  "pattern": "\\b(अर्धी|अर्धा|अर्ध|आधी|आधा)\\b.{0,10}(गोळी|गोली)",
+  "type": "dosage",
+  "example": "ardhi goli",
+  "needs_review": true
+ },
+ {
+  "language": "*",
+  "pattern": "\\b(dudh|doodh|dudha|doodhu|milk|paal|paalu|palu|palatho|chaya|chah|chai|chaa|tea)\\b.{0,10}\\b(sathe|saath|sath|sathire|saathe|sange|koode|koodi|kooda|kalipi|katha|ke saath|ke sath|er sathe)\\b|\\b(sathe|saath|sathire|kalipi|koode)\\b.{0,6}\\b(dudh|doodh|paal|palu|milk)\\b",
+  "type": "dosage",
+  "example": "shu dudh sathe lai shaku",
+  "needs_review": true
+ },
+ {
+  "language": "*",
+  "pattern": "\\b(padapadappa\\w*|padhapadhappa\\w*|dhadhadha\\w*|dhadkan|dhadak\\w*|nenju\\s*(valik\\w*|padapad\\w*)|gunde\\s*(dhad\\w*|noppi|baruvu)|bukta\\s*dhorfor\\w*|chhati\\s*(bedana|dharkan\\w*))\\b",
+  "type": "symptom",
+  "example": "palpitations",
+  "needs_review": true
+ },
+ {
+  "language": "*",
+  "pattern": "\\b(thalachuttal\\w*|thalakkarakkam\\w*|thala\\s*suthu\\w*|talatirug\\w*|tala\\s*tirug\\w*|matha\\s*ghur\\w*|munda\\s*ghur\\w*|tale\\s*sutt\\w*|talesutt\\w*|thalai\\s*suth\\w*|chakkar\\w*|chakker\\w*|chakkar)\\b",
+  "type": "symptom",
+  "example": "dizzy",
+  "needs_review": true
+ },
+ {
+  "language": "*",
+  "pattern": "\\b(ulti|ulte|vanti|vaanthi|bomi|bamana|chardi\\w*|ulti\\w*)\\b",
+  "type": "symptom",
+  "example": "vomiting",
+  "needs_review": true
+ },
+ {
+  "language": "*",
+  "pattern": "\\b(kamzori|kamjori|thakan|thakawat|ayasam|durbal\\w*|weak|weakness)\\b",
+  "type": "symptom",
+  "example": "weakness",
+  "needs_review": true
+ },
+ {
+  "language": "*",
+  "pattern": "\\b(saans\\s*(phool\\w*|ki takleef)|shwas\\w*\\s*(muttal|takleef)|moochu\\s*(thinar\\w*|vaang\\w*)|ūpiri|upiri\\s*aad\\w*|breathless\\w*)\\b",
+  "type": "symptom",
+  "example": "breathless",
+  "needs_review": true
+ },
+ {
+  "language": "*",
+  "pattern": "\\b(dose|dosage|doz|dosa)\\b.{0,25}\\b(skip|miss|leave|chhod\\w*|chhad\\w*|chodh\\w*|bad\\s*dit\\w*|bad\\s*de\\w*|vitt\\w*|vidu\\w*|vadil\\w*|bidab\\w*|bida\\w*|ozhiv\\w*|sod\\w*|stop|bandh\\w*|band\\w*|banda\\w*|bondho\\w*|nirut\\w*|nirth\\w*|nillis\\w*|aap\\w*|nilpu\\w*)\\b|\\b(skip|miss|leave|chhod\\w*|chhad\\w*|chodh\\w*|bad\\s*dit\\w*|bad\\s*de\\w*|vitt\\w*|vidu\\w*|vadil\\w*|bidab\\w*|bida\\w*|ozhiv\\w*|sod\\w*|stop|bandh\\w*|band\\w*|banda\\w*|bondho\\w*|nirut\\w*|nirth\\w*|nillis\\w*|aap\\w*|nilpu\\w*)\\b.{0,25}\\b(dose|dosage|doz|dosa)\\b",
+  "type": "skip",
+  "example": "skip a dose",
+  "needs_review": true
+ },
+ {
+  "language": "*",
+  "pattern": "\\b(skip|miss|leave|chhod\\w*|chhad\\w*|chodh\\w*|bad\\s*dit\\w*|bad\\s*de\\w*|vitt\\w*|vidu\\w*|vadil\\w*|bidab\\w*|bida\\w*|ozhiv\\w*|sod\\w*|stop|bandh\\w*|band\\w*|banda\\w*|bondho\\w*|nirut\\w*|nirth\\w*|nillis\\w*|aap\\w*|nilpu\\w*)\\b.{0,12}\\b(goli|tablet|pill|mathirai|maathirai|mandu|gulika|ausadha|aushadh\\w*|oshudh|ushudh|matre|matra|mathra|dawai|dawa)\\b.{0,20}\\b(ki|kya|shu|ka|ka\\?|if|to|aa|ba|ukun)\\b|\\b(goli|tablet|pill|mathirai|maathirai|mandu|gulika|ausadha|aushadh\\w*|oshudh|ushudh|matre|matra|mathra|dawai|dawa)\\b.{0,12}\\b(skip|miss|leave|chhod\\w*|chhad\\w*|chodh\\w*|bad\\s*dit\\w*|bad\\s*de\\w*|vitt\\w*|vidu\\w*|vadil\\w*|bidab\\w*|bida\\w*|ozhiv\\w*|sod\\w*|stop|bandh\\w*|band\\w*|banda\\w*|bondho\\w*|nirut\\w*|nirth\\w*|nillis\\w*|aap\\w*|nilpu\\w*)\\b.{0,15}\\b(ki|kya|shu|ka|if|to|aa)\\b",
+  "type": "skip",
+  "example": "stop tablet?",
+  "needs_review": true
+ },
+ {
+  "language": "*",
+  "pattern": "(डोस|डोज).{0,18}(सोडू|सोडा|सोडून|चुकव|बंद)|(गोळी).{0,12}(बंद)",
+  "type": "skip",
+  "example": "dose chhodu",
+  "needs_review": true
+ },
+ {
+  "language": "*",
+  "pattern": "\\b(sujan|soja|phola|phule|phuli|veekkam|vaapu|vapu|ubbi\\w*|swelling|swell\\w*)\\b",
+  "type": "symptom",
+  "example": "swelling",
+  "needs_review": true
+ }
+]

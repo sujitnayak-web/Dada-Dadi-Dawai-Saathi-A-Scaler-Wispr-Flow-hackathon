@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: dadi-dawai-saathi-backend
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: 20
+      - key: NODE_ENV
+        value: production
+      - key: DEMO_MODE
+        value: "true"
+      - key: FRONTEND_ORIGIN
+        sync: false
