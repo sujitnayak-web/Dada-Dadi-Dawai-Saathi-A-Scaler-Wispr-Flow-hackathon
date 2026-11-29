@@ -8,6 +8,8 @@
     "start": "node src/server.js",
     "seed": "node scripts/seed.js",
     "test": "node --test"
+    "audio": "node scripts/generate-audio.js",
+    "audio:text": "node scripts/generate-audio.js --text-only"
   },
   "engines": {
     "node": ">=20"
