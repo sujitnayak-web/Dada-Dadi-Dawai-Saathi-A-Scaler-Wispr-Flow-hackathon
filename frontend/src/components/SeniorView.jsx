@@ -21,10 +21,10 @@ import {
 import { formatTime12h, submitDoseResponse } from '../services/api';
 import {
   hasSpeechRecognition,
-  speakText,
   startRecognition,
   stopSpeaking
 } from '../services/speech';
+import { appVoice } from '../voice/appVoice';
 
 function fillTemplate(template, vars) {
   let out = template || '';
@@ -103,6 +103,14 @@ export default function SeniorView({
     ? `${seniorDisplay.romanName}, did you take your ${activeDose.medicine}?`
     : '';
 
+  // Stop audio cleanly on language change or unmount without cutting off "thanks" on dose rollover
+  useEffect(() => {
+    return () => {
+      appVoice.stop();
+      stopSpeaking();
+    };
+  }, [languageCode]);
+
   useEffect(() => {
     setRetryCount(0);
     setTranscriptPreview('');
@@ -112,22 +120,20 @@ export default function SeniorView({
       if (recognitionRef.current) {
         recognitionRef.current.stop();
       }
-      stopSpeaking();
     };
   }, [activeDose?.id, languageCode]);
 
-  const speakLine = useCallback(
-    async (line, speakLang = languageCode) => {
-      if (!line) return;
-      if (onAnnounce) onAnnounce(line);
-
-      await speakText(line, speakLang, {
-        onNoVoice: () => {
-          if (speakLang === languageCode) {
-            setNoVoiceLang(languageCode);
-          }
-        }
-      });
+  const runVoice = useCallback(
+    async (speakTask, announcementText = '') => {
+      if (announcementText && onAnnounce) onAnnounce(announcementText);
+      const res = await speakTask();
+      if (!res || res.method === 'stopped') return res;
+      if (res.method === 'text') {
+        setNoVoiceLang(languageCode);
+      } else {
+        setNoVoiceLang(null);
+      }
+      return res;
     },
     [languageCode, onAnnounce]
   );
@@ -156,7 +162,10 @@ export default function SeniorView({
         const backendSafeMsg =
           result.message || 'Please ask your doctor or family about this.';
         setFeedback({ type: 'warning', text: backendSafeMsg });
-        await speakLine(backendSafeMsg, 'en-IN');
+        await runVoice(
+          () => appVoice.sayForIntent(languageCode, 'medical_question', backendSafeMsg),
+          backendSafeMsg
+        );
         return;
       }
 
@@ -180,13 +189,19 @@ export default function SeniorView({
 
         if (nextRetry <= 2) {
           setFeedback({ type: 'warning', text: retryMsg });
-          await speakLine(retryMsg);
-          if (listenFn && !micDenied && !micUnsupported) {
+          const voiceRes = await runVoice(
+            () => appVoice.say(languageCode, 'did_not_catch', { fallbackText: retryMsg }),
+            retryMsg
+          );
+          if (voiceRes?.method !== 'stopped' && listenFn && !micDenied && !micUnsupported) {
             listenFn(nextRetry);
           }
         } else {
           setFeedback({ type: 'warning', text: ui.switchToButtons });
-          await speakLine(ui.switchToButtons);
+          await runVoice(
+            () => appVoice.say(languageCode, 'did_not_catch', { fallbackText: ui.switchToButtons }),
+            ui.switchToButtons
+          );
         }
         return;
       }
@@ -212,7 +227,7 @@ export default function SeniorView({
         const fullFeedback = nextInfo ? `${thanksMsg} ${nextInfo}` : thanksMsg;
         setFeedback({ type: 'success', text: fullFeedback });
         setRetryCount(0);
-        await speakLine(thanksMsg);
+        await runVoice(() => appVoice.sayForIntent(languageCode, 'yes', thanksMsg), thanksMsg);
         return;
       }
 
@@ -234,7 +249,10 @@ export default function SeniorView({
 
         setFeedback({ type: 'info', text: laterMsg });
         setRetryCount(0);
-        await speakLine(laterMsg);
+        await runVoice(
+          () => appVoice.sayForIntent(languageCode, result.intent, laterMsg),
+          laterMsg
+        );
         return;
       }
 
@@ -250,8 +268,8 @@ export default function SeniorView({
       nextDose,
       onDoseUpdated,
       onInterpretRecorded,
+      runVoice,
       seniorDisplay.nativeName,
-      speakLine,
       t,
       ui.nextDosePrefix,
       ui.switchToButtons
@@ -263,6 +281,8 @@ export default function SeniorView({
       if (!activeDose || listening || submitting) return;
       if (micUnsupported || micDenied) return;
 
+      appVoice.unlock();
+      appVoice.stop();
       stopSpeaking();
       setListening(true);
       setTranscriptPreview('');
@@ -317,8 +337,13 @@ export default function SeniorView({
               name: seniorDisplay.nativeName
             });
             setFeedback({ type: 'warning', text: promptAgain });
-            await speakLine(promptAgain);
-            beginListening(nextRetry);
+            const voiceRes = await runVoice(
+              () => appVoice.say(languageCode, 'did_not_catch', { fallbackText: promptAgain }),
+              promptAgain
+            );
+            if (voiceRes?.method !== 'stopped') {
+              beginListening(nextRetry);
+            }
           } else {
             setFeedback({ type: 'warning', text: ui.switchToButtons });
           }
@@ -336,8 +361,8 @@ export default function SeniorView({
       micDenied,
       micUnsupported,
       questionText,
+      runVoice,
       seniorDisplay.nativeName,
-      speakLine,
       submitting,
       t.did_not_catch,
       ui.micDeniedBody,
@@ -357,8 +382,8 @@ export default function SeniorView({
 
     let cancelled = false;
     (async () => {
-      await speakLine(questionText);
-      if (!cancelled && !micDenied && !micUnsupported) {
+      const voiceRes = await runVoice(() => appVoice.sayReminder(languageCode), questionText);
+      if (!cancelled && voiceRes?.method !== 'stopped' && !micDenied && !micUnsupported) {
         beginListening(0);
       }
     })();
@@ -369,8 +394,9 @@ export default function SeniorView({
   }, [
     reminderSignal,
     activeDose,
+    languageCode,
     questionText,
-    speakLine,
+    runVoice,
     beginListening,
     micDenied,
     micUnsupported
@@ -378,10 +404,17 @@ export default function SeniorView({
 
   const handleReplayQuestion = () => {
     if (!questionText) return;
-    speakLine(questionText);
+    appVoice.unlock();
+    runVoice(
+      () => appVoice.say(languageCode, 'ask_dose', { fallbackText: questionText }),
+      questionText
+    );
   };
 
   const submitTextReply = async (rawText) => {
+    appVoice.unlock();
+    appVoice.stop();
+    stopSpeaking();
     const trimmed = String(rawText || '').trim();
     if (!trimmed || !activeDose || submitting) return;
     if (recognitionRef.current) {

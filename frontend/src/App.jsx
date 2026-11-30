@@ -15,6 +15,7 @@ import {
   upsertAlert,
   upsertDose
 } from './services/api';
+import { appVoice } from './voice/appVoice';
 
 const SENIOR_LANG_STORAGE_KEY = 'dawai_saathi_senior_lang_v1';
 const FAMILY_LANG_STORAGE_KEY = 'dawai_saathi_family_lang_v1';
@@ -119,6 +120,20 @@ export default function App() {
       );
       return false;
     }
+  }, []);
+
+  // Preload audio manifest and unlock Web Audio on first user interaction
+  useEffect(() => {
+    appVoice.load();
+    const handleGesture = () => {
+      appVoice.unlock();
+    };
+    window.addEventListener('pointerdown', handleGesture, { capture: true, once: true });
+    window.addEventListener('keydown', handleGesture, { capture: true, once: true });
+    return () => {
+      window.removeEventListener('pointerdown', handleGesture, { capture: true });
+      window.removeEventListener('keydown', handleGesture, { capture: true });
+    };
   }, []);
 
   // Voice flow step 1: on load, fetch doses, alerts, summary, and translations FIRST, then open SSE
@@ -230,6 +245,7 @@ export default function App() {
   );
 
   const handleReminderSimulated = (doseId) => {
+    appVoice.unlock();
     setActiveReminderDoseId(doseId);
     setReminderSignal({ doseId, seq: Date.now() });
     setMode('senior');
@@ -268,7 +284,11 @@ export default function App() {
 
       <Header
         mode={mode}
-        onChangeMode={(next) => setMode(next)}
+        onChangeMode={(next) => {
+          appVoice.unlock();
+          if (next !== 'senior') appVoice.stop();
+          setMode(next);
+        }}
         languageCode={activeLanguage}
         onOpenLanguagePicker={() =>
           handleOpenLanguagePicker(mode === 'senior' ? 'senior' : 'family')

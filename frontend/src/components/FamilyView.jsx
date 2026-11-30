@@ -17,6 +17,7 @@ import { getLocaleStrings, interpolate } from '../data/localeStrings';
 import { localizeMedicineName } from '../data/uiStrings';
 import { formatTime12h, resetDemo, simulateReminder } from '../services/api';
 import { speakText } from '../services/speech';
+import { appVoice } from '../voice/appVoice';
 
 function StatusChip({ status, labels }) {
   if (status === 'taken') {
@@ -178,6 +179,7 @@ export default function FamilyView({
   }
 
   const handleAskSummary = async () => {
+    appVoice.unlock();
     setSpokenSummaryVisible(true);
     if (onAnnounce) onAnnounce(summaryText);
 
@@ -191,6 +193,7 @@ export default function FamilyView({
   };
 
   const handleSimulateReminder = async () => {
+    appVoice.unlock();
     setBusyAction(true);
     setDemoNotice('');
     try {

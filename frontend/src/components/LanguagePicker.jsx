@@ -1,8 +1,10 @@
+import { useEffect } from 'react';
 import { Check } from 'lucide-react';
 import { HONORIFICS_BY_LANGUAGE } from '../data/honorifics';
 import { SUPPORTED_LANGUAGES } from '../data/languages';
 import { getLocaleStrings } from '../data/localeStrings';
-import { speakText } from '../services/speech';
+import { stopSpeaking } from '../services/speech';
+import { appVoice } from '../voice/appVoice';
 
 export default function LanguagePicker({
   pickerTarget = 'senior',
@@ -17,15 +19,27 @@ export default function LanguagePicker({
   const honorific =
     HONORIFICS_BY_LANGUAGE[selectedLanguage] || HONORIFICS_BY_LANGUAGE['hi-IN'];
 
+  useEffect(() => {
+    return () => {
+      appVoice.stop();
+      stopSpeaking();
+    };
+  }, []);
+
   const handleSelect = (lang) => {
+    appVoice.unlock();
+    appVoice.stop();
+    stopSpeaking();
     onSelectLanguage(lang.code);
     if (pickerTarget === 'senior') {
       const entry = HONORIFICS_BY_LANGUAGE[lang.code];
       const elderWord =
         selectedRole === 'grandfather' ? entry?.grandfather?.native : entry?.grandmother?.native;
-      speakText(elderWord ? `${lang.nativeName}, ${elderWord}` : lang.nativeName, lang.code);
+      appVoice.say(lang.code, 'greeting', {
+        fallbackText: elderWord ? `${lang.nativeName}, ${elderWord}` : lang.nativeName
+      });
     } else {
-      speakText(lang.nativeName, lang.code);
+      appVoice.say(lang.code, 'greeting', { fallbackText: lang.nativeName });
     }
   };
 
@@ -109,7 +123,14 @@ export default function LanguagePicker({
       </div>
 
       <div>
-        <button type="button" className="btn-primary" onClick={onDone}>
+        <button
+          type="button"
+          className="btn-primary"
+          onClick={() => {
+            appVoice.unlock();
+            onDone();
+          }}
+        >
           {L.continueBtn}
         </button>
       </div>
