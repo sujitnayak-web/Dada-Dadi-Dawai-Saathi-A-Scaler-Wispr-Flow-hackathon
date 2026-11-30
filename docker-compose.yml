@@ -1,0 +1,32 @@
+# Starts the whole app with ONE command from this folder:
+#     docker compose up --build
+# Then open http://localhost:5173
+services:
+  backend:
+    build: ./Backend
+    ports:
+      - "3000:3000"
+    environment:
+      NODE_ENV: production
+      DEMO_MODE: "true"            # fast timings for demos; "false" for real timings
+      FRONTEND_ORIGIN: "http://localhost:5173,http://127.0.0.1:5173"
+      DB_PATH: /data/dadi.db
+    volumes:
+      - dadi-data:/data            # keeps the database between restarts
+    restart: unless-stopped
+
+  frontend:
+    build:
+      context: ./frontend
+      args:
+        # Address the BROWSER uses to reach the backend. Change it only if the backend is elsewhere.
+        VITE_API_URL: ${API_URL:-http://localhost:3000}
+    ports:
+      - "5173:80"
+    depends_on:
+      backend:
+        condition: service_healthy
+    restart: unless-stopped
+
+volumes:
+  dadi-data:
