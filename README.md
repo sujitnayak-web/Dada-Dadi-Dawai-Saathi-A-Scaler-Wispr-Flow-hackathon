@@ -1,180 +1,252 @@
-# 💊 Dada-Dadi Dawai Saathi
+<div align="center">
 
-### AI-Powered Multilingual Medicine Companion for Senior Citizens
+<img src="assets/logo.svg" alt="Dada-Dadi Dawai Saathi logo" width="130" />
 
-Helping elderly people manage their medicines through voice-first interaction, multilingual support, smart reminders, and family connectivity.
+# Dada-Dadi Dawai Saathi
 
-<p align="center">
-  <img src="https://img.shields.io/badge/AI-Powered-blueviolet?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Voice-First-orange?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/11-Languages-success?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Hackathon-Scaler%20×%20Wispr%20Flow-blue?style=for-the-badge" />
-</p>
+### *Medicine Companion*
+
+**A voice-first medicine reminder for elderly people in India, in their own language.**
+
+[![Status](https://img.shields.io/badge/status-prototype-E8590C?style=for-the-badge)]()
+[![Languages](https://img.shields.io/badge/languages-11-0F766E?style=for-the-badge)]()
+[![Node](https://img.shields.io/badge/node-%E2%89%A520-339933?style=for-the-badge&logo=node.js&logoColor=white)]()
+[![Python](https://img.shields.io/badge/python-3.9%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)]()
+[![scikit-learn](https://img.shields.io/badge/scikit--learn-ML%20second%20opinion-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)]()
+[![Tests](https://img.shields.io/badge/tests-222%20passing-2EA44F?style=for-the-badge)]()
+
+### 🌐 [Visit Live Website](https://dada-dadi-dawai-saathi-a-scaler-wis.vercel.app/)
+
+[The Problem](#-the-problem) · [How It Works](#-how-it-works) · [Languages](#-11-languages) · [Interpret Module](#-the-interpret-module) · [Results](#-results-the-honest-version) · [Limitations](#-known-limitations) · [Team](#-team--credits)
+
+</div>
 
 ---
 
-## 🌟 About the Project
+## 🧓 The Problem
 
-**Dada-Dadi Dawai Saathi** is an AI-powered medicine companion designed to make medication management easier for senior citizens.
+Elderly people often take **4 to 8 medicines a day**. They may forget doses, accidentally take medicines twice, or stop medication when they feel fine. Their children may live in other cities and cannot always check on them.
 
-The application provides a simple, voice-oriented experience that helps users interact with medication reminders, communicate their medication status, and stay connected with family members.
+A missed blood pressure or diabetes tablet can have serious consequences.
 
-It focuses on accessibility, simplicity, multilingual interaction, and safety-first assistance.
+- **Who:** Seniors with chronic conditions, living alone or with a spouse, across towns and cities in India.
+- **How many:** India has over **140 million people aged 60+**.
+- **How often:** Every day, several times a day.
 
-## ✨ Key Features
+## 🗣️ How It Works
 
-- 💊 **Smart Medicine Reminders** – Helps users keep track of scheduled medicines.
-- 🎙️ **Voice-Based Interaction** – Allows seniors to respond to medication reminders using voice.
-- 🌍 **Multilingual Support** – Offers 11 Indian language options.
-- 🧠 **AI-Powered Response Interpretation** – Identifies responses such as confirmation, missed doses, unclear responses, and medical questions.
-- 👨‍👩‍👧 **Family Dashboard** – Provides family members with medication-related status information.
-- ⚡ **Live Updates** – Uses Server-Sent Events (SSE) for real-time updates.
-- 🛡️ **Safety-First Design** – Avoids presenting the application as a replacement for professional medical advice.
+At the scheduled time, the application is designed to communicate with the senior in their preferred language.
 
-## 🌐 Supported Languages
+> *"Dadi, it is 8 AM. Did you take your BP tablet?"*
 
-| Language | Native Name | Code |
-|---|---|---|
-| Hindi | हिन्दी | `hi-IN` |
-| Odia | ଓଡ଼ିଆ | `or-IN` |
-| Gujarati | ગુજરાતી | `gu-IN` |
-| Marathi | मराठी | `mr-IN` |
-| Tamil | தமிழ் | `ta-IN` |
-| Telugu | తెలుగు | `te-IN` |
-| Bengali | বাংলা | `bn-IN` |
-| Kannada | ಕನ್ನಡ | `kn-IN` |
-| Malayalam | മലയാളം | `ml-IN` |
-| Punjabi | ਪੰਜਾਬੀ | `pa-IN` |
-| English | English | `en-IN` |
+The senior can respond with "Yes" or "Not yet". The system interprets the response and determines the appropriate next action.
 
-*Language options are available in the application. Native-language quality should be reviewed and validated before relying on translations for important medication information.*
-
-## 🏗️ Project Architecture
+### Workflow
 
 ```mermaid
-flowchart TD
-    A[Senior Citizen] --> B[React Frontend]
-    C[Family Member] --> B
-
-    B --> D[Express Backend]
-    D --> E[AI Response Interpretation]
-    D --> F[Medication Scheduler]
-    D --> G[SQLite Database]
-
-    F --> D
-    D --> H[SSE Live Updates]
-    H --> B
+flowchart LR
+    A([⏰ Scheduled time]) --> B[🔊 Speak reminder in her language]
+    B --> C{🎙️ She replies}
+    C -->|Yes| D[✅ Log dose as taken]
+    C -->|Not yet| E[⏳ Remind again in 15 min]
+    C -->|No reply / unclear| F[📞 Family escalation]
+    C -->|Medical question| G[🩺 Refer to doctor / family]
+    E --> C
+    D --> H[👨‍👩‍👧 Family can check medication status]
 ```
 
-## 🛠️ Tech Stack
+### What Is Built in This Repository?
 
-### Frontend
-- React
-- Vite
-- JavaScript
-- Lucide React
-- Tesseract.js
+| Component | Status |
+|---|---|
+| **Interpret Module:** Converts speech-recognition transcripts into structured decisions | ✅ Built and tested |
+| Reminder text in 11 languages (`translations.json`) | ✅ Drafted, needs native review |
+| Text-to-speech, scheduler, family alerts, mobile or web app | 🛠️ Planned |
 
-### Backend
-- Node.js
-- Express.js
-- SQLite
-- better-sqlite3
-- Server-Sent Events (SSE)
+## 🧠 The Interpret Module
 
-### Development & Deployment
-- Docker
-- Docker Compose
-- Git & GitHub
+The Interpret module takes the transcript from browser speech recognition and returns a structured decision.
 
-## 📁 Project Structure
+**It never makes network calls**, so the Node.js backend can import it directly.
+
+### Example
+
+```js
+const interpret = require('./DDDS/interpret');
+
+interpret({
+  transcript: 'haan li',
+  language: 'hi',
+  expected_medicine: 'amlodipine',
+  recognition_confidence: 0.9
+});
+```
+
+### Example Response
+
+```json
+{
+  "intent": "yes",
+  "confidence": 0.85,
+  "followup_needed": false,
+  "medicine_mentioned": null,
+  "language_detected": "hi",
+  "reason": "matched 'haan li'=taken; ... ML p(yes)=1.00 (+0.08)"
+}
+```
+
+### Supported Intents
+
+| Intent | Meaning | Expected Action |
+|---|---|---|
+| ✅ `yes` | Clear, un-negated yes about the correct medicine | Log the dose |
+| ⏳ `not_yet` | Medicine not taken yet or will be taken later | Remind again in 15 minutes |
+| ❓ `unclear` | Response cannot be interpreted confidently | Ask again, then escalate |
+| 🩺 `medical_question` | Questions such as "Can I take two tablets?" or "I feel dizzy" | **Never answer. Refer to a doctor or family member.** |
+
+### 🛡️ Safety First
+
+> **A wrong "yes" is worse than a missed "yes".**
+
+A false confirmation can give family members a misleading sense of security. When uncertain, the system should choose `unclear`.
+
+- Negations are understood: *"nahi li"*, *"li nahi"*, *"haan but not the BP one"*.
+- A yes followed by a no in the same sentence is classified as `unclear`.
+- A different medicine than expected cannot produce a positive confirmation.
+- Uncertainty ("pata nahi", "maybe") never produces a yes.
+- Truncated or noisy replies never produce a confident yes.
+- The system never answers medical questions.
+- The ML model only adjusts confidence. It cannot override safety rules.
+
+### ⚙️ Interpretation Pipeline
 
 ```text
-Dada-Dadi-Dawai-Saathi/
-│
-├── Backend/
-│   ├── src/
-│   ├── package.json
-│   └── ...
-│
-├── frontend/
-│   ├── src/
-│   ├── package.json
-│   └── ...
-│
-├── Model_generation&Refinemnt/
-│
-├── docker-compose.yml
-├── .gitignore
-└── README.md
+transcript
+    ↓
+normalise
+    ↓
+lexicon + rules
+    ↓
+negation and clauses
+    ↓
+medicine check
+    ↓
+medical-question guard
+    ↓
+confidence calculation
+    ↓
+ML second opinion (confidence only)
+    ↓
+structured decision
 ```
 
-## 🚀 Getting Started
+## 🌏 11 Languages
 
-### Prerequisites
+Each language has a lexicon with native script and Roman transliteration, along with mixed Hindi and English forms.
 
-Make sure you have installed:
+| | Language | Native Name | Lexicon Entries |
+|:-:|---|---|--:|
+| 🟠 | Hindi | हिन्दी | 214 |
+| 🟡 | Odia | ଓଡ଼ିଆ | 181 |
+| 🟢 | Gujarati | ગુજરાતી | 176 |
+| 🔵 | Marathi | मराठी | 186 |
+| 🟣 | Tamil | தமிழ் | 210 |
+| 🔴 | Telugu | తెలుగు | 207 |
+| 🟤 | Bengali | বাংলা | 184 |
+| ⚪ | Kannada | ಕನ್ನಡ | 182 |
+| 🟠 | Malayalam | മലയാളം | 287 |
+| 🟡 | Punjabi | ਪੰਜਾਬੀ | 180 |
+| 🟢 | English | English | 154 |
 
-- Node.js 20 or later
-- npm
-- Docker Desktop (recommended)
+> ⚠️ All non-English lexicons are drafts. Every entry requiring native-speaker review is listed in [`DDDS/lexicons/needs_review.json`](DDDS/lexicons/needs_review.json).
 
-### Run Using Docker
+## 📊 Results (The Honest Version)
 
-**1. Clone the repository**
+The main test set was used while building the engine, so its score is a **development score** and looks very high.
 
-```bash
-git clone https://github.com/sujitnayak-web/Dada-Dadi-Dawai-Saathi-A-Scaler-Wispr-Flow-hackathon.git
-```
+The more meaningful measurement is how the engine performed the first time it encountered a fresh test set.
 
-**2. Open the project directory**
+| Test Set | First Run on Unseen Data | False Yes | After Fixes |
+|---|:-:|:-:|:-:|
+| `holdout` (330 phrases) | **78.2%** | 10 | 95.5% |
+| `holdout2` (110, written blind) | **82.7%** | 10 | 99.1% |
+| `holdout3` (110, written blind) | **88.2%** | 3 | 100% |
 
-```bash
-cd Dada-Dadi-Dawai-Saathi-A-Scaler-Wispr-Flow-hackathon
-```
+After the fixes, **false yes is 0 on every set**.
 
-**3. Build and start the application**
+A realistic expectation for completely new real-world phrases is approximately **80–90%**.
 
-```bash
-docker compose up --build
-```
+More details: [`DDDS/README.md`](DDDS/README.md).
 
-**4. Open the application**
+## ⚠️ Known Limitations
 
-| Service | URL |
-|---|---|
-| Frontend | http://localhost:5173 |
-| Backend | http://localhost:3000 |
+- Lexicons, patterns and test items have not yet been verified by native speakers.
+- Training data is synthetic. There is no real elderly speech data or real speech-recognition output in the evaluation.
+- Test sets are small and were written by the same author as the engine, so accuracy may be overstated.
+- A rare medicine name that is not in the list can still produce a false yes.
+- Text-to-speech, scheduler, family alerts and other planned features are not yet fully implemented in the prototype.
 
-### Stop the Application
+## 🗺️ Roadmap
 
-```bash
-docker compose down
-```
+- [ ] Native-speaker review of all 11 lexicons and reminder messages.
+- [ ] A fresh blind test set written by native speakers.
+- [ ] Real recorded speech from elderly users through browser speech recognition.
+- [ ] Text-to-speech in 11 languages.
+- [ ] Scheduler, 15-minute retry and family escalation.
+- [ ] Family question: "Did Dadi take her medicines today?"
+- [ ] Further improvements to the mobile and web experience.
 
-## 🔐 Safety & Responsibility
+## 🩺 Disclaimer
 
-Dada-Dadi Dawai Saathi is intended to assist with medication reminders and medication-related communication.
+Dada-Dadi Dawai Saathi is a **medicine reminder companion, not a medical-advice system**.
 
-- It does not replace doctors, pharmacists, or professional medical advice.
-- Users should follow prescriptions provided by qualified healthcare professionals.
-- AI-generated interpretations should not be treated as medical diagnoses.
-- Medication-related uncertainty should be referred to a qualified healthcare professional.
+It does not replace doctors, pharmacists, or qualified healthcare professionals. AI-generated interpretations should not be treated as medical diagnoses or medication instructions.
 
-## 🎯 Our Vision
-
-We envision a future where senior citizens can manage everyday medication routines more independently while staying connected with their families.
-
-Our goal is to make technology more accessible, understandable, and supportive for elderly people.
-
-## 👨‍💻 Team Odyssey
-
-**Built for the Scaler × Wispr Flow Hackathon**
-
-A project focused on combining AI, voice-first interaction, and accessibility to solve a real-world problem.
+For medical questions or uncertainty about medication, contact a qualified healthcare professional.
 
 ---
 
-<p align="center">
-  Made with ❤️ by <b>Team Odyssey</b>
-</p>
+## 👥 Team & Credits
+
+### Team Odyssey
+
+| Team Member | Role |
+|---|---|
+| **Aditya Priyadarshan** | 👑 Team Lead |
+| **Sujit Kumar Nayak** | 🧠 ML Lead |
+| **Saitirtha Behera** | 🎨 Frontend & Deployment Lead |
+
+### Contributors
+
+- **[Aditya Priyadarshan](https://github.com/Thankso112)**
+- **[Sujit Kumar Nayak](https://github.com/sujitnayak-web)**
+- **[Saitirtha Behera](https://github.com/SaitirthaBehera)**
+
+### AI Tools
+
+AI tools were used during the development of this project:
+
+- **Claude (Anthropic):** Pipeline, validation, ML and API code, and documentation.
+- **Gemini & Google AI Studio:** Frontend prototyping and development assistance.
+
+### Open-Source Technologies
+
+React, Vite, Tailwind CSS, FastAPI, pandas, scikit-learn and other open-source libraries.
+
+For the complete dependency list, refer to the project's `package.json` and `backend/requirements.txt` files.
+
+### Hackathon
+
+**Built for the Scaler × Wispr Flow Hackathon.**
+
+---
+
+<div align="center">
+
+### Made with ❤️ by Team Odyssey
+
+*Technology should make caring for our elders easier.*
+
+**Dada-Dadi Dawai Saathi 🧡**
+
+</div>
