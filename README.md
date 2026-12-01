@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="assets/logo.svg" alt="Dada-Dadi Dawai Saathi logo" width="130" />
-
-# Dada-Dadi Dawai Saathi
+# Dada-Dadi Dawai Saathi 💊🩺
 
 ### *Medicine Companion*
 
